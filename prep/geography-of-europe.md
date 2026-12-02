@@ -105,17 +105,17 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 
 | River | Flows into | Cities | Trivia |
 | --- | --- | --- | --- |
-| **Loire** | Atlantic | Orléans, Blois, Tours, Angers, Nantes | France's longest river (about 1,010 km); the château valley. |
-| **Seine** | English Channel | Troyes, Paris, Rouen, Le Havre | The river of Paris; **Monet**'s gardens at **Giverny** are near it. |
-| **Rhône** | Mediterranean | Geneva (Switzerland), Lyon, Avignon, Arles | Rises in a **Swiss glacier**; the **Camargue** delta. |
-| **Garonne** | Atlantic (via the Gironde) | Toulouse, Bordeaux | Rises in **Spain**. |
-| **Dordogne** | Joins the Garonne in the **Gironde** | Bergerac | The **Lascaux** cave paintings are in the Dordogne region (on its tributary the **Vézère**). |
-| **Saône** | Joins the Rhône at **Lyon** | Chalon-sur-Saône, Mâcon, Lyon | **Burgundy** wine country. Lyon sits where the Saône meets the Rhône, at the **Confluence**. |
-| **Marne** | Joins the Seine near Paris | Châlons, Meaux | The **Battles of the Marne** (1914 and 1918); the "**taxis of the Marne**" rushed troops to the front. **Disneyland Paris** is at **Marne-la-Vallée**. |
-| **Somme** | English Channel | Amiens, Abbeville | The **Battle of the Somme** (**1 July 1916**, the bloodiest day in British army history). |
-| **Moselle** (*Mosel*) | Joins the **Rhine** at **Koblenz** | Metz, Trier (Germany) | Flows through **France, Luxembourg and Germany**; **Schengen** (Luxembourg), where the **Schengen Agreement** was signed in **1985** on a boat, is on the Moselle. Riesling wines. |
-| **Meuse** (*Maas*) | North Sea (via the Rhine delta) | Verdun, Namur, Liège, **Maastricht** ("Meuse crossing") | The **Battle of Verdun** (1916). Maastricht gave its name to the **Maastricht Treaty** (1992) that created the **EU**. |
-| **Oise**, **Aisne**, **Yonne** | Seine tributaries | | WWI battle names (Aisne). |
+| **Loire** | Atlantic | Orléans, Blois, Tours, Angers, Nantes | ![Loire at La Bohalle](images/eu-loire.jpg){: .place-thumb } France's longest river (about 1,010 km); the château valley. |
+| **Seine** | English Channel | Troyes, Paris, Rouen, Le Havre | ![Seine in Paris](images/eu-seine.jpg){: .place-thumb } The river of Paris; **Monet**'s gardens at **Giverny** are near it. |
+| **Rhône** | Mediterranean | Geneva (Switzerland), Lyon, Avignon, Arles | ![Rhône at Lyon](images/eu-rhone.jpg){: .place-thumb } Rises in a **Swiss glacier**; the **Camargue** delta. |
+| **Garonne** | Atlantic (via the Gironde) | Toulouse, Bordeaux | ![Garonne at Bordeaux](images/eu-garonne.jpg){: .place-thumb } Rises in **Spain**. |
+| **Dordogne** | Joins the Garonne in the **Gironde** | Bergerac | ![Dordogne](images/eu-dordogne.jpg){: .place-thumb } The **Lascaux** cave paintings are in the Dordogne region (on its tributary the **Vézère**). |
+| **Saône** | Joins the Rhône at **Lyon** | Chalon-sur-Saône, Mâcon, Lyon | ![Saône at Lyon](images/eu-saone.jpg){: .place-thumb } **Burgundy** wine country. Lyon sits where the Saône meets the Rhône, at the **Confluence**. |
+| **Marne** | Joins the Seine near Paris | Châlons, Meaux | ![Marne at Dormans](images/eu-marne.jpg){: .place-thumb } The **Battles of the Marne** (1914 and 1918); the "**taxis of the Marne**" rushed troops to the front. **Disneyland Paris** is at **Marne-la-Vallée**. |
+| **Somme** | English Channel | Amiens, Abbeville | ![Somme](images/eu-somme.jpg){: .place-thumb } The **Battle of the Somme** (**1 July 1916**, the bloodiest day in British army history). |
+| **Moselle** (*Mosel*) | Joins the **Rhine** at **Koblenz** | Metz, Trier (Germany) | ![Moselle vineyards](images/eu-moselle.jpg){: .place-thumb } Flows through **France, Luxembourg and Germany**; **Schengen** (Luxembourg), where the **Schengen Agreement** was signed in **1985** on a boat, is on the Moselle. Riesling wines. |
+| **Meuse** (*Maas*) | North Sea (via the Rhine delta) | Verdun, Namur, Liège, **Maastricht** ("Meuse crossing") | ![Meuse at Dinant](images/eu-meuse.jpg){: .place-thumb } The **Battle of Verdun** (1916). Maastricht gave its name to the **Maastricht Treaty** (1992) that created the **EU**. |
+| **Oise**, **Aisne**, **Yonne** | Seine tributaries | | ![Boats on the Oise, by Daubigny](images/eu-oise.jpg){: .place-thumb } WWI battle names (Aisne). |
 | **Charente** | Atlantic | **Cognac**, Angoulême | **Cognac** brandy region. |
 | **Var** | Mediterranean | Near **Nice** | Gave its name to the **Var** *département*; once the **France–Italy** border before Nice became French (**1860**). |
 
