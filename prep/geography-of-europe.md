@@ -133,7 +133,7 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Severn** | Wales, England | ![Severn](images/eu-severn.jpg){: .place-thumb } The **UK's longest river** (354 km); the **Severn bore** tidal wave. |
 | **Tyne**, **Clyde**, **Mersey** | UK | ![Tyne bridges, Newcastle](images/eu-tyne.jpg){: .place-thumb } **Newcastle**, **Glasgow** (shipbuilding), **Liverpool** (the "**Mersey Beat**" of the Beatles). |
 | **Avon** | England | ![Avon Gorge, Bristol](images/eu-avon.jpg){: .place-thumb } **Stratford-upon-Avon**, **Shakespeare**'s birthplace; "Avon" is Welsh *afon*, "**river**", so "River Avon" means "River River". |
-| **Guadiana** | Spain, Portugal | Forms part of the **Spain–Portugal** border. |
+| **Guadiana** | Spain, Portugal | ![Guadiana](images/eu-guadiana.jpg){: .place-thumb } Forms part of the **Spain–Portugal** border. |
 | **Minho** (*Miño*) | Spain, Portugal | The northern Spain–Portugal border. |
 | **Mures**, **Tisza**, **Drava**, **Sava**, **Morava**, **Prut** | Central and eastern Europe | Major **Danube tributaries**. The **Tisza** is Hungary's second river; the **Prut** is the **Romania–Moldova** border. |
 | **Maritsa** (*Evros, Meriç*) | Bulgaria, Greece, Türkiye | The **Greece–Türkiye** land border. |
