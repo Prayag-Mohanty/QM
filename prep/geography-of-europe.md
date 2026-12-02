@@ -262,42 +262,42 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Balearic Islands** | **Mallorca, Menorca, Ibiza, Formentera** (Spain). **Mayonnaise** is said to be named after **Mahón**, Menorca.\* |
 | **Canary Islands** | ![Teide, Tenerife](images/eu-canaries.jpg){: .place-thumb } Spanish, but off **Africa**. Named after **dogs** (Latin ***canis***), not birds; the canary bird is named after the islands. **Teide** is Spain's highest peak. |
 | **Azores** and **Madeira** | Portuguese islands in the Atlantic. **Cristiano Ronaldo** was born in **Funchal**, Madeira (its airport is named after him). |
-| **Faroe Islands** | Danish self-governing islands; more **sheep** than people. |
-| **Svalbard** | Norwegian Arctic archipelago; anyone can live there **visa-free** under the **Svalbard Treaty** (1920). The **Global Seed Vault**. **Longyearbyen** is one of the northernmost towns; it is said to be "**illegal to die**" there, because bodies do not decompose in the permafrost.\* |
-| **Gotland** | Sweden's largest island, in the **Baltic**. |
-| **Heligoland** | A German island in the North Sea that **Britain** swapped for **Zanzibar** in **1890**. |
-| **Mont-Saint-Michel** | A tidal island off **Normandy** with an abbey on top. |
-| **Scandinavian Peninsula** | **Norway** and **Sweden**; Europe's largest peninsula. |
-| **Iberian Peninsula** | **Spain, Portugal, Andorra, Gibraltar** and a sliver of **France**. |
-| **Italian (Apennine) Peninsula** | Shaped like a **boot** kicking **Sicily**. |
+| **Faroe Islands** | ![Gásadalur, Faroe Islands](images/eu-faroe.jpg){: .place-thumb } Danish self-governing islands; more **sheep** than people. |
+| **Svalbard** | ![Longyearbyen, Svalbard](images/eu-svalbard.jpg){: .place-thumb } Norwegian Arctic archipelago; anyone can live there **visa-free** under the **Svalbard Treaty** (1920). The **Global Seed Vault**. **Longyearbyen** is one of the northernmost towns; it is said to be "**illegal to die**" there, because bodies do not decompose in the permafrost.\* |
+| **Gotland** | ![Visby Cathedral, Gotland](images/eu-gotland.jpg){: .place-thumb } Sweden's largest island, in the **Baltic**. |
+| **Heligoland** | ![Heligoland from the air](images/eu-heligoland.jpg){: .place-thumb } A German island in the North Sea that **Britain** swapped for **Zanzibar** in **1890**. |
+| **Mont-Saint-Michel** | ![Mont-Saint-Michel from the air](images/eu-mont-saint-michel.jpg){: .place-thumb } A tidal island off **Normandy** with an abbey on top. |
+| **Scandinavian Peninsula** | ![Scandinavia from space](images/eu-scandinavia.jpg){: .place-thumb } **Norway** and **Sweden**; Europe's largest peninsula. |
+| **Iberian Peninsula** | ![Iberian Peninsula from space](images/eu-iberia.jpg){: .place-thumb } **Spain, Portugal, Andorra, Gibraltar** and a sliver of **France**. |
+| **Italian (Apennine) Peninsula** | ![Italy from space](images/eu-italy.jpg){: .place-thumb } Shaped like a **boot** kicking **Sicily**. |
 | **Balkan Peninsula** | South-eastern Europe; the "**powder keg of Europe**" before WWI. |
-| **Jutland** | Mainland **Denmark** (plus northern Germany). |
-| **Crimea** | Peninsula in the **Black Sea**; **annexed by Russia** in **2014**. **Yalta Conference** (**1945**). **Sevastopol**, home of the **Black Sea Fleet**. |
+| **Jutland** | ![Råbjerg Mile dune, Jutland](images/eu-jutland.jpg){: .place-thumb } Mainland **Denmark** (plus northern Germany). |
+| **Crimea** | ![Swallow's Nest, Crimea](images/eu-crimea.jpg){: .place-thumb } Peninsula in the **Black Sea**; **annexed by Russia** in **2014**. **Yalta Conference** (**1945**). **Sevastopol**, home of the **Black Sea Fleet**. |
 | **Peloponnese** | Southern Greece, connected by the **Isthmus of Corinth**: **Sparta**, **Olympia** (the ancient Games), **Mycenae**. |
-| **Kola Peninsula** | Russia's far north-west: **Murmansk**. The **Kola Superdeep Borehole** (**12,262 m**, 1989) is the **deepest hole** ever dug. |
-| **Brittany**, **Cornwall** | Celtic peninsulas: **Land's End** (England's westernmost point) and **Finistère** ("**end of the earth**"). |
+| **Kola Peninsula** | ![Khibiny Mountains, Kola Peninsula](images/eu-kola.jpg){: .place-thumb } Russia's far north-west: **Murmansk**. The **Kola Superdeep Borehole** (**12,262 m**, 1989) is the **deepest hole** ever dug. |
+| **Brittany**, **Cornwall** | ![Pointe du Raz, Brittany](images/eu-brittany.jpg){: .place-thumb } Celtic peninsulas: **Land's End** (England's westernmost point) and **Finistère** ("**end of the earth**"). |
 
 ## Canals, fjords, glaciers and landmarks
 
 | Feature | Trivia |
 | --- | --- |
-| **Suez Canal** (Egypt, **1869**) | Links the **Mediterranean** and the **Red Sea**; built by **Ferdinand de Lesseps**. Nationalised by **Nasser** in **1956** (the **Suez Crisis**). The **Ever Given** blocked it for **six days** in **March 2021**. **Verdi**'s ***Aida*** is often wrongly said to have been written for its opening. |
-| **Kiel Canal** (Germany, **1895**) | Links the **North Sea** and the **Baltic**; the world's **busiest artificial waterway** by number of ships. |
-| **Corinth Canal** (Greece, **1893**) | See Straits above. |
-| **Canal du Midi** (France, **1681**) | Links **Toulouse** to the **Mediterranean**; with the **Garonne** it joins the Atlantic and the Mediterranean (UNESCO). Built by **Pierre-Paul Riquet**. |
-| **Göta Canal** (Sweden, **1832**) | "**Sweden's blue ribbon**". |
+| **Suez Canal** (Egypt, **1869**) | ![Suez Canal from the ISS](images/eu-suez.jpg){: .place-thumb } Links the **Mediterranean** and the **Red Sea**; built by **Ferdinand de Lesseps**. Nationalised by **Nasser** in **1956** (the **Suez Crisis**). The **Ever Given** blocked it for **six days** in **March 2021**. **Verdi**'s ***Aida*** is often wrongly said to have been written for its opening. |
+| **Kiel Canal** (Germany, **1895**) | ![Kiel Canal from the air](images/eu-kiel-canal.jpg){: .place-thumb } Links the **North Sea** and the **Baltic**; the world's **busiest artificial waterway** by number of ships. |
+| **Corinth Canal** (Greece, **1893**) | ![Corinth Canal](images/eu-corinth-canal.jpg){: .place-thumb } See Straits above. |
+| **Canal du Midi** (France, **1681**) | ![Canal du Midi aqueduct over the Orb](images/eu-canal-du-midi.jpg){: .place-thumb } Links **Toulouse** to the **Mediterranean**; with the **Garonne** it joins the Atlantic and the Mediterranean (UNESCO). Built by **Pierre-Paul Riquet**. |
+| **Göta Canal** (Sweden, **1832**) | ![Göta Canal](images/eu-gota-canal.jpg){: .place-thumb } "**Sweden's blue ribbon**". |
 | **Rhine–Main–Danube Canal** (Germany, **1992**) | Lets boats go from the **North Sea** to the **Black Sea**. |
-| **Venice** | Built on **118 islands** in a lagoon, with about **400 bridges**. The **Grand Canal** and the **Rialto Bridge**. The **MOSE** flood barriers (2020). A **day-tripper fee** began in **2024**. |
-| **Amsterdam**, **Bruges**, **St Petersburg** | Each called the "**Venice of the North**". |
-| **Fjords** (Norway) | **Geirangerfjord** and **Nærøyfjord** are UNESCO sites. **Sognefjord** is the **longest** (about **205 km**) and deepest in Norway. "Fjord" is one of the few Norwegian words in English. |
-| **Jostedalsbreen** | **Mainland Europe's largest glacier** (Norway). **Vatnajökull** (Iceland) is Europe's largest by volume. The **Aletsch Glacier** (Switzerland) is the largest in the **Alps**. |
-| **Giant's Causeway** | **Northern Ireland**: about **40,000** basalt columns. Legend: **Finn McCool** built it to reach **Scotland** (where **Fingal's Cave** on **Staffa** has matching columns). |
-| **White Cliffs of Dover** | **Chalk** cliffs, the first sight of England from France. |
-| **Dolomites** | Italian Alps with pale **dolomite** rock, named after French geologist **Déodat de Dolomieu**. Host venue of the **2026 Winter Olympics** (**Milan–Cortina**). |
-| **Meteora** | Greek monasteries on top of rock pillars (UNESCO); a James Bond location (*For Your Eyes Only*). |
-| **Cliffs of Moher** | Ireland's west coast; appear in ***Harry Potter and the Half-Blood Prince***. |
-| **Postojna Cave** | Slovenia; home of the **olm**, a blind cave salamander nicknamed the "**human fish**". |
-| **Białowieża Forest** | **Poland–Belarus**: one of the last parts of Europe's primeval forest, home of the **European bison** (wisent). |
+| **Venice** | ![Grand Canal, Venice](images/eu-venice.jpg){: .place-thumb } Built on **118 islands** in a lagoon, with about **400 bridges**. The **Grand Canal** and the **Rialto Bridge**. The **MOSE** flood barriers (2020). A **day-tripper fee** began in **2024**. |
+| **Amsterdam**, **Bruges**, **St Petersburg** | ![Bruges canals](images/eu-bruges.jpg){: .place-thumb } Each called the "**Venice of the North**". |
+| **Fjords** (Norway) | ![Geirangerfjord](images/eu-fjords.jpg){: .place-thumb } **Geirangerfjord** and **Nærøyfjord** are UNESCO sites. **Sognefjord** is the **longest** (about **205 km**) and deepest in Norway. "Fjord" is one of the few Norwegian words in English. |
+| **Jostedalsbreen** | ![Jostedalsbreen glacier](images/eu-jostedalsbreen.jpg){: .place-thumb } **Mainland Europe's largest glacier** (Norway). **Vatnajökull** (Iceland) is Europe's largest by volume. The **Aletsch Glacier** (Switzerland) is the largest in the **Alps**. |
+| **Giant's Causeway** | ![Giant's Causeway](images/eu-giants-causeway.jpg){: .place-thumb } **Northern Ireland**: about **40,000** basalt columns. Legend: **Finn McCool** built it to reach **Scotland** (where **Fingal's Cave** on **Staffa** has matching columns). |
+| **White Cliffs of Dover** | ![White Cliffs of Dover](images/eu-white-cliffs.jpg){: .place-thumb } **Chalk** cliffs, the first sight of England from France. |
+| **Dolomites** | ![Dolomites near Cortina d'Ampezzo](images/eu-dolomites.jpg){: .place-thumb } Italian Alps with pale **dolomite** rock, named after French geologist **Déodat de Dolomieu**. Host venue of the **2026 Winter Olympics** (**Milan–Cortina**). |
+| **Meteora** | ![Meteora monastery](images/eu-meteora.jpg){: .place-thumb } Greek monasteries on top of rock pillars (UNESCO); a James Bond location (*For Your Eyes Only*). |
+| **Cliffs of Moher** | ![Cliffs of Moher](images/eu-moher.jpg){: .place-thumb } Ireland's west coast; appear in ***Harry Potter and the Half-Blood Prince***. |
+| **Postojna Cave** | ![Postojna Cave](images/eu-postojna.jpg){: .place-thumb } Slovenia; home of the **olm**, a blind cave salamander nicknamed the "**human fish**". |
+| **Białowieża Forest** | ![Białowieża Forest](images/eu-bialowieza.jpg){: .place-thumb } **Poland–Belarus**: one of the last parts of Europe's primeval forest, home of the **European bison** (wisent). |
 | **Danube Delta**, **Camargue**, **Doñana** | Europe's great wetlands. |
 
 ## Extreme points and borders
