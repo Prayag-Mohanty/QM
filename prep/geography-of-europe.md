@@ -124,15 +124,15 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | River | Country | Trivia |
 | --- | --- | --- |
 | **Rubicon** | Italy | ![Mouth of the Rubicon](images/eu-rubicon.jpg){: .place-thumb } **Julius Caesar** crossed it in **49 BC** ("***alea iacta est***", "the die is cast"), starting civil war. Which modern stream it is has long been disputed; Italy officially named the **Fiumicino** the Rubicon in **1933**.\* |
-| **Arno** | Italy | ![Arno and Ponte Vecchio, Florence](images/eu-arno.jpg){: .place-thumb } Flows through **Florence** (the **Ponte Vecchio**, with its jewellers' shops) and **Pisa**. The **1966 flood** damaged Florence's art. |
+| **Arno** | Italy | ![Arno at Florence](images/eu-arno.jpg){: .place-thumb } Flows through **Florence** (the **Ponte Vecchio**, with its jewellers' shops) and **Pisa**. The **1966 flood** damaged Florence's art. |
 | **Main** | Germany | ![Main at Würzburg](images/eu-main.jpg){: .place-thumb } Frankfurt am Main; the "**Weißwurst line**" dividing north and south Germany. |
-| **Neckar** | Germany | **Heidelberg** and **Stuttgart**. |
-| **Weser** | Germany | **Bremen**; the **Pied Piper of Hamelin** led the rats into the Weser.\* |
-| **Isar** | Germany | **Munich**. |
-| **Inn** | Switzerland, Austria, Germany | Gave its name to **Innsbruck** ("bridge over the Inn"); joins the Danube at **Passau**, the "**City of Three Rivers**" (Danube, Inn, Ilz). |
-| **Severn** | Wales, England | The **UK's longest river** (354 km); the **Severn bore** tidal wave. |
-| **Tyne**, **Clyde**, **Mersey** | UK | **Newcastle**, **Glasgow** (shipbuilding), **Liverpool** (the "**Mersey Beat**" of the Beatles). |
-| **Avon** | England | **Stratford-upon-Avon**, **Shakespeare**'s birthplace; "Avon" is Welsh *afon*, "**river**", so "River Avon" means "River River". |
+| **Neckar** | Germany | ![Neckar](images/eu-neckar.jpg){: .place-thumb } **Heidelberg** and **Stuttgart**. |
+| **Weser** | Germany | ![Weser](images/eu-weser.jpg){: .place-thumb } **Bremen**; the **Pied Piper of Hamelin** led the rats into the Weser.\* |
+| **Isar** | Germany | ![Isar in Munich](images/eu-isar.jpg){: .place-thumb } **Munich**. |
+| **Inn** | Switzerland, Austria, Germany | ![Inn valley, Tyrol](images/eu-inn.jpg){: .place-thumb } Gave its name to **Innsbruck** ("bridge over the Inn"); joins the Danube at **Passau**, the "**City of Three Rivers**" (Danube, Inn, Ilz). |
+| **Severn** | Wales, England | ![Severn](images/eu-severn.jpg){: .place-thumb } The **UK's longest river** (354 km); the **Severn bore** tidal wave. |
+| **Tyne**, **Clyde**, **Mersey** | UK | ![Tyne bridges, Newcastle](images/eu-tyne.jpg){: .place-thumb } **Newcastle**, **Glasgow** (shipbuilding), **Liverpool** (the "**Mersey Beat**" of the Beatles). |
+| **Avon** | England | ![Avon Gorge, Bristol](images/eu-avon.jpg){: .place-thumb } **Stratford-upon-Avon**, **Shakespeare**'s birthplace; "Avon" is Welsh *afon*, "**river**", so "River Avon" means "River River". |
 | **Guadiana** | Spain, Portugal | Forms part of the **Spain–Portugal** border. |
 | **Minho** (*Miño*) | Spain, Portugal | The northern Spain–Portugal border. |
 | **Mures**, **Tisza**, **Drava**, **Sava**, **Morava**, **Prut** | Central and eastern Europe | Major **Danube tributaries**. The **Tisza** is Hungary's second river; the **Prut** is the **Romania–Moldova** border. |
