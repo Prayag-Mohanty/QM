@@ -116,16 +116,16 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Moselle** (*Mosel*) | Joins the **Rhine** at **Koblenz** | Metz, Trier (Germany) | ![Moselle vineyards](images/eu-moselle.jpg){: .place-thumb } Flows through **France, Luxembourg and Germany**; **Schengen** (Luxembourg), where the **Schengen Agreement** was signed in **1985** on a boat, is on the Moselle. Riesling wines. |
 | **Meuse** (*Maas*) | North Sea (via the Rhine delta) | Verdun, Namur, Liège, **Maastricht** ("Meuse crossing") | ![Meuse at Dinant](images/eu-meuse.jpg){: .place-thumb } The **Battle of Verdun** (1916). Maastricht gave its name to the **Maastricht Treaty** (1992) that created the **EU**. |
 | **Oise**, **Aisne**, **Yonne** | Seine tributaries | | ![Boats on the Oise, by Daubigny](images/eu-oise.jpg){: .place-thumb } WWI battle names (Aisne). |
-| **Charente** | Atlantic | **Cognac**, Angoulême | **Cognac** brandy region. |
-| **Var** | Mediterranean | Near **Nice** | Gave its name to the **Var** *département*; once the **France–Italy** border before Nice became French (**1860**). |
+| **Charente** | Atlantic | **Cognac**, Angoulême | ![Charente at Tonnay-Charente](images/eu-charente.jpg){: .place-thumb } **Cognac** brandy region. |
+| **Var** | Mediterranean | Near **Nice** | ![Var at Entrevaux](images/eu-var.jpg){: .place-thumb } Gave its name to the **Var** *département*; once the **France–Italy** border before Nice became French (**1860**). |
 
 ### Other rivers worth knowing
 
 | River | Country | Trivia |
 | --- | --- | --- |
-| **Rubicon** | Italy | **Julius Caesar** crossed it in **49 BC** ("***alea iacta est***", "the die is cast"), starting civil war. Which modern stream it is has long been disputed; Italy officially named the **Fiumicino** the Rubicon in **1933**.\* |
-| **Arno** | Italy | Flows through **Florence** (the **Ponte Vecchio**, with its jewellers' shops) and **Pisa**. The **1966 flood** damaged Florence's art. |
-| **Main** | Germany | Frankfurt am Main; the "**Weißwurst line**" dividing north and south Germany. |
+| **Rubicon** | Italy | ![Mouth of the Rubicon](images/eu-rubicon.jpg){: .place-thumb } **Julius Caesar** crossed it in **49 BC** ("***alea iacta est***", "the die is cast"), starting civil war. Which modern stream it is has long been disputed; Italy officially named the **Fiumicino** the Rubicon in **1933**.\* |
+| **Arno** | Italy | ![Arno and Ponte Vecchio, Florence](images/eu-arno.jpg){: .place-thumb } Flows through **Florence** (the **Ponte Vecchio**, with its jewellers' shops) and **Pisa**. The **1966 flood** damaged Florence's art. |
+| **Main** | Germany | ![Main at Würzburg](images/eu-main.jpg){: .place-thumb } Frankfurt am Main; the "**Weißwurst line**" dividing north and south Germany. |
 | **Neckar** | Germany | **Heidelberg** and **Stuttgart**. |
 | **Weser** | Germany | **Bremen**; the **Pied Piper of Hamelin** led the rats into the Weser.\* |
 | **Isar** | Germany | **Munich**. |
