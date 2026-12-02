@@ -135,7 +135,7 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Avon** | England | ![Avon Gorge, Bristol](images/eu-avon.jpg){: .place-thumb } **Stratford-upon-Avon**, **Shakespeare**'s birthplace; "Avon" is Welsh *afon*, "**river**", so "River Avon" means "River River". |
 | **Guadiana** | Spain, Portugal | ![Guadiana](images/eu-guadiana.jpg){: .place-thumb } Forms part of the **Spain–Portugal** border. |
 | **Minho** (*Miño*) | Spain, Portugal | The northern Spain–Portugal border. |
-| **Mures**, **Tisza**, **Drava**, **Sava**, **Morava**, **Prut** | Central and eastern Europe | Major **Danube tributaries**. The **Tisza** is Hungary's second river; the **Prut** is the **Romania–Moldova** border. |
+| **Mures**, **Tisza**, **Drava**, **Sava**, **Morava**, **Prut** | Central and eastern Europe | ![Tisza at Szeged](images/eu-tisza.jpg){: .place-thumb } Major **Danube tributaries**. The **Tisza** is Hungary's second river; the **Prut** is the **Romania–Moldova** border. |
 | **Maritsa** (*Evros, Meriç*) | Bulgaria, Greece, Türkiye | The **Greece–Türkiye** land border. |
 | **Narva** | Estonia, Russia | **Narva** and **Ivangorod** fortresses face each other across it. |
 | **Kemijoki**, **Torne** | Finland, Sweden | The **Torne** forms the **Sweden–Finland** border. |
