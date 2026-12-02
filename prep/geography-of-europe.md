@@ -150,39 +150,39 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Alps** | **8 countries**: France, Switzerland, Italy, Monaco, Liechtenstein, Austria, Germany, Slovenia | **Mont Blanc** (4,806 m), France–Italy | ![The Alps from space](images/eu-alps.jpg){: .place-thumb } Europe's best-known range, about **1,200 km** long. **82** peaks over 4,000 m. The **Matterhorn** (4,478 m), Switzerland–Italy, first climbed in **1865** by **Edward Whymper** (four of his party died on the descent); it is the **Toblerone** mountain and the **Paramount Pictures** logo is often said to be based on it.\* **Hannibal** crossed the Alps with **elephants** (**218 BC**). **Ötzi** the Iceman (about **3300 BC**) was found in the **Ötztal Alps** in **1991**. The **Eiger**'s **North Face** ("**Mordwand**", murder wall). The **Gotthard Base Tunnel** (**57 km**, **2016**) is the world's longest rail tunnel. **Chamonix** hosted the **first Winter Olympics** (**1924**). Mont Blanc was first climbed in **1786** (**Jacques Balmat** and **Michel-Gabriel Paccard**), often called the birth of **mountaineering**. |
 | **Pyrenees** | **France–Spain** (with **Andorra** in between) | **Aneto** (3,404 m), Spain | ![Pyrenees from the air](images/eu-pyrenees.jpg){: .place-thumb } Named after **Pyrene**, a princess in Greek myth (Hercules' lover).\* The **Basque** country straddles the western end. The **Tour de France**'s mountain stages (**Col du Tourmalet**). The **Treaty of the Pyrenees** (**1659**) set the border. |
 | **Carpathians** | **7 countries**: Czech Republic, Slovakia, Poland, Ukraine, Romania, Hungary, Serbia | **Gerlachovský štít** (2,655 m), **Tatras**, Slovakia | ![Morskie Oko in the Tatras](images/eu-carpathians.jpg){: .place-thumb } One of Europe's longest ranges (about **1,500 km**). **Transylvania** ("beyond the forest") and **Bran Castle**, sold as "**Dracula's castle**". The **Tatras** are the highest part. Most of Europe's **brown bears**, **wolves** and **lynx** live here. |
-| **Caucasus** | **Russia, Georgia, Azerbaijan, Armenia** | **Elbrus** (5,642 m), Russia | Sometimes counted as the **Europe–Asia** boundary. In myth, **Prometheus** was chained here for stealing fire. Gives its name to the "**Caucasian**" race classification (Blumenbach, 1795). The **Kazbek** (5,054 m). |
-| **Urals** | **Russia** (and Kazakhstan) | **Narodnaya** (1,895 m) | The **Europe–Asia** boundary, about **2,500 km** long. Rich in minerals: **Yekaterinburg**, where the **Romanovs** were executed in **1918**. |
-| **Apennines** | **Italy**, the "backbone" of the peninsula, plus **San Marino** | **Corno Grande** (2,912 m), Gran Sasso | Give the **Apennine Peninsula** its name. **San Marino** sits on **Monte Titano**. |
-| **Scandinavian Mountains** (Scandes, *Kjølen*) | **Norway, Sweden, Finland** | **Galdhøpiggen** (2,469 m), Norway | The highest in **Northern Europe**. Carved the **fjords**. |
+| **Caucasus** | **Russia, Georgia, Azerbaijan, Armenia** | **Elbrus** (5,642 m), Russia | ![Caucasus from Elbrus](images/eu-caucasus.jpg){: .place-thumb } Sometimes counted as the **Europe–Asia** boundary. In myth, **Prometheus** was chained here for stealing fire. Gives its name to the "**Caucasian**" race classification (Blumenbach, 1795). The **Kazbek** (5,054 m). |
+| **Urals** | **Russia** (and Kazakhstan) | **Narodnaya** (1,895 m) | ![Circumpolar Urals](images/eu-urals.jpg){: .place-thumb } The **Europe–Asia** boundary, about **2,500 km** long. Rich in minerals: **Yekaterinburg**, where the **Romanovs** were executed in **1918**. |
+| **Apennines** | **Italy**, the "backbone" of the peninsula, plus **San Marino** | **Corno Grande** (2,912 m), Gran Sasso | ![Gran Sasso, Apennines](images/eu-apennines.jpg){: .place-thumb } Give the **Apennine Peninsula** its name. **San Marino** sits on **Monte Titano**. |
+| **Scandinavian Mountains** (Scandes, *Kjølen*) | **Norway, Sweden, Finland** | **Galdhøpiggen** (2,469 m), Norway | ![Áhkká, Swedish Lapland](images/eu-scandes.jpg){: .place-thumb } The highest in **Northern Europe**. Carved the **fjords**. |
 | **Balkan Mountains** (*Stara Planina*) | **Bulgaria, Serbia** | **Botev** (2,376 m) | Give the **Balkans** their name (Turkish "**chain of wooded mountains**"). |
-| **Dinaric Alps** | Slovenia, Croatia, Bosnia, Montenegro, Albania, Serbia, Kosovo | **Maja Jezercë** (2,694 m), Albania | **Karst** limestone landscape; **karst** is named after the **Kras** plateau in Slovenia. |
-| **Rila** and **Pirin** | **Bulgaria** | **Musala** (2,925 m) | The highest peak in the **Balkans**. **Rila Monastery** (UNESCO). |
-| **Pindus** | **Greece, Albania** | **Smolikas** (2,637 m) | Greece's highest peak, **Mount Olympus** (2,917 m), home of the **gods**, is a separate massif. |
-| **Sierra Nevada** | **Spain** | **Mulhacén** (3,479 m) | The highest point of **mainland Spain**; the **Alhambra** sits below it. Spain's highest point overall is **Teide** (3,715 m) on **Tenerife**, a volcano. |
-| **Massif Central** | **France** | **Puy de Sancy** (1,886 m) | Old **volcanoes** (the **Chaîne des Puys**, UNESCO); the **Puy de Dôme**. Source of the **Loire**. **Michelin** (Clermont-Ferrand) and **Volvic** water come from here. |
-| **Jura** | **France–Switzerland** | **Crêt de la Neige** (1,720 m) | Gave its name to the **Jurassic** period. Centre of **Swiss watchmaking** (Vallée de Joux). |
-| **Vosges** and **Black Forest** | France; Germany | **Grand Ballon**; **Feldberg** | Face each other across the **Rhine** valley. The Black Forest gives the **cuckoo clock** and **Black Forest gateau**, and the source of the **Danube**. |
-| **Harz** | **Germany** | **Brocken** (1,141 m) | Witches meet on the Brocken on **Walpurgis Night**; it appears in **Goethe**'s ***Faust***. The **Brocken spectre** optical effect. |
-| **Grampians** and **Highlands** | **Scotland** | **Ben Nevis** (1,345 m) | The **UK's highest mountain**. **Snowdon** (*Yr Wyddfa*, 1,085 m) is the highest in **Wales**; **Scafell Pike** (978 m) in **England**; **Slieve Donard** (850 m) in **Northern Ireland**; **Carrauntoohil** (1,039 m) in **Ireland**. The **Three Peaks Challenge**. |
-| **Sudetes** and **Ore Mountains** | Czech Republic, Poland, Germany | **Sněžka** (1,603 m) | The **Sudetenland** crisis (**1938**, **Munich Agreement**). |
+| **Dinaric Alps** | Slovenia, Croatia, Bosnia, Montenegro, Albania, Serbia, Kosovo | **Maja Jezercë** (2,694 m), Albania | ![Orjen, Dinaric Alps](images/eu-dinaric-alps.jpg){: .place-thumb } **Karst** limestone landscape; **karst** is named after the **Kras** plateau in Slovenia. |
+| **Rila** and **Pirin** | **Bulgaria** | **Musala** (2,925 m) | ![Strashnoto Lake, Rila](images/eu-rila.jpg){: .place-thumb } The highest peak in the **Balkans**. **Rila Monastery** (UNESCO). |
+| **Pindus** | **Greece, Albania** | **Smolikas** (2,637 m) | ![Pindus mountains](images/eu-pindus.jpg){: .place-thumb } Greece's highest peak, **Mount Olympus** (2,917 m), home of the **gods**, is a separate massif. |
+| **Sierra Nevada** | **Spain** | **Mulhacén** (3,479 m) | ![Sierra Nevada, Granada](images/eu-sierra-nevada.jpg){: .place-thumb } The highest point of **mainland Spain**; the **Alhambra** sits below it. Spain's highest point overall is **Teide** (3,715 m) on **Tenerife**, a volcano. |
+| **Massif Central** | **France** | **Puy de Sancy** (1,886 m) | ![Puy de Sancy, Massif Central](images/eu-massif-central.jpg){: .place-thumb } Old **volcanoes** (the **Chaîne des Puys**, UNESCO); the **Puy de Dôme**. Source of the **Loire**. **Michelin** (Clermont-Ferrand) and **Volvic** water come from here. |
+| **Jura** | **France–Switzerland** | **Crêt de la Neige** (1,720 m) | ![Jura mountains](images/eu-jura.jpg){: .place-thumb } Gave its name to the **Jurassic** period. Centre of **Swiss watchmaking** (Vallée de Joux). |
+| **Vosges** and **Black Forest** | France; Germany | **Grand Ballon**; **Feldberg** | ![Black Forest](images/eu-black-forest.jpg){: .place-thumb } Face each other across the **Rhine** valley. The Black Forest gives the **cuckoo clock** and **Black Forest gateau**, and the source of the **Danube**. |
+| **Harz** | **Germany** | **Brocken** (1,141 m) | ![Harz](images/eu-harz.jpg){: .place-thumb } Witches meet on the Brocken on **Walpurgis Night**; it appears in **Goethe**'s ***Faust***. The **Brocken spectre** optical effect. |
+| **Grampians** and **Highlands** | **Scotland** | **Ben Nevis** (1,345 m) | ![Ben Nevis, Highlands](images/eu-ben-nevis.jpg){: .place-thumb } The **UK's highest mountain**. **Snowdon** (*Yr Wyddfa*, 1,085 m) is the highest in **Wales**; **Scafell Pike** (978 m) in **England**; **Slieve Donard** (850 m) in **Northern Ireland**; **Carrauntoohil** (1,039 m) in **Ireland**. The **Three Peaks Challenge**. |
+| **Sudetes** and **Ore Mountains** | Czech Republic, Poland, Germany | **Sněžka** (1,603 m) | ![Śnieżne Kotły, Sudetes](images/eu-sudetes.jpg){: .place-thumb } The **Sudetenland** crisis (**1938**, **Munich Agreement**). |
 
 ### Peaks and passes worth knowing
 
 | Peak or pass | Trivia |
 | --- | --- |
-| **Matterhorn** (4,478 m) | Switzerland–Italy; **Zermatt** is a car-free village below it. Italian name **Monte Cervino**. |
-| **Mont Blanc** (4,806 m) | "**White mountain**"; France and Italy have long disputed who owns its **summit**. The **Mont Blanc Tunnel** (1965). |
-| **Jungfrau** (4,158 m) | "**Maiden**"; the **Jungfraujoch** railway station (3,454 m) is the highest in Europe, the "**Top of Europe**". |
-| **Eiger** (3,967 m) | "**Ogre**"; its **North Face** was first climbed in **1938**. |
-| **Grossglockner** (3,798 m) | **Austria's** highest peak. |
-| **Zugspitze** (2,962 m) | **Germany's** highest peak, on the Austrian border. |
-| **Triglav** (2,864 m) | **Slovenia**'s highest peak; it is on the **flag and coat of arms**. A Slovene tradition says you must climb it once to be a true Slovene. |
+| **Matterhorn** (4,478 m) | ![Matterhorn](images/eu-matterhorn.jpg){: .place-thumb } Switzerland–Italy; **Zermatt** is a car-free village below it. Italian name **Monte Cervino**. |
+| **Mont Blanc** (4,806 m) | ![Mont Blanc](images/eu-mont-blanc.jpg){: .place-thumb } "**White mountain**"; France and Italy have long disputed who owns its **summit**. The **Mont Blanc Tunnel** (1965). |
+| **Jungfrau** (4,158 m) | ![Jungfrau](images/eu-jungfrau.jpg){: .place-thumb } "**Maiden**"; the **Jungfraujoch** railway station (3,454 m) is the highest in Europe, the "**Top of Europe**". |
+| **Eiger** (3,967 m) | ![Eiger north face](images/eu-eiger.jpg){: .place-thumb } "**Ogre**"; its **North Face** was first climbed in **1938**. |
+| **Grossglockner** (3,798 m) | ![Grossglockner](images/eu-grossglockner.jpg){: .place-thumb } **Austria's** highest peak. |
+| **Zugspitze** (2,962 m) | ![Zugspitze](images/eu-zugspitze.jpg){: .place-thumb } **Germany's** highest peak, on the Austrian border. |
+| **Triglav** (2,864 m) | ![Triglav](images/eu-triglav.jpg){: .place-thumb } **Slovenia**'s highest peak; it is on the **flag and coat of arms**. A Slovene tradition says you must climb it once to be a true Slovene. |
 | **Olympus** (2,917 m) | Greece; home of the **twelve Olympian gods**. |
-| **Etna**, **Vesuvius**, **Stromboli** | Italian volcanoes; **Stromboli** is the "**Lighthouse of the Mediterranean**" for its constant eruptions. |
-| **Hekla**, **Eyjafjallajökull** | Iceland; Hekla was called the "**Gateway to Hell**" in the Middle Ages. **Eyjafjallajökull**'s **2010** ash cloud grounded European flights for days. |
-| **St Bernard Pass** | Switzerland–Italy; the **hospice** monks bred **St Bernard** rescue dogs (**Barry** saved about 40 people). **Napoleon** crossed it in **1800** (David's painting). |
-| **Brenner Pass** | Austria–Italy; the lowest main Alpine pass. Hitler and Mussolini met there (**1940**). |
-| **Simplon** and **Gotthard** | Swiss passes with record tunnels. |
+| **Etna**, **Vesuvius**, **Stromboli** | ![Etna above Catania](images/eu-etna.jpg){: .place-thumb } Italian volcanoes; **Stromboli** is the "**Lighthouse of the Mediterranean**" for its constant eruptions. |
+| **Hekla**, **Eyjafjallajökull** | ![Hekla](images/eu-hekla.jpg){: .place-thumb } Iceland; Hekla was called the "**Gateway to Hell**" in the Middle Ages. **Eyjafjallajökull**'s **2010** ash cloud grounded European flights for days. |
+| **St Bernard Pass** | ![Great St Bernard Pass](images/eu-st-bernard.jpg){: .place-thumb } Switzerland–Italy; the **hospice** monks bred **St Bernard** rescue dogs (**Barry** saved about 40 people). **Napoleon** crossed it in **1800** (David's painting). |
+| **Brenner Pass** | ![Brenner Pass](images/eu-brenner.jpg){: .place-thumb } Austria–Italy; the lowest main Alpine pass. Hitler and Mussolini met there (**1940**). |
+| **Simplon** and **Gotthard** | ![Simplon Pass](images/eu-simplon.jpg){: .place-thumb } Swiss passes with record tunnels. |
 | **Khyber Pass** | Not European (Afghanistan–Pakistan), but often in the same rounds. |
 
 ## Seas and oceans
