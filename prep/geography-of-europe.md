@@ -101,6 +101,10 @@ Europe's **rivers, mountains, seas, straits, lakes, islands and peninsulas**, wi
 
 ### Rivers of France
 
+![Map of the main rivers of France](images/eu-map-france-rivers.jpg)
+
+*France's great rivers: the Seine, Loire, Garonne and Dordogne flow west to the Atlantic and the Channel; the Rhône flows south to the Mediterranean; the Meuse and Rhine head north.*
+
 France has **four great rivers**, often asked as a set: the **Loire** (longest), the **Seine**, the **Rhône** and the **Garonne**. Most French *départements* are named after rivers.
 
 | River | Flows into | Cities | Trivia |
@@ -134,7 +138,7 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Tyne**, **Clyde**, **Mersey** | UK | ![Tyne bridges, Newcastle](images/eu-tyne.jpg){: .place-thumb } **Newcastle**, **Glasgow** (shipbuilding), **Liverpool** (the "**Mersey Beat**" of the Beatles). |
 | **Avon** | England | ![Avon Gorge, Bristol](images/eu-avon.jpg){: .place-thumb } **Stratford-upon-Avon**, **Shakespeare**'s birthplace; "Avon" is Welsh *afon*, "**river**", so "River Avon" means "River River". |
 | **Guadiana** | Spain, Portugal | ![Guadiana](images/eu-guadiana.jpg){: .place-thumb } Forms part of the **Spain–Portugal** border. |
-| **Minho** (*Miño*) | Spain, Portugal | The northern Spain–Portugal border. |
+| **Minho** (*Miño*) | Spain, Portugal | ![Minho at Tui](images/eu-minho.jpg){: .place-thumb } The northern Spain–Portugal border. |
 | **Mures**, **Tisza**, **Drava**, **Sava**, **Morava**, **Prut** | Central and eastern Europe | ![Tisza at Szeged](images/eu-tisza.jpg){: .place-thumb } Major **Danube tributaries**. The **Tisza** is Hungary's second river; the **Prut** is the **Romania–Moldova** border. |
 | **Maritsa** (*Evros, Meriç*) | Bulgaria, Greece, Türkiye | ![Source of the Maritsa](images/eu-maritsa.jpg){: .place-thumb } The **Greece–Türkiye** land border. |
 | **Narva** | Estonia, Russia | ![Narva River](images/eu-narva.jpg){: .place-thumb } **Narva** and **Ivangorod** fortresses face each other across it. |
@@ -145,6 +149,10 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 
 ## Mountains
 
+![Relief map of the Alps](images/eu-map-alps.jpg)
+
+*The Alps arc about 1,200 km from the Mediterranean near Nice to Vienna, with the Po valley to the south.*
+
 | Range | Where | Highest peak | Trivia |
 | --- | --- | --- | --- |
 | **Alps** | **8 countries**: France, Switzerland, Italy, Monaco, Liechtenstein, Austria, Germany, Slovenia | **Mont Blanc** (4,806 m), France–Italy | ![The Alps from space](images/eu-alps.jpg){: .place-thumb } Europe's best-known range, about **1,200 km** long. **82** peaks over 4,000 m. The **Matterhorn** (4,478 m), Switzerland–Italy, first climbed in **1865** by **Edward Whymper** (four of his party died on the descent); it is the **Toblerone** mountain and the **Paramount Pictures** logo is often said to be based on it.\* **Hannibal** crossed the Alps with **elephants** (**218 BC**). **Ötzi** the Iceman (about **3300 BC**) was found in the **Ötztal Alps** in **1991**. The **Eiger**'s **North Face** ("**Mordwand**", murder wall). The **Gotthard Base Tunnel** (**57 km**, **2016**) is the world's longest rail tunnel. **Chamonix** hosted the **first Winter Olympics** (**1924**). Mont Blanc was first climbed in **1786** (**Jacques Balmat** and **Michel-Gabriel Paccard**), often called the birth of **mountaineering**. |
@@ -154,7 +162,7 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Urals** | **Russia** (and Kazakhstan) | **Narodnaya** (1,895 m) | ![Circumpolar Urals](images/eu-urals.jpg){: .place-thumb } The **Europe–Asia** boundary, about **2,500 km** long. Rich in minerals: **Yekaterinburg**, where the **Romanovs** were executed in **1918**. |
 | **Apennines** | **Italy**, the "backbone" of the peninsula, plus **San Marino** | **Corno Grande** (2,912 m), Gran Sasso | ![Gran Sasso, Apennines](images/eu-apennines.jpg){: .place-thumb } Give the **Apennine Peninsula** its name. **San Marino** sits on **Monte Titano**. |
 | **Scandinavian Mountains** (Scandes, *Kjølen*) | **Norway, Sweden, Finland** | **Galdhøpiggen** (2,469 m), Norway | ![Áhkká, Swedish Lapland](images/eu-scandes.jpg){: .place-thumb } The highest in **Northern Europe**. Carved the **fjords**. |
-| **Balkan Mountains** (*Stara Planina*) | **Bulgaria, Serbia** | **Botev** (2,376 m) | Give the **Balkans** their name (Turkish "**chain of wooded mountains**"). |
+| **Balkan Mountains** (*Stara Planina*) | **Bulgaria, Serbia** | **Botev** (2,376 m) | ![Botev Peak, Balkan Mountains](images/eu-balkan-mts.jpg){: .place-thumb } Give the **Balkans** their name (Turkish "**chain of wooded mountains**"). |
 | **Dinaric Alps** | Slovenia, Croatia, Bosnia, Montenegro, Albania, Serbia, Kosovo | **Maja Jezercë** (2,694 m), Albania | ![Orjen, Dinaric Alps](images/eu-dinaric-alps.jpg){: .place-thumb } **Karst** limestone landscape; **karst** is named after the **Kras** plateau in Slovenia. |
 | **Rila** and **Pirin** | **Bulgaria** | **Musala** (2,925 m) | ![Strashnoto Lake, Rila](images/eu-rila.jpg){: .place-thumb } The highest peak in the **Balkans**. **Rila Monastery** (UNESCO). |
 | **Pindus** | **Greece, Albania** | **Smolikas** (2,637 m) | ![Pindus mountains](images/eu-pindus.jpg){: .place-thumb } Greece's highest peak, **Mount Olympus** (2,917 m), home of the **gods**, is a separate massif. |
@@ -177,7 +185,7 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Grossglockner** (3,798 m) | ![Grossglockner](images/eu-grossglockner.jpg){: .place-thumb } **Austria's** highest peak. |
 | **Zugspitze** (2,962 m) | ![Zugspitze](images/eu-zugspitze.jpg){: .place-thumb } **Germany's** highest peak, on the Austrian border. |
 | **Triglav** (2,864 m) | ![Triglav](images/eu-triglav.jpg){: .place-thumb } **Slovenia**'s highest peak; it is on the **flag and coat of arms**. A Slovene tradition says you must climb it once to be a true Slovene. |
-| **Olympus** (2,917 m) | Greece; home of the **twelve Olympian gods**. |
+| **Olympus** (2,917 m) | ![Mount Olympus](images/eu-olympus.jpg){: .place-thumb } Greece; home of the **twelve Olympian gods**. |
 | **Etna**, **Vesuvius**, **Stromboli** | ![Etna above Catania](images/eu-etna.jpg){: .place-thumb } Italian volcanoes; **Stromboli** is the "**Lighthouse of the Mediterranean**" for its constant eruptions. |
 | **Hekla**, **Eyjafjallajökull** | ![Hekla](images/eu-hekla.jpg){: .place-thumb } Iceland; Hekla was called the "**Gateway to Hell**" in the Middle Ages. **Eyjafjallajökull**'s **2010** ash cloud grounded European flights for days. |
 | **St Bernard Pass** | ![Great St Bernard Pass](images/eu-st-bernard.jpg){: .place-thumb } Switzerland–Italy; the **hospice** monks bred **St Bernard** rescue dogs (**Barry** saved about 40 people). **Napoleon** crossed it in **1800** (David's painting). |
@@ -186,6 +194,18 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Khyber Pass** | ![Khyber Pass](images/eu-khyber.jpg){: .place-thumb } Not European (Afghanistan–Pakistan), but often in the same rounds. |
 
 ## Seas and oceans
+
+![Map of the Mediterranean and its seas](images/eu-map-mediterranean.jpg)
+
+*The Mediterranean and its arms: the Alboran, Balearic, Ligurian, Tyrrhenian, Adriatic, Ionian and Aegean seas, linked to the Black Sea through the Turkish Straits.*
+
+![Map of the Black Sea](images/eu-map-black-sea.png)
+
+*The Black Sea, with the Sea of Azov to the north (through the Kerch Strait) and the Sea of Marmara to the south-west.*
+
+![Map of the Caspian Sea](images/eu-map-caspian.png)
+
+*The Caspian Sea, the world's largest lake, bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan; the Volga and Ural flow into it from the north.*
 
 | Sea | Where | Trivia |
 | --- | --- | --- |
@@ -211,11 +231,19 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 
 ## Straits, channels and isthmuses
 
+![Map of the Turkish Straits](images/eu-map-turkish-straits.png)
+
+*The Turkish Straits: the Bosphorus (at Istanbul, red), the Sea of Marmara and the Dardanelles (at Çanakkale, yellow) link the Black Sea to the Aegean.*
+
+![The Strait of Gibraltar from space](images/eu-map-gibraltar.jpg)
+
+*The Strait of Gibraltar seen from the Space Shuttle, with Spain and Morocco on either side of the narrow gateway between the Atlantic and the Mediterranean.*
+
 | Strait | Connects / separates | Trivia |
 | --- | --- | --- |
 | **Bosphorus** (*İstanbul Boğazı*) | Links the **Black Sea** and the **Sea of Marmara**; separates **European** and **Asian Istanbul** | ![Bosphorus Bridge, Istanbul](images/eu-bosphorus.jpg){: .place-thumb } Greek "**ox ford**" (*bous* + *poros*): **Io**, turned into a cow, swam across it.\* About **31 km** long and as narrow as **700 m**. Three suspension bridges (**15 July Martyrs**, **Fatih Sultan Mehmet**, **Yavuz Sultan Selim**) and the **Marmaray** rail tunnel (**2013**) cross it. The **Montreux Convention** (**1936**) governs passage of warships through it and the Dardanelles. **Istanbul** is the only major city on **two continents**. |
 | **Dardanelles** (*Çanakkale Boğazı*, the **Hellespont**) | Links the **Sea of Marmara** and the **Aegean** | ![1915 Çanakkale Bridge over the Dardanelles](images/eu-dardanelles.jpg){: .place-thumb } Named after the ancient city of **Dardanus**. **Hellespont** = "**sea of Helle**", who fell from the golden-fleeced ram here. **Leander** swam it nightly to see **Hero**, and **Lord Byron** swam it in **1810**. **Xerxes** built a **bridge of boats** across it (**480 BC**). The **Gallipoli campaign** (**1915–16**), where **Mustafa Kemal (Atatürk)** made his name; **ANZAC Day** (25 April) remembers it. The **1915 Çanakkale Bridge** (**2022**) is the world's **longest suspension bridge** span (2,023 m). |
-| **Strait of Gibraltar** | Links the **Atlantic** and the **Mediterranean**; separates **Spain** and **Morocco** (Europe and **Africa**) | About **13 km** wide at its narrowest. The **Pillars of Hercules**: the **Rock of Gibraltar** and **Jebel Musa** (or Monte Hacho), Morocco; legend says **Hercules** smashed through a mountain to make it. Gibraltar comes from Arabic ***Jabal Tariq***, "**Tariq's mountain**", after **Tariq ibn Ziyad**, who invaded Spain in **711**. Gibraltar has been British since the **Treaty of Utrecht** (**1713**); it has the only wild **monkeys** in Europe (**Barbary macaques**). **Ceuta** and **Melilla** are Spanish cities on the African side. |
+| **Strait of Gibraltar** | Links the **Atlantic** and the **Mediterranean**; separates **Spain** and **Morocco** (Europe and **Africa**) | ![Rock of Gibraltar](images/eu-gibraltar.jpg){: .place-thumb } About **13 km** wide at its narrowest. The **Pillars of Hercules**: the **Rock of Gibraltar** and **Jebel Musa** (or Monte Hacho), Morocco; legend says **Hercules** smashed through a mountain to make it. Gibraltar comes from Arabic ***Jabal Tariq***, "**Tariq's mountain**", after **Tariq ibn Ziyad**, who invaded Spain in **711**. Gibraltar has been British since the **Treaty of Utrecht** (**1713**); it has the only wild **monkeys** in Europe (**Barbary macaques**). **Ceuta** and **Melilla** are Spanish cities on the African side. |
 | **English Channel** (*La Manche*, "**the sleeve**") | Links the **North Sea** and the **Atlantic**; separates **England** and **France** | ![English Channel from space](images/eu-channel.jpg){: .place-thumb } The **busiest shipping lane** in the world. The **Strait of Dover** (Pas de Calais) is its narrowest part, about **33 km**. The **Channel Tunnel** (**1994**, about **50 km**, **38 km undersea**, the world's longest undersea tunnel section). First swum by **Captain Matthew Webb** (**1875**); first flown by **Louis Blériot** (**1909**). The **Channel Islands** (**Jersey**, **Guernsey**) are **Crown Dependencies**, not part of the UK. The **D-Day** landings (**6 June 1944**) crossed it. |
 | **Strait of Messina** | Separates **Sicily** from **mainland Italy** (Calabria) | ![Strait of Messina](images/eu-messina.jpg){: .place-thumb } Home of the mythical monsters **Scylla and Charybdis** (*The Odyssey*): "**between Scylla and Charybdis**". About **3 km** wide. A **Messina Bridge** (would be the world's longest suspension span) has been planned for decades; work was approved in **2025**. |
 | **Strait of Otranto** | Links the **Adriatic** and **Ionian** seas; separates **Italy** and **Albania** | About **72 km** wide. |
@@ -298,9 +326,13 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 | **Cliffs of Moher** | ![Cliffs of Moher](images/eu-moher.jpg){: .place-thumb } Ireland's west coast; appear in ***Harry Potter and the Half-Blood Prince***. |
 | **Postojna Cave** | ![Postojna Cave](images/eu-postojna.jpg){: .place-thumb } Slovenia; home of the **olm**, a blind cave salamander nicknamed the "**human fish**". |
 | **Białowieża Forest** | ![Białowieża Forest](images/eu-bialowieza.jpg){: .place-thumb } **Poland–Belarus**: one of the last parts of Europe's primeval forest, home of the **European bison** (wisent). |
-| **Danube Delta**, **Camargue**, **Doñana** | Europe's great wetlands. |
+| **Danube Delta**, **Camargue**, **Doñana** | ![Danube Delta from space](images/eu-danube-delta.jpg){: .place-thumb } Europe's great wetlands. |
 
 ## Extreme points and borders
+
+![Map of the extreme points of Europe](images/eu-map-extreme-points.png)
+
+*Europe's extreme points, including Cabo da Roca (west), Punta de Tarifa (south) and Kinnarodden (north) on the mainland.*
 
 | Fact | Answer |
 | --- | --- |
@@ -324,3 +356,4 @@ France has **four great rivers**, often asked as a set: the **Loire** (longest),
 - [Wikipedia: List of straits](https://en.wikipedia.org/wiki/List_of_straits)
 - [Wikipedia: Extreme points of Europe](https://en.wikipedia.org/wiki/Extreme_points_of_Europe)
 
+*Image credits: all maps and photos are from [Wikimedia Commons](https://commons.wikimedia.org/), where they are in the public domain or freely licensed; see each file's Commons page for its author and licence.*
