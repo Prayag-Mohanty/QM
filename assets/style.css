@@ -352,7 +352,9 @@ svg { flex: none; }
 
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--line); background: var(--bg); padding: 20px 0; font-size: .9rem; margin-top: 24px; }
-.footer-inner { display: flex; justify-content: center; }
+.footer-inner { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px 20px; text-align: center; }
+.app-install[hidden], .app-install [hidden] { display: none; }
+.btn-link { background: none; border: 0; padding: 0; font: inherit; color: var(--accent, inherit); text-decoration: underline; cursor: pointer; }
 .footer p { margin: 4px 0; }
 .footer .brand { font-size: 1rem; }
 .footer .brand-mark { width: 26px; height: 26px; border-radius: 7px; font-size: .85rem; }

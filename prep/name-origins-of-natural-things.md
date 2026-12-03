@@ -29,7 +29,29 @@ summary: "Where the names of animals, birds, sea creatures, plants, flowers, spi
 - **Yak**: from Tibetan *gyag* (properly the male; the female is a *dri*).
 - **Panda**: first the **red panda**; the giant panda borrowed the name later. Possibly from Nepali *nigalya ponya*, "bamboo-eater".†
 - **Platypus**: Greek "**flat foot**". The name was already taken by a beetle genus, so its scientific name is ***Ornithorhynchus*** ("bird snout").
-- **Dinosaur**: coined by **Richard Owen** (**1842**): Greek *deinos* ("terrible", in the sense of awesome) + *sauros* (lizard).
+
+- **Elephant**: Greek *elephas*, which also meant **ivory**; its origin is unknown. **Pachyderm** is Greek for "**thick-skinned**".
+- **Giraffe**: Arabic ***zarāfa***. The older English name was **camelopard** ("camel-leopard", for its long neck and spots), which survives in the constellation **Camelopardalis**.
+- **Zebra**: Portuguese/Spanish *zevra*, once the name of a wild ass in Iberia.†
+- **Camel**: from a Semitic word (Hebrew/Arabic *gamal*). **Dromedary**: Greek *dromas*, "**runner**". **Bactrian**: from Bactria (see below).
+- **Buffalo**: Portuguese *búfalo*, from Greek *boubalos* (an African antelope). The American "buffalo" is really a **bison**.
+- **Tiger**: Greek *tigris*, perhaps from an Iranian word for "**arrow**", for its speed; the river **Tigris** may share the root.†
+- **Panther**: Greek *panthēr*; the folk explanation "all-beast" (*pan* + *thēr*) is popular but false.
+- **Jackal**: Persian *shagāl*, from Sanskrit ***sṛgāla***.
+- **Chimpanzee**: from a Bantu language of Angola (*chimpenze*), often glossed "**mock man**".†
+- **Baboon**: Old French *babouin*, "**fool, grimacer**".†
+- **Lemur**: Latin ***lemures***, "**ghosts** of the dead", named by **Linnaeus** for their nocturnal habits, silent movement and shining eyes.
+- **Sloth**: Middle English "slowness", the same word as the deadly sin.
+- **Langur**: Sanskrit *lāṅgūla*, "**tailed**". **Nilgai**: Hindi "**blue cow**". **Loris**: Dutch *loeris*, "**clown**".†
+- **Pangolin**: Malay ***pengguling***, "**one who rolls up**", for curling into a scaly ball. It is the world's most trafficked mammal.
+- **Okapi**: from a language of the Ituri forest, **Congo**. Unknown to Western science until **1901** (Sir Harry Johnston); it is the giraffe's only living relative.
+- **Tapir**: Tupi *tapiira*. **Wombat**, **wallaby** and **dingo**: from **Dharug**, the Sydney language.
+- **Ferret**: Latin *furittus*, "**little thief**". **Gerbil**: "little **jerboa**" (Arabic *yarbūʿ*).
+- **Bat**: Old English called it *hrēremūs*, "**flutter-mouse**", like German ***Fledermaus***.
+- **Badger**: perhaps from the white "**badge**" on its face.†
+- **Civet**: Arabic *zabād*. Civet musk was a perfume base; **Kopi luwak** coffee passes through the Asian palm civet.
+- **Manatee**: Carib *manattí*, linked by folk etymology to Latin *manus* (hand), for its flippers. **Dugong**: Malay *duyung*, "**lady of the sea**". Their order, **Sirenia**, is named after the Sirens: sailors' "mermaid" sightings are often put down to them.
+- **Echidna**: named after **Echidna**, the Greek monster that was half woman, half snake.
 
 ## Sea creatures
 
@@ -43,6 +65,18 @@ summary: "Where the names of animals, birds, sea creatures, plants, flowers, spi
 - **Lobster**: Old English *loppestre*, from Latin ***locusta***, which meant both locust and lobster.
 - **Krill**: Norwegian "**small fry**" (young fish).
 - **Barracuda**: Spanish, probably from a Caribbean language.
+- **Oyster**: Greek *ostreon*, related to *osteon* (**bone**), for its hard shell. **Clam**: the shell that **clamps** shut.
+- **Sea urchin**: *urchin* was the old word for a **hedgehog** (Old French *herichon*); street urchins came later.
+- **Halibut**: "**holy flatfish**" (*haly* = holy + *butt* = flatfish), as it was eaten on holy days.
+- **Sardine**: from **Sardinia**.
+- **Salmon**: Latin *salmo*, often linked to *salire*, "**to leap**".†
+- **Piranha**: Tupi, "**tooth fish**".†
+- **Manta ray**: Spanish *manta*, "**blanket, cloak**", for its huge flat shape.
+- **Plankton**: Greek *planktos*, "**drifting, wandering**". **Planet** comes from the same root ("wanderer").
+- **Nautilus**: Greek "**sailor**". It gave its name to **Captain Nemo**'s submarine in Jules Verne and to **USS *Nautilus***, the first nuclear-powered submarine (1954), which was the first to reach the North Pole under the ice (1958).
+- **Medusa**: the free-swimming jellyfish stage is named after the Gorgon **Medusa**, for its snake-like tentacles.
+- **Kraken**: Norwegian *krake*, the sea monster of Scandinavian legend, probably inspired by the **giant squid**.
+- **Shark**: origin unknown. One theory links it to Mayan *xoc*, but it was used in English before contact with the Maya.†
 
 ## Reptiles and amphibians
 
@@ -54,6 +88,26 @@ summary: "Where the names of animals, birds, sea creatures, plants, flowers, spi
 - **Cobra**: Portuguese ***cobra de capelo***, "**snake with a hood**". The **king cobra** isn't a true cobra: its genus, ***Ophiophagus***, means "snake-eater".
 - **Anaconda**: originally a name for a **Sri Lankan** snake, perhaps from Tamil *ānaikkonṟān*, "**elephant killer**", or Sinhala *henakandaya*; later moved to the South American boa.†
 - **Salamander**: in legend it lived in fire, which is why **asbestos** was once called "salamander's wool".
+- **Tortoise**: probably from Latin *tartaruchus*, "**of Tartarus**" (the underworld): in early Christian symbolism the tortoise stood for evil.†
+- **Viper**: Latin *vipera*, from *vivus* + *parere*, "**bearing live young**", since most vipers give birth rather than lay eggs.
+- **Gecko**: Malay *gekoq*, imitating its **call**.
+- **Mamba**: Zulu *imamba*. **Krait**: Hindi *karait*.
+- **Dragon**: Greek *drakōn*, "serpent", probably from *derkesthai*, "**to see clearly**". The **Komodo dragon** is named after its island.
+- **Basilisk**: Greek *basiliskos*, "**little king**", for the crown-like crest of the legendary serpent (and the real lizard that runs on water).
+- **Axolotl**: Nahuatl, usually explained as "**water dog**" (*ā* = water + *xōlōtl*), after **Xolotl**, the Aztec god said to have turned into one to escape sacrifice.
+- **Newt**: Old English *efte* (eft). "**An ewt**" was heard as "**a newt**": the reverse of *a norange* → *an orange*.
+- **Tadpole**: Middle English *tadde* (toad) + *pol* (**head**): "**toad-head**".
+
+## Dinosaurs and prehistoric animals
+
+- **Dinosaur**: coined by **Richard Owen** (**1842**): Greek *deinos* ("terrible", in the sense of awesome) + *sauros* (lizard).
+- **Tyrannosaurus rex**: "**tyrant lizard king**" (Henry Fairfield Osborn, **1905**).
+- **Triceratops**: "**three-horned face**". **Stegosaurus**: "**roof lizard**", as its plates were first thought to lie flat like roof tiles.
+- **Velociraptor**: "**swift thief**". **Brontosaurus**: "**thunder lizard**", sunk into *Apatosaurus* for a century and revived as its own genus in **2015**.
+- **Pterodactyl**: "**wing finger**". The wing was skin stretched from one hugely long fourth finger. Pterosaurs are not dinosaurs.
+- **Megalosaurus** ("great lizard", **1824**, William Buckland) was the **first dinosaur** given a scientific name. **Iguanodon** ("iguana tooth", Gideon Mantell) was second.
+- **Mammoth**: Russian *mamont*, probably from a Siberian (Mansi) word, sometimes glossed "**earth horn**", since frozen tusks were dug out of the ground.†
+- **Mastodon**: Greek "**nipple tooth**" (*mastos* + *odous*), named by **Georges Cuvier** for the cone-shaped cusps on its molars.
 
 ## Birds
 
@@ -67,8 +121,20 @@ summary: "Where the names of animals, birds, sea creatures, plants, flowers, spi
 - **Toucan**: Tupi *tukana*. **Kiwi** is Māori, imitating its call.
 - **Mynah**: Hindi *mainā*. **Bulbul**: Persian.
 - **Pigeon**: Latin *pipio*, "**young chirping bird**". **Cuckoo**, **hoopoe** (*upupa*) and **chickadee** imitate their calls.
+- **Pheasant**: Greek *phasianos*, "**bird of the Phasis**", the river (now the Rioni, Georgia) of ancient **Colchis**, the land of the Golden Fleece.
+- **Partridge**: Greek *perdix*, linked to *perdesthai*, "**to fart**", for the whirring noise of its wings as it takes off.
+- **Nightingale**: Old English *niht* + *galan* (to sing): "**night singer**". Only the male sings, often at night.
+- **Crane**: the lifting machine is named after the long-necked bird. **Cranberry** is "crane berry" (the flower looks like a crane's head), and **pedigree** is French ***pied de grue***, "**crane's foot**", for the three-line mark used in family trees.
+- **Pelican**: Greek *pelekan*, probably from *pelekys*, "**axe**", for the bill.†
+- **Falcon**: Latin *falco*, often linked to *falx*, "**sickle**", for its curved talons or wings.†
+- **Birds with personal names**: **robin** (pet form of Robert; *robin redbreast*), **magpie** (*Mag* for Margaret + *pie*, the old name for the bird), **jackdaw** (*Jack* + *daw*), and perhaps **parrot** (French *Pierrot*, "little Peter").†
+- **Petrel**: said to be named after **St Peter**, who walked on water, as petrels seem to patter across the waves.†
+- **Booby**: Spanish *bobo*, "**fool**", because the birds were so tame that sailors caught them by hand.
+- **Rhea**: named after **Rhea**, the Titan mother of Zeus. **Cassowary**: Malay *kasuari*. **Cockatoo**: Malay *kakatua*.
+- **Condor**: Quechua *kuntur*. **Quetzal**: Nahuatl *quetzalli*, "**tail feather**"; it is Guatemala's national bird and its **currency**.
+- **Peacock**: *pea* is from Latin ***pavo***. India adopted it as the **national bird** in **1963**.
 
-## Insects and spiders
+## Insects, spiders and other creepy-crawlies
 
 - **Ladybird / ladybug**: "**Our Lady's bird**", after the **Virgin Mary**. Medieval farmers prayed to Mary when aphids attacked, and the beetles came. The red wings stood for her cloak and the seven spots for her **Seven Sorrows**.
 - **Tarantula**: named after **Taranto**, Italy. Its bite (actually from a wolf spider) was believed to cause "tarantism", cured by frenzied dancing: the ***tarantella***.
@@ -77,6 +143,19 @@ summary: "Where the names of animals, birds, sea creatures, plants, flowers, spi
 - **Mosquito**: Spanish/Portuguese "**little fly**". **Cockroach**: Spanish ***cucaracha***.
 - **Termite**: Latin *termes*, "**woodworm**".
 - **Arachnid**: **Arachne**, the weaver who challenged **Athena** and was turned into a spider. **Spider** itself is Old English *spīthra*, "**spinner**".
+- **Scorpion**: Greek ***skorpios***, Latin *scorpio*; the deeper origin is unknown. In Greek myth **Gaia** (or Artemis) sent a scorpion to kill the boastful hunter **Orion**, and both were put in the sky on opposite sides, so **Scorpius rises as Orion sets** and they are never seen together. Scorpions **glow blue-green under ultraviolet light**, and the sting (*telson*) is at the tip of the tail. The Romans also called a bolt-throwing catapult a *scorpio*.
+- **Centipede**: Latin "**hundred feet**". **Millipede**: "**thousand feet**". Neither fits: centipedes always have an odd number of leg pairs, so never exactly 100 legs, and no millipede had 1,000 legs until ***Eumillipes persephone***, found in a mine in Western Australia in **2021**, with up to **1,306**.
+- **Mantis**: Greek ***mantis***, "**prophet, seer**", for the praying pose of its front legs.
+- **Myrmidons**: Achilles' soldiers in the *Iliad*. In myth Zeus made them from **ants** (Greek *myrmex*) to repopulate the island of Aegina.
+- **Beetle**: Old English *bitula*, "**little biter**". The **scarab** was sacred in Egypt as **Khepri**, the god who rolled the sun across the sky like a dung ball.
+- **Butterfly**: Old English *buttorflēoge*. Theories include the **butter-yellow** brimstone butterfly, or the folk belief that witches took butterfly form to steal butter.†
+- **Cricket**: Old French *criquet*, from *criquer*, "**to creak**", imitating its chirp.
+- **Hornet**: Old English *hyrnet*, related to **horn**. **Apiary**: Latin *apis*, "bee".
+- **Louse**: plural **lice**. Its egg is a **nit**, hence **nitpicking**: combing out lice eggs one by one.
+- **Bug**: Middle English *bugge*, a **ghost or goblin** (as in **bugbear**). The computer "bug" story: in **1947** **Grace Hopper**'s team taped a real **moth** found in the Harvard Mark II into the logbook as the "first actual case of bug being found". Engineers had already used "bug" for faults since Edison's day.
+- **Silkworm**: *Bombyx mori*. *Bombyx* ("silkworm") gave *bombast*, originally cotton padding for clothes, then padded, inflated speech.
+- **Tsetse**: Tswana *tsetse*, imitating its buzz.
+- **Leech**: Old English *lǣce* also meant **physician**. Doctors were "leeches" because they used leeches to bleed patients.
 
 ## Fruits, vegetables and trees
 
