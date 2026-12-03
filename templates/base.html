@@ -23,6 +23,12 @@
 <script>try{if(top!==self){var d=document.documentElement;d.style.visibility="hidden";addEventListener("DOMContentLoaded",function(){var a=document.createElement("a");a.href=location.href;a.target="_top";a.rel="noopener";a.textContent="Open this page on {{ site.title }} \u2197";a.style.cssText="display:block;padding:24px;font:600 16px system-ui,sans-serif";document.body.replaceChildren(a);d.style.visibility="visible"})}}catch(e){}try{if(localStorage.getItem("qm-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <link rel="icon" href="{{ site.base }}assets/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="{{ site.base }}assets/apple-touch-icon.png">
+<link rel="manifest" href="{{ site.base }}manifest.webmanifest">
+<meta name="theme-color" content="#11163a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="{{ site.title }}">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }} — new quizzes" href="{{ site.url }}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,9 +69,11 @@
 <footer class="footer">
   <div class="wrap-wide footer-inner">
     <p class="muted small">© {{ site.year }} {{ site.author }}</p>
+    <p class="small app-install" data-app-install hidden><button class="btn-link" type="button" data-app-install-btn>Install the app</button><span class="muted" data-app-install-ios hidden>Install the app: tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.</span></p>
   </div>
 </footer>
 <script src="{{ asset("theme.js") }}"></script>
+<script src="{{ asset("app.js") }}" data-base="{{ site.base }}" defer></script>
 {% block scripts %}{% endblock %}
 </body>
 </html>

@@ -1238,6 +1238,25 @@ def build(site: dict) -> list[Quiz]:
         [{"id": u.id, "when": u.when.isoformat(timespec="minutes"), "event": u.event, "text": u.text[:140],
           "photo": u.photos[0] if u.photos else ""} for u in updates], indent=2, ensure_ascii=False), encoding="utf-8")
     write("404.html", "404.html", canonical=url)
+    write("offline/index.html", "offline.html", canonical=url)
+    # Installable app: manifest + service worker (pages are always fetched fresh
+    # when online, so the installed app updates itself with every publish).
+    (OUT_DIR / "manifest.webmanifest").write_text(json.dumps({
+        "name": site["title"], "short_name": site["title"],
+        "description": " ".join(str(site.get("description", "")).split()),
+        "id": base, "start_url": base, "scope": base, "display": "standalone",
+        "background_color": "#ffffff", "theme_color": "#11163a", "lang": site.get("language", "en"),
+        "icons": [
+            {"src": f"{base}assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": f"{base}assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+            {"src": f"{base}assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+        ],
+        "shortcuts": [
+            {"name": "Quiz Prep", "url": f"{base}prep/", "icons": [{"src": f"{base}assets/icon-192.png", "sizes": "192x192"}]},
+            {"name": "Topics", "url": f"{base}tags/", "icons": [{"src": f"{base}assets/icon-192.png", "sizes": "192x192"}]},
+        ],
+    }, indent=2, ensure_ascii=False), encoding="utf-8")
+    write("sw.js", "sw.js", version=dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S"))
     write("upload/index.html", "upload.html", canonical=page_url("upload/"))
 
     write("sitemap.xml", "sitemap.xml", quizzes=quizzes, tags=tags, updates=updates, articles=articles)
