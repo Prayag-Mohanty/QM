@@ -10,4 +10,4 @@ captions: ["","all smiles after a successful run!","w","gang gang",""]
 
 Another W at IIM Mumbai. Teamed up with Chinmay & Mrunal, and it was a peak combo!! Mayank was a great QM (maybe except that one question, which was purely bait). Topped the prelims & were in the lead throughout the finals. However, the folks from AFMC pulled off a heist to come in 2nd. 
 
-Well, at least Chinmay's wish came true. The questions were very high-quality ones.
+Well, at least Chinmay's wish came true, we beat AFMC lol. The questions were very high-quality ones.
