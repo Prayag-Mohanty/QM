@@ -4,7 +4,7 @@ category: Business
 group: "Banking, finance and markets"
 order: 10
 updated: 2026-12-17
-summary: "Every candlestick and chart pattern traders name, the Renko and Kagi charts, V-, W-, L- and K-shaped recoveries, the Laffer, Phillips, Lorenz and elephant curves, cricket's worm and Manhattan, and the famous infographics from Playfair to Nightingale and Minard, with pictures."
+summary: "Every candlestick and chart pattern traders name, from the hammer to the dead cat bounce, Bart Simpson and Darth Maul, plus market superstitions, the Renko and Kagi charts, V-, W-, L- and K-shaped recoveries, the Laffer, Phillips, Lorenz and elephant curves, cricket's worm and Manhattan, and the famous infographics from Playfair to Nightingale and Minard, with pictures."
 ---
 
 Quizzes love a picture: show a shape and ask for its name, its inventor or what it predicts. This page collects them. All the pictures are simplified diagrams drawn for this page, so they show the idea rather than real data. Green means a rising candle or bullish signal, red a falling one; the dashed blue box marks the pattern itself.
@@ -15,7 +15,9 @@ Quizzes love a picture: show a shape and ask for its name, its inventor or what 
 - **Wicks** (or shadows): thin lines above and below the body, reaching the day's **high** and **low**.
 - One candle shows four prices: **O**pen, **H**igh, **L**ow, **C**lose (**OHLC**).
 
-**Origin.** Candlestick charting is traditionally credited to **Munehisa Homma**, an 18th-century rice merchant from **Sakata** who traded at the **Dojima Rice Exchange** in **Osaka**. Dojima, officially recognised in **1730**, is often called the **world's first organised futures exchange**. Homma's trading rules are known as the "**Sakata rules**". Historians note that the candlestick charts themselves probably took their modern form later, in the Meiji era. The West learned them from **Steve Nison**'s book ***Japanese Candlestick Charting Techniques*** (**1991**).
+**Origin.** Candlestick charting is traditionally credited to **Munehisa Homma** (1724–1803), a rice merchant from **Sakata** who traded at the **Dojima Rice Exchange** in **Osaka** and is said to have made a fortune worth billions of today's dollars. Dojima, officially recognised in **1730**, is often called the **world's first organised futures exchange**. Homma's trading rules are known as the "**Sakata rules**", and he is said to have written ***The Fountain of Gold: The Three Monkey Record of Money*** (**1755**). **Steve Nison**, who introduced candlesticks to the West in ***Japanese Candlestick Charting Techniques*** (**1991**), thinks the charts themselves came later, probably **after 1850**.
+
+**K-line.** In China candlestick charts are called **K-line** charts (**K线**). The "K" is usually traced to the Japanese **罫** (*kei*), a ruled line, as in *keisen* (chart lines). So a "K graph" in a quiz is just a candlestick chart.
 
 **Japanese names worth knowing:** ***doji*** (同時) means "**at the same time**", because the open and close are the same. ***Marubozu*** means "**close-cropped**" or bald: no wicks. ***Harami*** means "**pregnant**": a small candle inside a big one.
 
@@ -33,7 +35,13 @@ Quizzes love a picture: show a shape and ask for its name, its inventor or what 
 | ![Long-legged doji](images/chart-cs-long-legged-doji.png){: .chart-thumb } | **Long-legged doji** | Strong indecision | Long wicks on both sides: big swings, no net change. |
 | ![Spinning top](images/chart-cs-spinning-top.png){: .chart-thumb } | **Spinning top** | Indecision | A small body with wicks of similar length on both sides. |
 | ![Bullish marubozu](images/chart-cs-bullish-marubozu.png){: .chart-thumb } | **Bullish marubozu** | Strong buying | A long green body with **no wicks**: it opened at the low and closed at the high. |
-| ![Bearish marubozu](images/chart-cs-bearish-marubozu.png){: .chart-thumb } | **Bearish marubozu** | Strong selling | A long red body with no wicks: opened at the high, closed at the low. |
+| ![Bearish marubozu](images/chart-cs-bearish-marubozu.png){: .chart-thumb } | **Bearish marubozu** | Strong selling | A long red body with no wicks: opened at the high, closed at the low. A long candle with short wicks is simply called a **big white candle** or **big black candle**. |
+| ![Long upper shadow](images/chart-cs-long-upper-shadow.png){: .chart-thumb } | **Long upper shadow** | Bearish near resistance | An upper wick that is two-thirds or more of the whole candle: buyers pushed up, sellers pushed back. |
+| ![Long lower shadow](images/chart-cs-long-lower-shadow.png){: .chart-thumb } | **Long lower shadow** | Bullish near support | A lower wick two-thirds or more of the candle: sellers pushed down, buyers pushed back. |
+| ![Shaven head](images/chart-cs-shaven-head.png){: .chart-thumb } | **Shaven head** | Strength | No upper wick: the candle closed at its high. |
+| ![Shaven bottom](images/chart-cs-shaven-bottom.png){: .chart-thumb } | **Shaven bottom** | Depends on context | No lower wick: the candle opened at its low. |
+| ![High-wave spinning top ("Darth Maul")](images/chart-cs-high-wave.png){: .chart-thumb } | **High-wave spinning top ("Darth Maul")** | Strong indecision | A tiny body with very long wicks on both sides. Traders nicknamed it **Darth Maul**, after the *Star Wars* villain's double-bladed lightsaber. |
+| ![Bullish belt hold](images/chart-cs-bullish-belt-hold.png){: .chart-thumb } | **Bullish belt hold** | Bullish reversal | After a fall, a long green candle that opens at its low and never looks back. The Japanese name ***yorikiri*** is a **sumo** term for pushing an opponent out of the ring by the belt. |
 
 ## Two-candle patterns
 
@@ -47,6 +55,19 @@ Quizzes love a picture: show a shape and ask for its name, its inventor or what 
 | ![Dark cloud cover](images/chart-cs-dark-cloud-cover.png){: .chart-thumb } | **Dark cloud cover** | Bearish reversal | The opposite of the piercing line: a red candle opens higher and closes below the middle of the green one, like a cloud rolling over. |
 | ![Tweezer top](images/chart-cs-tweezer-top.png){: .chart-thumb } | **Tweezer top** | Bearish reversal | Two candles with the **same high**, like the two arms of a pair of tweezers. |
 | ![Tweezer bottom](images/chart-cs-tweezer-bottom.png){: .chart-thumb } | **Tweezer bottom** | Bullish reversal | Two candles with the same low. |
+| ![Bullish harami cross](images/chart-cs-bullish-harami-cross.png){: .chart-thumb } | **Bullish harami cross** | Bullish reversal | A harami whose small second candle is a **doji**: a stronger signal than a plain harami. |
+| ![Bearish harami cross](images/chart-cs-bearish-harami-cross.png){: .chart-thumb } | **Bearish harami cross** | Bearish reversal | A big green candle followed by a doji inside its body. |
+| ![Doji star](images/chart-cs-doji-star.png){: .chart-thumb } | **Doji star** | Warning of reversal | A doji that **gaps** away from the previous candle. It needs the next candle to confirm. |
+| ![Rising window](images/chart-cs-rising-window.png){: .chart-thumb } | **Rising window** | Bullish continuation | The Japanese call a gap a **window** (*mado*). A rising window is a gap up, and it is expected to act as **support**. |
+| ![Falling window](images/chart-cs-falling-window.png){: .chart-thumb } | **Falling window** | Bearish continuation | A gap down, expected to act as **resistance**. |
+| ![On-neck line](images/chart-cs-on-neck.png){: .chart-thumb } | **On-neck line** | Bearish continuation | A red candle, then a small green one that closes right **at** the red candle's low. |
+| ![In-neck line](images/chart-cs-in-neck.png){: .chart-thumb } | **In-neck line** | Bearish continuation | Like the on-neck line, but the green candle closes slightly **into** the red body. |
+| ![Thrusting line](images/chart-cs-thrusting.png){: .chart-thumb } | **Thrusting line** | Weak bearish | The green candle closes well into the red body but **below its midpoint**: a failed piercing line. |
+| ![Judas candle](images/chart-cs-judas-candle.png){: .chart-thumb } | **Judas candle** | Capitulation | A big red candle, then a smaller green one whose lower wick is as long as the red candle: the last sellers give up. Named after **Judas**, the betrayer. |
+| ![Bullish kicker](images/chart-cs-bullish-kicker.png){: .chart-thumb } | **Bullish kicker** | Strong bullish reversal | A red candle, then a green candle that **gaps up above the red one's open**, usually both marubozu: the mood has flipped overnight, often on news. |
+| ![Separating lines](images/chart-cs-separating-lines.png){: .chart-thumb } | **Separating lines** | Continuation | Two opposite-coloured candles that **open at the same price** and move apart, the trend resuming. |
+| ![Homing pigeon](images/chart-cs-homing-pigeon.png){: .chart-thumb } | **Homing pigeon** | Bullish reversal | Like a bullish harami, but **both** candles are red: the small one "flies home" inside the big one. |
+| ![Matching low](images/chart-cs-matching-low.png){: .chart-thumb } | **Matching low** | Bullish reversal | Two red candles in a fall that **close at the same price**, making a floor. |
 
 ## Three-candle patterns
 
@@ -63,6 +84,28 @@ Quizzes love a picture: show a shape and ask for its name, its inventor or what 
 | ![Three outside down](images/chart-cs-three-outside-down.png){: .chart-thumb } | **Three outside down** | Bearish reversal | A bearish engulfing confirmed by a third red candle. |
 | ![Rising three methods](images/chart-cs-rising-three-methods.png){: .chart-thumb } | **Rising three methods** | Bullish continuation | A long green candle, three small red ones that stay within its range, then another long green: a pause in a rise. |
 | ![Falling three methods](images/chart-cs-falling-three-methods.png){: .chart-thumb } | **Falling three methods** | Bearish continuation | The mirror image in a fall. |
+| ![Morning doji star](images/chart-cs-morning-doji-star.png){: .chart-thumb } | **Morning doji star** | Bullish reversal | A morning star whose middle candle is a doji: more bullish than the ordinary version. |
+| ![Evening doji star](images/chart-cs-evening-doji-star.png){: .chart-thumb } | **Evening doji star** | Bearish reversal | An evening star with a doji in the middle. |
+| ![Two crows](images/chart-cs-two-crows.png){: .chart-thumb } | **Two crows** | Bearish reversal | A long green candle, then two red "crows": the first gaps up, the second opens inside it and closes inside the green body. |
+| ![Upside gap two crows](images/chart-cs-upside-gap-two-crows.png){: .chart-thumb } | **Upside gap two crows** | Bearish reversal | A long green candle, a small red one gapping up, then a bigger red one that **swallows** it but still closes above the green candle. |
+| ![Identical three crows](images/chart-cs-identical-three-crows.png){: .chart-thumb } | **Identical three crows** | Strong bearish | Three black crows where each candle **opens exactly at the previous close**. Said to signal panic selling. |
+| ![Three stars in the south](images/chart-cs-three-stars-in-the-south.png){: .chart-thumb } | **Three stars in the south** | Bullish reversal | Three red candles that keep shrinking, with rising lows; the last is a small marubozu. The selling is running out of steam. Rare. |
+| ![Stick sandwich](images/chart-cs-stick-sandwich.png){: .chart-thumb } | **Stick sandwich** | Bullish reversal | Red, green, red, where both red candles **close at the same price**: the green candle is the filling. |
+| ![Upside tasuki gap](images/chart-cs-upside-tasuki-gap.png){: .chart-thumb } | **Upside tasuki gap** | Bullish continuation | A gap up, then a red candle that dips into the gap **without closing it**. *Tasuki* is the cord used to tie back kimono sleeves. |
+| ![Advance block](images/chart-cs-advance-block.png){: .chart-thumb } | **Advance block** | Bearish warning | Three rising green candles with **shrinking bodies** and **longer upper wicks**: the rise is tiring. |
+| ![Deliberation (stalled pattern)](images/chart-cs-deliberation.png){: .chart-thumb } | **Deliberation (stalled pattern)** | Bearish warning | Two long green candles, then a small one: the market stops to "deliberate". |
+| ![Unique three river bottom](images/chart-cs-unique-three-river.png){: .chart-thumb } | **Unique three river bottom** | Bullish reversal | A long red candle, a red harami with a long lower wick that makes a new low, then a small green candle below it. Very rare. |
+| ![Tri-star](images/chart-cs-tri-star.png){: .chart-thumb } | **Tri-star** | Reversal | **Three dojis** in a row, the middle one gapping away. Rare, but taken seriously when it appears. |
+
+## Four- and five-candle patterns
+
+| Picture | Pattern | Signal | What it shows |
+| --- | --- | --- | --- |
+| ![Concealing baby swallow](images/chart-cs-concealing-baby-swallow.png){: .chart-thumb } | **Concealing baby swallow** | Bullish reversal | Four red candles: two marubozu, a third that gaps down but has an upper wick reaching into the second, and a fourth that **swallows** the third whole. The selling has exhausted itself. |
+| ![Ladder bottom](images/chart-cs-ladder-bottom.png){: .chart-thumb } | **Ladder bottom** | Bullish reversal | Three falling red candles (the rungs), a fourth red one with an upper wick, then a green candle that gaps up. |
+| ![Mat hold](images/chart-cs-mat-hold.png){: .chart-thumb } | **Mat hold** | Bullish continuation | A long green candle, three small candles that **gap up and hold** above its close, then another long green. A stronger version of rising three methods. |
+| ![Breakaway](images/chart-cs-bullish-breakaway.png){: .chart-thumb } | **Breakaway** | Reversal | A long red candle, a gap down, three smaller candles drifting lower, then a long green candle that closes back **inside the gap**. |
+| ![Hikkake](images/chart-cs-hikkake.png){: .chart-thumb } | **Hikkake** | False breakout | An **inside bar**, a breakout that fails, then a sharp move the other way. Japanese for "**to trick**" or "trap"; named by trader **Dan Chesler** in the 2000s. |
 
 ## Chart patterns
 
@@ -107,6 +150,26 @@ Patterns formed by the price line over weeks or months. **Reversal** patterns si
 | ![Death cross](images/chart-pt-death-cross.png){: .chart-thumb } | **Death cross** | The 50-day crosses **below** the 200-day: a bearish sign. |
 | ![Dead cat bounce](images/chart-pt-dead-cat-bounce.png){: .chart-thumb } | **Dead cat bounce** | A brief recovery in a falling market before the fall resumes. From "even a dead cat will bounce if it falls from a great height". It was first used in the *Financial Times* in **1985**, about the Singapore and Malaysian markets. |
 
+### Odd-named patterns and traps
+
+| Picture | Pattern | What it shows and trivia |
+| --- | --- | --- |
+| ![Bart Simpson](images/chart-pt-bart-simpson.png){: .chart-thumb } | **Bart Simpson** | A sudden jump, a flat stretch, then a sudden drop back to where it started: it looks like **Bart Simpson**'s spiky hair. A favourite of **Bitcoin** traders, who blame thin markets and big players. |
+| ![Pump and dump](images/chart-pt-pump-and-dump.png){: .chart-thumb } | **Pump and dump** | A price driven up by hype (the pump), then crashing when the promoters sell (the dump). It is **securities fraud**; *The Wolf of Wall Street*'s **Jordan Belfort** ran pump-and-dumps at Stratton Oakmont. |
+| ![Bull trap](images/chart-pt-bull-trap.png){: .chart-thumb } | **Bull trap** | The price breaks **above** resistance, lures in buyers, then falls back: a false breakout. |
+| ![Bear trap](images/chart-pt-bear-trap.png){: .chart-thumb } | **Bear trap** | The price breaks **below** support, lures in short-sellers, then rebounds. |
+| ![Blow-off top](images/chart-pt-blow-off-top.png){: .chart-thumb } | **Blow-off top** | A steep, almost vertical final rise on huge volume, then a sharp collapse: the end of a bubble. |
+| ![Falling knife](images/chart-pt-falling-knife.png){: .chart-thumb } | **Falling knife** | A stock in free fall. "**Never try to catch a falling knife**": buying too early in a crash. |
+| ![V-bottom (spike reversal)](images/chart-pt-v-bottom.png){: .chart-thumb } | **V-bottom (spike reversal)** | A sharp fall and an equally sharp recovery, with no time spent at the bottom. |
+| ![Rounding top (inverted saucer)](images/chart-pt-rounding-top.png){: .chart-thumb } | **Rounding top (inverted saucer)** | A slow, dome-shaped turn from rising to falling. |
+| ![Adam and Eve double bottom](images/chart-pt-adam-and-eve.png){: .chart-thumb } | **Adam and Eve double bottom** | A double bottom with a narrow, sharp first low ("**Adam**") and a wide, rounded second low ("**Eve**"). **Thomas Bulkowski**'s *Encyclopedia of Chart Patterns* also lists Adam & Adam, Eve & Adam and Eve & Eve. |
+| ![Bump-and-run reversal](images/chart-pt-bump-and-run.png){: .chart-thumb } | **Bump-and-run reversal** | A gentle rise (lead-in), a speculative steep climb (the bump), then a fall through the trend line (the run). Also named by **Bulkowski**. |
+| ![Quasimodo (over and under)](images/chart-pt-quasimodo.png){: .chart-thumb } | **Quasimodo (over and under)** | A higher high (the "hump"), then a lower low: a reversal signal named after **Victor Hugo**'s hunchback of Notre-Dame. |
+| ![Wolfe wave](images/chart-pt-wolfe-wave.png){: .chart-thumb } | **Wolfe wave** | Five waves in a wedge, with the price expected to head for a line drawn through points 1 and 4. Described by **Bill Wolfe** and his son **Bryan**. |
+| ![Gartley (harmonic pattern)](images/chart-pt-gartley.png){: .chart-thumb } | **Gartley (harmonic pattern)** | An "M" or "W" shape labelled **X-A-B-C-D**, with the legs at Fibonacci ratios. From **H. M. Gartley**'s *Profits in the Stock Market* (**1935**); traders call it the "**Gartley 222**" because it appeared on **page 222**. Related harmonic patterns include the **Butterfly**, **Bat** and **Crab**. |
+| ![Four kinds of gap](images/chart-pt-gap-types.png){: .chart-thumb } | **Four kinds of gap** | **Common** gaps (inside a trading range, soon filled), **breakaway** gaps (start a new trend), **runaway** or measuring gaps (in the middle of a trend) and **exhaustion** gaps (a last gasp before the trend reverses). |
+
+
 ## Chart types: other ways to plot prices
 
 | Picture | Chart | How it works and trivia |
@@ -133,6 +196,29 @@ Patterns formed by the price line over weeks or months. **Reversal** patterns si
 | **Ichimoku Kinkō Hyō** | **Goichi Hosoda**, published 1969 | Japanese for "**one-glance equilibrium chart**". Its shaded "**cloud**" shows support and resistance at a glance. |
 | **VWAP** | | **V**olume-**W**eighted **A**verage **P**rice: the average price paid, weighted by how much traded. |
 | **Hindenburg Omen** | **Jim Miekka**, 1995 | A crash warning based on many stocks hitting new highs and new lows at the same time. Named after the **Hindenburg airship** disaster of 1937. |
+
+## Market superstitions and odd indicators
+
+| Name | What it claims | Trivia |
+| --- | --- | --- |
+| **Santa Claus rally** | Shares tend to rise in the last five trading days of December and the first two of January. | Named by **Yale Hirsch** in the *Stock Trader's Almanac* (**1972**). Hirsch also popularised the **presidential election cycle** theory. |
+| **January effect** | Small-company shares tend to do well in January. | First noted by **Sidney Wachtel** (**1942**). |
+| **Sell in May and go away** | Markets do worse from May to October. | The full English saying ends "**…and come back on St Leger's Day**", a September horse race. The **Halloween indicator** is the same idea: buy on 31 October. |
+| **Super Bowl indicator** | US shares rise in a year when an original NFL team wins the Super Bowl. | Sportswriter **Leonard Koppett** (**1978**). A textbook example of a spurious correlation. |
+| **Hemline index** | Skirts get shorter when markets rise. | Economist **George Taylor** (**1926**). |
+| **Lipstick index** | Sales of small luxuries like lipstick rise in recessions. | **Leonard Lauder** of Estée Lauder, after the **2001** downturn. |
+| **Big Mac index** | Compares burger prices to test whether currencies are over- or undervalued. | ***The Economist***, **1986**: a light-hearted guide to **purchasing-power parity**. |
+| **Skyscraper index** | Record-breaking towers are finished just as booms turn to busts. | **Andrew Lawrence** (**1999**). The Empire State Building (1931), the Petronas Towers (1998) and the Burj Khalifa (2010) all opened in or near downturns. |
+| **Men's underwear index** | Men put off buying new underwear in hard times. | Attributed to **Alan Greenspan**. |
+| **Hindenburg Omen**, **Dogs of the Dow** | A crash warning (see above); buying the 10 highest-yielding Dow stocks each year. | Dogs of the Dow: **Michael O'Higgins**, *Beating the Dow* (**1991**). |
+| **Triple witching** | Index futures, index options and stock options all expire on the same day: the third Friday of March, June, September and December. | Expect heavy, volatile trading. |
+| **Muhurat trading** | A one-hour session on **Diwali** evening, the start of the new Samvat year. | Indian exchanges hold it every year; investors buy a token amount for luck. |
+
+**Sayings worth knowing:**
+- "**October.** This is one of the peculiarly dangerous months to speculate in stocks. The others are July, January, September, April, November, May, March, June, December, August, and February." **Mark Twain**, *Pudd'nhead Wilson* (**1894**).
+- "**Don't fight the Fed**": **Martin Zweig**.
+- "**Buy the rumour, sell the news**", "**The trend is your friend**", and "**Markets climb a wall of worry**".
+- **HODL** ("hold on"): a typo in a **2013** Bitcoin forum post titled "I AM HODLING". **Diamond hands** and **to the moon** came from the **2021 GameStop short squeeze** on Reddit's WallStreetBets.
 
 ## Shapes of recessions and recoveries
 
