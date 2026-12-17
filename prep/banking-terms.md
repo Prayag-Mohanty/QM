@@ -1,13 +1,13 @@
 ---
-title: "Banking Terms: Origins and Stories"
+title: "Banking and Insurance Terms: Origins and Stories"
 category: Business
 group: "Banking, finance and markets"
 order: 8
 updated: 2026-12-17
-summary: "Credit, mortgage, cheque, bankrupt, rupee, hawala, repo, nostro and 150 more banking words: where each comes from, what it means, and the story a quizmaster will ask about."
+summary: "Credit, mortgage, cheque, bankrupt, rupee, hawala, repo, premium, policy, underwriter, average and 200 more banking and insurance words: where each comes from, what it means, and the story a quizmaster will ask about."
 ---
 
-Banking vocabulary is old. Much of it comes from **Latin**, from **Renaissance Italy**, where modern banking began, and from the **Norman** officials who ran England's treasury. Indian banking adds **Sanskrit**, **Persian** and **Arabic** words. Each entry gives the meaning, the origin and the quiz angle. Where a popular story is shaky it says so, because those make good gotchas.
+Banking vocabulary is old. Much of it comes from **Latin**, from **Renaissance Italy**, where modern banking began, and from the **Norman** officials who ran England's treasury. Indian banking adds **Sanskrit**, **Persian** and **Arabic** words. Insurance vocabulary comes largely from the sea: marine insurance came first. Each entry gives the meaning, the origin and the quiz angle. Where a popular story is shaky it says so, because those make good gotchas.
 
 Related pages: [Market and Economy Terms](../market-and-economy-terms/) (bull, bear and stock-market slang), [Cards and Payment Networks](../cards-and-payment-networks/), [Indian Banks](../indian-banks/) and [World Banks](../world-banks/).
 
@@ -170,6 +170,74 @@ Related pages: [Market and Economy Terms](../market-and-economy-terms/) (bull, b
 | **Jan Dhan** | **Pradhan Mantri Jan Dhan Yojana** (**2014**), zero-balance accounts for all. | It holds the **Guinness record** for the most bank accounts opened in a week. |
 | **NBFC, SFB, payments bank** | **Non-banking financial companies**; **small finance banks** and **payments banks** (both licensed from **2015**). | A payments bank **cannot lend**. |
 
+## Insurance words
+
+| Term | Origin | Quiz angle |
+| --- | --- | --- |
+| **Insurance** | From "**ensure**" (Old French *enseurer*, "to make sure"). | In Britain, **assurance** covers something that **will** happen (death, hence "life assurance"). **Insurance** covers something that **might** happen (fire, theft). |
+| **Bima** | Persian ***bīma***, insurance. | Hindi and Urdu took the word from Persian. It gives **Jeevan Bima** (life insurance) and every "Bima Yojana". |
+| **Premium** | Latin ***praemium***, "reward, prize", from *prae* ("before") + *emere* ("to take"). | You pay it **before** you are covered. The everyday sense of "premium" (superior) came later. |
+| **Policy** | Italian ***polizza***, from Medieval Latin *apodixa*, "receipt", from Greek ***apodeixis***, "proof". | **Not** the same word as government "policy", which comes from Greek *polis*, "city". A classic trap. |
+| **Underwriter** | At **Lloyd's**, each backer **wrote his name under** the description of the risk, with the share he would cover. | The word spread to banking: an IPO underwriter guarantees to buy unsold shares. |
+| **Actuary** | Latin ***actuarius***, a clerk who kept records (*acta*). | The title was first given to the chief official of the **Equitable Life** society, London (**1762**). Actuaries now calculate the odds behind premiums. |
+| **Indemnity** | Latin ***indemnis***, "unharmed", from *in-* ("not") + ***damnum*** ("loss"). | The same *damnum* gives "damage" and "damn". |
+| **Risk** | From Italian ***risco***. The deeper origin is **unknown**; Arabic *rizq* and Greek *rhiza* ("cliff") are both suggested. | A good "origin uncertain" answer. |
+| **Hazard** | Old French ***hasard***, a game of **dice**, possibly from Arabic ***az-zahr***, "the die". | "Moral hazard" was an insurance term (19th century) before economists took it over: insured people take more risks. |
+| **Peril** | Latin ***periculum***, "trial, danger". | Policies list the "**perils**" they cover: fire, flood, theft. |
+| **Average** | Italian ***avaria***, from Arabic ***ʿawāriya***, "**damaged goods**". | **The everyday word "average" began as a marine-insurance term.** **General average** means everyone with cargo on a ship shares the loss when some goods are thrown overboard to save it. Splitting a loss equally led to the arithmetic sense. |
+| **Jettison** | Old French *getaison*, "a throwing". | Cargo jettisoned to save a ship is the classic general-average loss. The rule goes back to the ancient ***Lex Rhodia***, the sea law of **Rhodes**. **Jetsam** (thrown overboard) and **flotsam** (floating wreckage) are its cousins. |
+| **Bottomry** | A loan secured on a ship's **bottom** (its keel), repaid only if the voyage succeeded. | The ancestor of marine insurance. The **Code of Hammurabi** (about 1750 BC) already let a farmer whose crop was destroyed by a storm skip that year's loan payment. |
+| **Subrogation** | Latin ***subrogare***, "to choose as a substitute". | After paying your claim, the insurer **steps into your shoes** to recover the money from whoever caused the loss. |
+| **Claim**, **excess / deductible** | A claim is a demand for payment. The excess (UK) or deductible (US) is the part of the loss you pay yourself. | |
+| **Annuity** | Latin ***annus***, "**year**": a yearly payment. | It insures against living too long, the opposite of life insurance. |
+| **Tontine** | Named after **Lorenzo de Tonti**, a Neapolitan banker in France (**1650s**). | Members pay into a pool, and the **last survivors** take everything. Tontines are now banned almost everywhere, and they are a favourite device of murder-mystery plots. |
+| **Reinsurance** | Insurance for insurers. Insuring a reinsurer is **retrocession**. | India's national reinsurer is **GIC Re** (General Insurance Corporation of India). |
+| **Rider** | An extra clause that "rides" on the main policy, such as accidental death or critical illness. | |
+| **Nominee and assignee** | A **nominee** collects the money on the holder's behalf. An **assignee** owns the policy outright. | |
+| **Act of God** | A natural event no one could prevent or foresee. | Its legal cousin is ***force majeure***, French for "superior force". |
+| **Catastrophe bond** | A bond whose investors lose their money if a named disaster strikes. | Parametric insurance pays when a measure is crossed (wind speed, rainfall) rather than on proof of loss. |
+
+### The principles of insurance
+
+These are the seven principles textbooks list, and quizzes often ask for the Latin.
+
+| Principle | Meaning |
+| --- | --- |
+| **Utmost good faith** (*uberrimae fidei*) | Both sides must disclose every relevant fact. Hiding a disease can void a policy. |
+| **Insurable interest** | You can only insure something whose loss would harm you. You cannot insure a stranger's life. |
+| **Indemnity** | Insurance restores you to where you were before the loss, not better off. (Life insurance is the exception: a life has no market value.) |
+| **Contribution** | If two policies cover the same loss, the insurers share it. |
+| **Subrogation** | The insurer takes over your right to recover from whoever caused the loss. |
+| **Proximate cause** (*causa proxima*) | Only the main, direct cause of a loss counts. |
+| **Loss minimisation** | You must take reasonable steps to limit a loss. |
+
+### Policy terms in India
+
+| Term | Meaning | Quiz angle |
+| --- | --- | --- |
+| **Sum assured and sum insured** | **Sum assured** is the fixed amount paid on a life policy. **Sum insured** is the maximum paid on a health or general policy, up to the actual loss. | It follows the assurance/insurance split above. |
+| **Term, endowment, whole life, ULIP** | **Term**: pays only on death, the cheapest cover. **Endowment**: pays on death or at maturity. **Whole life**: covers to age 99 or 100. **ULIP**: Unit-Linked Insurance Plan, part insurance, part market investment. | |
+| **Bonus** | A share of a life insurer's profits added to "with-profit" policies. A **reversionary** bonus is added each year and paid at the end. | |
+| **Grace period** | The time allowed to pay a missed premium before the policy **lapses**: usually **30 days**, or **15** for monthly premiums. | |
+| **Surrender value and paid-up value** | **Surrender value** is what you get if you quit early. **Paid-up** means you stop paying and keep a reduced cover. | |
+| **Free-look period** | The time in which a new policyholder can return a policy for a refund. IRDAI raised it from **15 to 30 days** in **2024**. | |
+| **Waiting and moratorium periods** | **Waiting period**: time before pre-existing illnesses are covered (now at most **3 years**). **Moratorium**: after **5 years** of continuous cover (cut from 8 in **2024**), a health claim cannot be refused for non-disclosure, except for fraud. | |
+| **Cashless claim and TPA** | In a cashless claim, the insurer pays the hospital directly. A **Third Party Administrator** processes health claims for insurers. | |
+| **Co-pay** | The share of each claim you must pay yourself. | |
+| **No-claim bonus** | A discount (motor) or extra cover (health) for each year with no claim. | |
+| **Third-party motor insurance** | Covers damage you cause to others. | **Compulsory** for every vehicle under the **Motor Vehicles Act, 1988**. |
+
+### Insurance history and stories
+
+- **Lloyd's of London** began in **Edward Lloyd's coffee house** on Tower Street around **1688**, where ship owners and underwriters met. Lloyd's is a **market**, not an insurance company. The **Lutine Bell**, salvaged from HMS *Lutine* (sank **1799**), was rung **once for bad news** (a ship lost) and **twice for good news** (an overdue ship safe).
+- **Fire insurance** grew out of the **Great Fire of London** (**1666**). **Nicholas Barbon** set up the **Fire Office** in **1680**. The early fire companies ran their own fire brigades and fixed **fire marks** to insured buildings.
+- **Benjamin Franklin** co-founded America's first successful fire insurer, the **Philadelphia Contributionship**, in **1752**. Its mark is four clasped hands.
+- **India's first insurer** was the **Oriental Life Insurance Company**, Calcutta (**1818**). It insured mainly Europeans and charged Indians **higher premiums**. The **Bombay Mutual Life Assurance Society** (**1870**) was the first Indian-owned life insurer. The first Indian law was the **Insurance Act, 1938**.
+- **LIC**: on **1 September 1956** life insurance was nationalised, merging **245** insurers and provident societies into the **Life Insurance Corporation of India**. Its motto is ***Yogakshemam Vahamyaham*** ("I carry the burden of your welfare"), from the **Bhagavad Gita** (9.22). The logo shows **two hands sheltering a lamp**. LIC listed in **May 2022**, India's largest IPO up to then.
+- **General insurance** was nationalised in **1972** (effective **1973**). **GIC** became the holding company for four insurers: **New India Assurance** (founded by **Sir Dorabji Tata**, **1919**), **United India**, **National Insurance** (**1906**, Kolkata) and **Oriental Insurance**.
+- **Opening up.** The **Malhotra Committee** (**1993**, chaired by former RBI governor **R. N. Malhotra**) recommended letting private insurers back in. The **IRDA Act, 1999** created the regulator. The foreign investment limit rose from **26%** to **49%** (**2015**), **74%** (**2021**) and **100%**. The last step came through the **Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act**, passed in **December 2025**.
+- IRDAI's goal is "**Insurance for All by 2047**". Its **Bima Sugam** marketplace, **Bima Vistaar** (a simple bundled cover) and **Bima Vahak** (women field agents) are part of that push.
+
 ## Stories quizmasters love
 
 - **The ATM.** The world's first opened at **Barclays, Enfield**, on **27 June 1967**. The inventor, **John Shepherd-Barron**, was **born in Shillong**. He planned a **six-digit PIN** but cut it to **four** because his wife, Caroline, could only remember four. Comedy actor **Reg Varney** made the first withdrawal. India's first ATM was **HSBC**'s, in Mumbai, in **1987**.
@@ -193,7 +261,7 @@ Related pages: [Market and Economy Terms](../market-and-economy-terms/) (bull, b
 | "**Bull and bear** come from how the animals attack." | The bear is probably from "**bearskin jobbers**", who sold a bear's skin before catching the bear, as short-sellers do. The bull may have been added as its opposite. Treat as likely, not certain. |
 | "**Sterling** comes from the star on Norman coins." | One of two competing theories; the other is the "Easterling" merchants. |
 
-Flashcard pairs worth remembering: **Exchequer, cheque and chess** (one chessboard). **Moneta: money and mint** (one goddess). **Guarantee and warranty** (one word, two French dialects). **Thesaurus and treasury** (one storehouse). **Mortgage and amortise** (one death).
+Flashcard pairs worth remembering: **Policy and policy** (insurance *polizza* versus government *polis*). **Average** (from damaged cargo). **Exchequer, cheque and chess** (one chessboard). **Moneta: money and mint** (one goddess). **Guarantee and warranty** (one word, two French dialects). **Thesaurus and treasury** (one storehouse). **Mortgage and amortise** (one death).
 
 ## Sources
 
@@ -208,3 +276,6 @@ Flashcard pairs worth remembering: **Exchequer, cheque and chess** (one chessboa
 - [Fuggerei (Wikipedia)](https://en.wikipedia.org/wiki/Fuggerei)
 - [Gresham's law (Wikipedia)](https://en.wikipedia.org/wiki/Gresham%27s_law)
 - [Negotiable Instruments Act, 1881 (Wikipedia)](https://en.wikipedia.org/wiki/Negotiable_Instruments_Act,_1881)
+- Insurance: [Lloyd's of London](https://en.wikipedia.org/wiki/Lloyd%27s_of_London), [Life Insurance Corporation](https://en.wikipedia.org/wiki/Life_Insurance_Corporation), [Insurance in India](https://en.wikipedia.org/wiki/Insurance_in_India), [Tontine](https://en.wikipedia.org/wiki/Tontine) (Wikipedia)
+- [Sabka Bima Sabki Raksha Bill passed (Business Today)](https://www.businesstoday.in/personal-finance/insurance/story/sabka-bima-sabki-raksha-amendment-of-insurance-laws-bill-passed-in-parliament-key-details-here-507128-2025-12-17), [Parliament passes bill allowing 100% FDI (LiveLaw)](https://www.livelaw.in/news-updates/parliament-passes-sabka-bima-sabki-raksha-bill-allows-100-fdi-in-insurance-sector-513872)
+- [IRDAI policyholder protection rules, 2024 (Business Today)](https://www.businesstoday.in/personal-finance/insurance/story/insurance-policy-irdai-issues-guidelines-on-holders-protection-rights-for-life-health-plans-check-details-444666-2024-09-05)
