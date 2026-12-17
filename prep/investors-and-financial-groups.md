@@ -3,7 +3,7 @@ title: "Investors and Financial Groups: VCs, PE, Hedge Funds and Banks"
 category: Business
 group: "Banking, finance and markets"
 order: 3
-updated: 2026-11-04
+updated: 2026-12-17
 summary: "Venture capital, private equity, hedge funds and investment groups: where the names come from and who runs them."
 ---
 
@@ -99,7 +99,7 @@ Hedge funds pool rich investors' money and can bet both ways, including by short
 
 ## Asset managers, banks, cards and rating agencies
 
-The neatest connect: **BlackRock** began inside **Blackstone**, and kept the "Black". Also new in 2026: **Greg Abel** became CEO of Berkshire Hathaway on 1 Jan, with Warren Buffett staying on as chairman.
+The neatest connect: **BlackRock** began inside **Blackstone**, and kept the "Black". The big story of 2026 is Berkshire's succession: **Greg Abel** became CEO on 1 January, **Howard Buffett** took over as chairman on 18 September (his father became chairman emeritus after 56 years), and **Warren Buffett died on 1 December 2026, aged 96**.
 
 ### Asset managers and holding companies
 
@@ -109,7 +109,7 @@ The neatest connect: **BlackRock** began inside **Blackstone**, and kept the "Bl
 | **Vanguard** | 1975 | Founded by **Jack Bogle** | Bogle named it after **HMS Vanguard**, Nelson's flagship at the Battle of the Nile (1798). Its funds' investors own the company. | Launched the first index fund for ordinary investors (1976), mocked as "Bogle's Folly". |
 | **State Street** | 1792, Boston | — | One of the oldest US banks. | Launched **SPDR (SPY)**, the first US ETF (1993). It commissioned *Fearless Girl*. |
 | **Fidelity** | 1946, Boston | Johnson family | — | Peter Lynch ran its **Magellan Fund** (1977–90). |
-| **Berkshire Hathaway** | Textile mill; Buffett took control in 1965 | **Greg Abel** (CEO from 1 Jan 2026); Warren Buffett, chairman | Buffett bought it partly out of spite after its boss tried to cut the price of a share buyback. He later called it his worst investment. | Its annual meeting in Omaha is called "Woodstock for Capitalists". A Class A share is the world's most expensive stock. Charlie Munger died in Nov 2023. |
+| **Berkshire Hathaway** | Textile mill; Buffett took control in 1965 | CEO **Greg Abel** (from 1 Jan 2026); chairman **Howard Buffett** (from 18 Sep 2026). Warren Buffett, chairman since 1970, died on 1 Dec 2026. | Buffett bought it partly out of spite after its boss tried to cut the price of a share buyback. He later called it his worst investment. | Its annual meeting in Omaha is called "Woodstock for Capitalists". A Class A share is the world's most expensive stock. Charlie Munger died in Nov 2023. |
 
 ### Banks
 
@@ -182,3 +182,5 @@ Kerala is India's gold-loan and chit-fund capital, and Thrissur is at its centre
 - [First half of 2026 breaks VC records on OpenAI and Anthropic deals (NVCA/PitchBook via GamesBeat)](https://gamesbeat.com/?p=327233)
 - [USL sells RCB to an Aditya Birla-led consortium including Blackstone (Outlook Business)](https://www.outlookbusiness.com/corporate/usl-to-sell-rcb-in-16660-cr-deal-to-consortium-of-aditya-birla-gr-times-bolt-blackstone)
 - [Blackstone set to become Federal Bank's largest shareholder (Dhanam)](https://english.dhanamonline.com/banking-and-finance/blackstone-set-to-become-largest-shareholder-in-federal-bank-after-rbi-nod-9002712)
+- [Warren Buffett steps down as Berkshire chairman; Howard Buffett succeeds him (PBS)](https://pbs.org/newshour/nation/warren-buffett-steps-down-as-berkshire-hathaway-chairman-after-holding-the-post-since-1970)
+- [Warren Buffett dies at 96 (Advisor.ca / AP)](https://www.advisor.ca/industry-news/industry/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/)

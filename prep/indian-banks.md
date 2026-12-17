@@ -3,7 +3,7 @@ title: "Indian Banks: Origins, Names and Trivia"
 category: Business
 group: "Banking, finance and markets"
 order: 1
-updated: 2026-11-05
+updated: 2026-12-17
 summary: "Every major Indian bank: founders, name and logo stories, mergers, lost banks of Kerala and India, and a logo gallery."
 ---
 
@@ -31,9 +31,9 @@ Indian banking history runs through five dates worth memorising. **1806**: Bank 
 | **NABARD** | 1982 | Rural and farm finance. |
 | **SIDBI** | 1990, Lucknow | Small-industry finance. |
 | **EXIM Bank** | 1982 | Export finance. |
-| **NHB** | 1988 | Housing finance regulator. |
+| **NHB** | 1988 | Refinances and supervises housing finance companies; the RBI took over regulating them in 2019. |
 | **NPCI** | 2008 | Runs UPI, RuPay, IMPS and FASTag. |
-| **DICGC** | 1961 | Insures deposits up to ₹5 lakh. |
+| **DICGC** | 1978 (deposit insurance since 1962) | Insures deposits up to ₹5 lakh per depositor per bank. |
 
 ### Milestones and firsts
 
@@ -59,7 +59,7 @@ Indian banking history runs through five dates worth memorising. **1806**: Bank 
 
 After the 2019–20 mergers India has 12 public-sector banks. Almost every one was born in the **swadeshi** era (1894–1943), usually founded by a prince, a community or a freedom-movement figure. Those founders are what quizmasters ask about.
 
-| Bank | Founded, where | Founder / origin story | Absorbed | Logo / name hook | Head (Nov 2026) |
+| Bank | Founded, where | Founder / origin story | Absorbed | Logo / name hook | Head (Dec 2026) |
 | --- | --- | --- | --- | --- | --- |
 | **State Bank of India** | 1806 (Bank of Calcutta); SBI from 1 July 1955 | Presidency Banks → Imperial Bank of India (1921) → SBI, created on the advice of the Gorwala committee. | Five associate banks and Bharatiya Mahila Bank (2017), including **State Bank of Travancore** | The **keyhole** logo (1971) by NID designers, said to be inspired by Ahmedabad's **Kankaria Lake**. India's largest bank (43rd in the world). Its app is YONO. | Chairman **C.S. Setty** |
 | **Punjab National Bank** | 1894, **Lahore** | **Dyal Singh Majithia** and others, with **Lala Lajpat Rai** closely involved. The first bank run by Indians with only Indian capital. Gandhi, Nehru and Jallianwala Bagh committee funds banked here. | Nedungadi Bank (2003), Oriental Bank of Commerce and United Bank of India (2020) | The 2018 **Nirav Modi** fraud of about ₹13,000 crore, through letters of undertaking. | MD Ashok Chandra |
@@ -82,12 +82,12 @@ The name stories are the quiz gold here. **Axis** was renamed from UTI Bank (200
 
 ### New-generation private banks (licensed from 1994)
 
-| Bank | Founded, HQ | Founders / origin | Name story / trivia | Head (Nov 2026) |
+| Bank | Founded, HQ | Founders / origin | Name story / trivia | Head (Dec 2026) |
 | --- | --- | --- | --- | --- |
-| **HDFC Bank** | 1994, Mumbai | Set up by HDFC Ltd (founded 1977 by **H.T. Parekh**); **Aditya Puri** ran it for 26 years. | HDFC = Housing Development Finance Corporation. The parent merged into the bank in **July 2023**. India's largest private bank, and #73 in the world by assets. | MD **Sashidhar Jagdishan** |
+| **HDFC Bank** | 1994, Mumbai | Set up by HDFC Ltd (founded 1977 by **H.T. Parekh**); **Aditya Puri** ran it for 26 years. | HDFC = Housing Development Finance Corporation. The parent merged into the bank in **July 2023**. India's largest private bank, and #73 in the world by assets. | MD **Anup Bagchi** (since 27 Oct 2026; ex-ICICI Prudential Life). He succeeded **Sashidhar Jagdishan** (2020–26). |
 | **ICICI Bank** | 1994 (ICICI from 1955), Mumbai | ICICI was set up in 1955 with **World Bank** backing. **K.V. Kamath** built the modern bank. | ICICI = Industrial Credit and Investment Corporation of India. The first Indian bank listed on the **NYSE** (1999). Former CEO **Chanda Kochhar** was arrested in the Videocon loan case. | MD **Sandeep Bakhshi** (re-appointed to 2028) |
 | **Axis Bank** | 1994, Mumbai (registered in Ahmedabad) | Started as **UTI Bank** by UTI, LIC, GIC and others. | Renamed **Axis** in 2007 to avoid confusion with UTI Asset Management. Bought **Citibank's** Indian retail business in 2023. | MD **Amitabh Chaudhry** |
-| **Kotak Mahindra Bank** | 1985 (as an NBFC), Mumbai | **Uday Kotak**, with an early investment from **Anand Mahindra**, hence the name. | The first NBFC to become a bank (2003). Bought ING Vysya (2015). | CEO **Ashok Vaswani** |
+| **Kotak Mahindra Bank** | 1985 (as an NBFC), Mumbai | **Uday Kotak**, with an early investment from **Anand Mahindra**, hence the name. | The first NBFC to become a bank (2003). Bought ING Vysya (2015). | CEO **Ashok Vaswani** until 31 Dec 2026; **Anup Kumar Saha** takes over on 1 Jan 2027. |
 | **IndusInd Bank** | 1994, Pune/Mumbai | The **Hinduja** family (S.P. Hinduja) and Sindhi community investors. | Named after the **Indus**, the Sindhi community's homeland river. A 2025 accounting lapse in its derivatives book forced its top management out. | CEO **Rajiv Anand** (from Axis, 2025) |
 | **Yes Bank** | 2004, Mumbai | **Rana Kapoor** and **Ashok Kapur**. Kapur was killed at the Oberoi during **26/11**. | The family feud and Kapoor's arrest preceded an RBI moratorium and SBI-led rescue in **March 2020**. Japan's **SMBC** became its largest shareholder (about 20%) in 2025. | MD **Vinay Tonse** (ex-SBI, 2026) |
 | **IDFC First Bank** | 2015 (IDFC Bank), merged with Capital First in 2018 | V. Vaidyanathan's Capital First merged into IDFC Bank. | IDFC = Infrastructure Development Finance Company. | MD **V. Vaidyanathan** |

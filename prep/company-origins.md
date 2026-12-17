@@ -3,7 +3,7 @@ title: "Company Origins: Unlikely First Products, Founders and CEOs"
 category: Business
 group: "Brands and companies"
 order: 9
-updated: 2026-11-10
+updated: 2026-12-17
 summary: "Sony's rice cooker, Nintendo's playing cards, Wipro's cooking oil and the founders the world credits to the wrong person — plus current CEOs."
 ---
 
@@ -69,7 +69,7 @@ Two of the most reliable business-quiz seams: what a company sold *before* it so
 
 ## Founders and current CEOs
 
-Verified as of November 2026; several changed in the past year.
+Checked again in mid-December 2026; several changed in the past year.
 
 | Company | Founder(s) | CEO now |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ Verified as of November 2026; several changed in the past year.
 | **Adidas / Puma** | The **Dassler brothers**, one company until a 1948 family feud split Herzogenaurach in two | — |
 | **IKEA** | **Ingvar Kamprad** — the name is his initials plus his farm (Elmtaryd) and village (Agunnaryd) | — |
 | **Domino's** | **Tom and James Monaghan** (1960) | Russell Weiner |
-| **Tata Group** | Jamsetji Tata (1868) | **N. Chandrasekaran**, who announced in Aug 2026 that he will not seek another term |
+| **Tata Group** | Jamsetji Tata (1868) | **N. Chandrasekaran**, whose term ends on **20 Feb 2027**. He announced in Aug 2026 that he would not seek another; a Tata Trusts selection committee was still choosing his successor in mid-December (Tata Steel's T. V. Narendran was reported as the front-runner). |
 | **Infosys** | N.R. Narayana Murthy and six others, on ₹10,000 borrowed from **Sudha Murthy** | Salil Parekh |
 | **Wipro** | Mohamed Premji | **Srini Pallia** (since Apr 2024) |
 
@@ -122,3 +122,7 @@ Apple's new CEO is worth knowing properly.
 | **Godrej** | Ardeshir Godrej trained as a **lawyer**, tried surgical instruments and locks first. His soap was the **first Indian soap made without animal fat**, using vegetable oil — which let it pass both Hindu and Muslim objections during the Swadeshi movement. |
 | **Onida** | An acronym: **O**ur **N**ational **I**ndian **D**omestic **A**ppliances. Its devil mascot sold the line "Neighbour's Envy, Owner's Pride" — unusually, a **villain** as a brand mascot. |
 | **Voltas** | A 1954 joint venture between Swiss trading house **Volkart Brothers** and **Tata** — the name is a portmanteau of the two. |
+
+## Sources
+
+- [Tata Trusts to form a selection panel for the next Tata Sons chairman (Telangana Today)](https://telanganatoday.com/tata-trusts-to-form-selection-panel-to-find-next-tata-sons-chairman-ahead-of-chandrasekarans-exit)

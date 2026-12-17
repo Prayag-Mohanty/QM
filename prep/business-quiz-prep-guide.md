@@ -3,7 +3,7 @@ title: "Business Quiz Prep Guide"
 category: Business
 group: "Start here"
 order: 1
-updated: 2026-10-29
+updated: 2026-12-17
 summary: "How business quizzes are built: the recurring question shapes from six BBQL game weeks, what to read, and how to revise."
 ---
 
@@ -59,7 +59,7 @@ GW1 leans on marketing and visual trivia (ads, logos, dresses, bottles), with tw
 2. **Mc- companies.** A shared prefix plus a "Scottish descent" clue. Next: McVitie's and McIlhenny (Tabasco), the set's spares; McLaren (Bruce McLaren, a New Zealander); McKinsey (James O. McKinsey, American, so not a Scottish-founder answer).
 3. **Famous dresses.** A red-carpet moment, name the wearer or house. Next: Marilyn Monroe's white subway-grate dress (*The Seven Year Itch*), Audrey Hepburn's Givenchy black dress (*Breakfast at Tiffany's*), Elizabeth Hurley's Versace safety-pin dress (1994), Björk's swan dress (2001 Oscars).
 4. **Land reclamation.** An engineered site, name the place. Next: Flevoland (the Netherlands' reclaimed province), Hong Kong's Chek Lap Kok airport, Mumbai's seven islands joined into one city.
-5. **2026 news.** See the current-affairs digest. Next: the 2026 economics Nobel (Hall and Woodford) and Bangladesh's pending LDC deferral vote are the obvious follow-ups.
+5. **2026 news.** See the current-affairs digest. Next: the 2026 economics Nobel (Hall and Woodford) and Bangladesh's LDC deferral (approved by the UN General Assembly on 29 October 2026) are the obvious follow-ups.
 6. **Celebrity and musician brands.** The founder is the clue, the brand the answer. Next: Fenty Beauty (Rihanna), Skims (Kim Kardashian), Aviation Gin (Ryan Reynolds, sold to Diageo), Teremana (Dwayne Johnson), Beats (Dr. Dre). Rickenbacker hints at a sub-theme: guitar brands named after people, such as Fender (Leo Fender) and Gibson (Orville Gibson).
 7. **FIFA 2026 sponsors.** A sponsor's odd placement or subsidiary. Next: Adidas has supplied the World Cup ball since 1970; Coca-Cola has been a FIFA partner since 1978; 2026 is the first 48-team World Cup, co-hosted by the US, Canada and Mexico.
 8. **Hidden meanings in logos.** Name the company or what the hidden shape shows. Next: FedEx's arrow, Amazon's A-to-Z smile, Baskin-Robbins' 31, the Tour de France cyclist, Carrefour's C, Hyundai's handshake H, Toblerone's bear.
@@ -269,7 +269,7 @@ Each quad below has its pattern, then the material a setter is most likely to re
 - Category created 1971, reviewed every three years by the UN Committee for Development Policy on three tests: income per head, a human assets index and an economic vulnerability index.
 - **44 LDCs today**: 32 in Africa, 8 in Asia, 3 in the Pacific (Kiribati, Solomon Islands, Tuvalu) and Haiti.
 - **Graduated, in order**: Botswana 1994, Cabo Verde 2007, Maldives 2011, Samoa 2014, Equatorial Guinea 2017, Vanuatu 2020, Bhutan 2023, São Tomé and Príncipe 2024. Sikkim left the list in 1975 by joining India.
-- **Pipeline**: Bangladesh, Laos and Nepal are due to graduate on 24 November 2026. Bangladesh and Nepal asked for three more years, to November 2029. The CDP backed it and ECOSOC sent it to the General Assembly; the final vote is pending as of late October 2026. Solomon Islands follows in December 2027, Cambodia and Senegal in 2029.
+- **Pipeline**: Bangladesh, Laos and Nepal are due to graduate on 24 November 2026. Bangladesh and Nepal asked for three more years, to November 2029. The CDP and ECOSOC backed it, and the **UN General Assembly approved the deferral on 29 October 2026**, so both now graduate in **November 2029**. Solomon Islands follows in December 2027, Cambodia and Senegal in 2029.
 - LDC conferences: Paris 1981 and 1991, Brussels 2001, Istanbul 2011, Doha 2023.
 
 ### 4. Building nicknames
@@ -588,3 +588,4 @@ BBQL Season 3 sets: [GW1](https://gospring.ai/forreaders/12ee0b4e-8185-49fb-8d88
 Checked in the verification pass: [Haier name origin](https://en.wikipedia.org/wiki/Haier) · [BSE and Dalal Street, 1874](https://www.thenationalnews.com/business/bse-s-transition-from-banyan-shade-to-mighty-site-in-india-1.295462) · [Booker Prize origin](https://en.wikipedia.org/wiki/Booker_Prize) · [Cushman & Wakefield 2025 main streets](https://www.cushmanwakefield.com/en/india/news/2025/11/delhi-khan-market-retains-spot-among-worlds-most-expensive-retail-destinations) · [Meesho rename](https://inc42.com/?p=519381) · [AceVector listing](https://inc42.com/buzz/snapdeal-parent-acevector-lists-at-11-6-discount-on-bse/) · [Eternal (Zomato)](https://en.wikipedia.org/wiki/Eternal_Limited) · [Swiggy and Zepto renames](https://yourstory.com/2025/04/meesho-renames-company-brand-ipo-hypervalue-ecommerce) · [FirstCry / Brainbees](https://en.wikipedia.org/wiki/FirstCry) · [Unacademy / Sorting Hat](https://en.wikipedia.org/wiki/Unacademy) · [BookMyShow / Big Tree](https://en.wikipedia.org/wiki/BookMyShow)
 
 *\* From general knowledge.*
+- [Bangladesh's LDC graduation postponed to November 2029 (Prothom Alo)](https://en.prothomalo.com/bangladesh/addcsizr3s)

@@ -3,7 +3,7 @@ title: "Hotel Chains: Origins, Logos and Trivia"
 category: Business
 group: "Brands and companies"
 order: 1
-updated: 2026-10-30
+updated: 2026-12-17
 summary: "The big hotel groups, luxury houses and Indian chains: founders, name and logo stories, taglines and in-room quirks."
 ---
 
@@ -105,7 +105,7 @@ India's big four luxury chains are Taj, Oberoi, ITC and Leela. Three of them (IT
 | **ITC Hotels** | 1975, Kolkata (parent ITC) | Anil Chadha (MD) | ITC, the cigarette giant, opened its first hotel, the Welcomgroup Chola in Chennai, in 1975. Hotels were demerged from ITC and listed separately in January 2025. | Its brand idea is "Responsible Luxury": its luxury hotels are LEED Platinum green buildings. Bukhara at ITC Maurya, Delhi, is famous for Dal Bukhara and for hosting US presidents. Brands include ITC Hotels, Mementos, Welcomhotel, Storii and Fortune. |
 | **The Leela** | 1986, Mumbai (now Bengaluru) | Anuraag Bhatnagar (CEO) | Captain C.P. Krishnan Nair, an army officer from Kannur and later a textile businessman, opened the Leela Kempinski near Mumbai airport in 1986. | Named after his wife, Leela. Brookfield bought the hotels in 2019. Its company, Schloss Bangalore, listed in 2025 and is now Leela Palaces Hotels & Resorts. "Schloss" is German for castle. Its first hotel outside India is planned on the Palm Jumeirah in Dubai. |
 | **Lemon Tree Hotels** | 2004, Gurugram | Neelendra Singh, MD since Oct 2025; founder Patanjali Keswani is chairman | Patanjali Keswani, an IIT Delhi graduate and former Taj executive, started it for the mid-market. | Known for employing people with disabilities and other under-served groups. Brands include Aurika (upscale), Lemon Tree and Red Fox. |
-| ![OYO logo](images/brand-oyo.png) **OYO (parent: PRISM)** | 2013, Gurugram | Ritesh Agarwal (founder and CEO) | Ritesh Agarwal, from Rayagada in Odisha, started Oravel Stays at 18 and won a Thiel Fellowship. Oravel became OYO in 2013. | OYO stands for "On Your Own". The parent company was renamed PRISM in 2025. It bought the US chain Motel 6 from Blackstone in 2024. SEBI cleared a ₹6,650 crore IPO in 2026, its third try at listing. |
+| ![OYO logo](images/brand-oyo.png) **OYO (parent: PRISM)** | 2013, Gurugram | Ritesh Agarwal (founder and CEO) | Ritesh Agarwal, from Rayagada in Odisha, started Oravel Stays at 18 and won a Thiel Fellowship. Oravel became OYO in 2013. | OYO stands for "On Your Own". The parent company was renamed PRISM in 2025. It bought the US chain Motel 6 from Blackstone in 2024. After SEBI cleared a ₹6,650 crore plan, PRISM finally launched its IPO in **December 2026**, its third try at listing: a **₹3,350 crore** issue at **₹12–13** a share (valuing it at about ₹23,000 crore), open 11–15 December and fully subscribed on the last day, with listing due on 18 December. |
 | **Juniper Hotels** | Mumbai | — | Owned by the Saraf family, with Hyatt as partner. | Owns the Grand Hyatt Mumbai and Andaz Delhi. Listed in 2024. |
 | **Sarovar Hotels** | 1994, Mumbai | — | Indian mid-market operator. | Majority owned by France's Louvre Hotels, so it is ultimately Chinese-owned through Jin Jiang. |
 | **Chalet Hotels** | Mumbai | — | Hotel-owning arm of the K. Raheja group. | Owns big Marriott, Westin and JW hotels in Mumbai and Bengaluru, and launched its own brand, Athiva. |
@@ -151,3 +151,4 @@ The finals are run by a Kerala quizmaster, so these local links are worth knowin
 - [oneworld and Taj InnerCircle – NeuPass partnership](https://www.oneworld.com/news/oneworld-and-taj-innercircle-neupass-launch-first-ever-global-airline-alliance-and-hotel-loyalty-partnership)
 - [Taj named India's strongest brand 2026](https://www.journaldespalaces.com/en/pressrelease-78954-india-rewards-taj-crowned-india-s-strongest-brand-2026-NL.html)
 - [Club ITC loyalty programme](https://www.itchotels.com/in/en/corporate/recent/ITC-Hotels-launches-new-Club-ITC-loyalty-programme)
+- [OYO parent PRISM sets ₹12–13 IPO price band (Inc42)](https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/), [PRISM's IPO crosses full subscription on the final day (Inc42)](https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/)

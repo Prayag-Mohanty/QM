@@ -1,10 +1,10 @@
 ---
-title: "Recent Films and Series: Business Trivia (Sep–Oct 2026)"
+title: "Recent Films and Series: Business Trivia (Sep–Dec 2026)"
 category: Business
 group: "Media and entertainment"
 order: 3
-updated: 2026-11-04
-summary: "What released in September and October 2026, and the brand, business or tech connection behind each one."
+updated: 2026-12-17
+summary: "What released from September to December 2026, and the brand, business or tech connection behind each one."
 ---
 
 Eighth in the Christ Com prep set: what released in the last two months, and the brand, business or tech connect behind each one.
@@ -74,7 +74,18 @@ The two big Indian films of the autumn are both sequels: Ajay Devgn's ***Drishya
 | **Malayalam on streaming (Oct)** | Netflix | — | *Avarachan & Sons*, *Dhoomakethu*, *Baththa* and *Pradhama Drishtiya Kuttakkar* all reached Netflix in October. |
 | ***The Great Indian Kapil Show***, ***Roadies: Rebirth***, ***Hustle 5*** | Netflix / JioHotstar / MTV | — | The big Indian reality and talk formats running this autumn. |
 
-**Coming up:** Diwali is on **8 November** (muhurat trading, 2:20–3:30 pm). Diwali-weekend releases will fall after the finals.
+**Diwali 2026** fell on **8 November**. Its big release, *Ramayana: Part One*, is in the November–December section below.
+
+## November and December 2026
+
+| Title (release) | Studio | Box office | Business / trivia hook |
+| --- | --- | --- | --- |
+| ***Ramayana: Part One*** (Hindi, Diwali week, early Nov) | **Namit Malhotra**'s Prime Focus Studios, with **Yash**'s Monster Mind | About **₹1,900 crore** worldwide by mid-December (trade estimates) | Nitesh Tiwari directs **Ranbir Kapoor** (Ram), **Sai Pallavi** (Sita) and **Yash** (Ravan). Malhotra's **DNEG** is the Oscar-winning visual-effects company behind *Dune* and *Interstellar*. It crossed ₹1,000 crore faster than any Hindi film except *Dhurandhar: The Revenge*, and was No. 1 in more than 25 countries. In Kerala it even passed Mohanlal's *Drishyam 3*. |
+| ***The Hunger Games: Sunrise on the Reaping*** (20 Nov) | **Lionsgate** | About **$120 m** US opening, **$225 m** worldwide | The franchise's best opening in 12 years, taking about 72% of all US ticket sales that weekend. A prequel about **Haymitch Abernathy**, from Suzanne Collins's 2025 novel. |
+| ***Avengers: Doomsday*** and ***Dune: Part Three*** (both 18 Dec) | Disney/Marvel and Warner Bros/Legendary | Forecasts: about **$875 m** worldwide for *Doomsday*, about $195 m for *Dune* | The same-day clash was nicknamed "**Dunesday**", after 2023's "Barbenheimer". *Dune: Part Three* (Denis Villeneuve) got the **US IMAX screens**; *Doomsday* brings back **Robert Downey Jr.**, now playing **Doctor Doom**. Results arrive after this page's update. |
+| ***Mayan: Beyond the Shadows*** (Malayalam, 3 Dec) | — | Strong word of mouth, especially overseas | **Jayasurya**'s film, close to entering Malayalam cinema's 2026 top 10 within days. |
+
+**Malayalam record of the year:** ***Bethlehem Kudumba Unit*** (Onam, 21 August; directed by **Girish A. D.**, starring **Nivin Pauly** and **Mamitha Baiju**) became the **highest-grossing Malayalam film ever in Kerala**, passing *Vaazha 2*. Reports put it at ₹230–305 crore worldwide, and some call it Malayalam cinema's biggest film overall, ahead of *Lokah Chapter 1* (2025).
 
 ## Sources
 
@@ -98,3 +109,7 @@ The two big Indian films of the autumn are both sequels: Ajay Devgn's ***Drishya
 - [Hindi box office 2026 (Sacnilk)](https://www.sacnilk.com/latest-boxoffice-collection/hindi-movies-2026)
 - [Thudakkam (Wikipedia)](https://en.wikipedia.org/wiki/Thudakkam)
 - [List of 2026 box office number-one films in India (Wikipedia)](https://en.wikipedia.org/wiki/List_of_2026_box_office_number-one_films_in_India)
+- [Sunrise on the Reaping opening (The Hollywood Reporter)](https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-on-the-reaping-box-office-opening-win-2-1236760511/)
+- [Ramayana worldwide record (Filmibeat)](https://www.filmibeat.com/bollywood/box-office/2026/ramayana-worldwide-box-office-record-no-1-overseas-film-outperforms-2026-big-films-amid-hit-debate-541281.html), [Ramayana nears ₹1,900 crore (Daily Jagran)](https://www.thedailyjagran.com/entertainment/news/ramayana-worldwide-box-office-collection-namit-malhotra-magnum-opus-nears-1900-crore-mark-in-27-days-10338383)
+- ["Dunesday" forecasts (Comicbookmovie)](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-set-for-875-million-global-debut-with-dune-part-three-a-very-distant-second-a231497), [Dune: Part Three gets IMAX (AOL)](https://www.aol.com/articles/dune-part-three-play-imax-211240313.html)
+- [Bethlehem Kudumba Unit becomes Kerala's highest-grosser (Filmibeat)](https://www.filmibeat.com/malayalam/news/2026/bethlehem-kudumba-unit-nivin-mamitha-baiju-film-becomes-kerala-highest-grossing-malayalam-movie-531025.html), [Ramayana passes Drishyam 3 in Kerala (The Week)](https://www.theweek.in/news/entertainment/2026/12/14/ramayana-beats-drishyam-3-malayalam-collection-kerala.amp.html)

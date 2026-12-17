@@ -3,7 +3,7 @@ title: "Trademark Colours"
 category: Business
 group: "Brands and companies"
 order: 5
-updated: 2026-11-04
+updated: 2026-12-17
 summary: "Colours that brands own (or tried to): Tiffany Blue, Louboutin red, Cadbury purple, landmark cases and Pantone trivia."
 ---
 
@@ -117,7 +117,7 @@ summary: "Colours that brands own (or tried to): Tiffany Blue, Louboutin red, Ca
 ## Pantone, named colours and colour-business trivia
 
 - **Pantone**: **Lawrence Herbert** joined the printer M&J Levine and bought it in 1962. The **Pantone Matching System** (1963) numbers colours so that printers everywhere match. Pantone is now owned by **X-Rite**, part of **Veralto** (spun off from Danaher).\*
-- **Colour of the Year** (since 2000, when it was **Cerulean**): 2024 Peach Fuzz, 2025 **Mocha Mousse**, and **2026 Cloud Dancer (PANTONE 11-4201)**, an off-white and the **first white ever chosen**.
+- **Colour of the Year** (since 2000, when it was **Cerulean**): 2024 Peach Fuzz, 2025 **Mocha Mousse**, **2026 Cloud Dancer (PANTONE 11-4201)**, an off-white and the **first white ever chosen**, and **2027 Aqua Splash (PANTONE 14-4812)**, a blue-green announced on **1 December 2026**.
 - **Pantone 448C, "Opaque Couché"**: voted the **world's ugliest colour** and used on **plain cigarette packs** in Australia (2012), then the UK and others.\*
 - **International Klein Blue (IKB)**: artist **Yves Klein** registered the formula through a French **Soleau envelope** in 1960. This is a record, not a true patent or trademark.\*
 - **Vantablack**: made by Surrey NanoSystems; it absorbs about 99.96% of light. Artist **Anish Kapoor** has the **exclusive art licence** (2016). In protest, Stuart Semple released "**the Pinkest Pink**", which anyone could buy **except Anish Kapoor**.\*
@@ -176,3 +176,4 @@ summary: "Colours that brands own (or tried to): Tiffany Blue, Louboutin red, Ca
 - [Asia IP: Whiskas purple registered after Federal Court appeal](https://asiaiplaw.com/article/whiskas-purple-successfully-registered-after-a-cat-fight-in-federal-court)
 - [Bloomberg Law: Russia denies colour mark for Whiskas](https://news.bloomberglaw.com/ip-law/russian-agency-denies-color-trademark-for-whiskas-cat-food)
 - [FindLaw: Qualitex, colours alone may be registered](https://corporate.findlaw.com/intellectual-property/u-s-supreme-court-decides-colors-alone-may-be-registered-as-a.html)
+- [Pantone names Aqua Splash its 2027 Color of the Year (FashionUnited)](https://fashionunited.com/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120176035)

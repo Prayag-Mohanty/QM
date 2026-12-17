@@ -3,11 +3,11 @@ title: "India's Soonicorns: Name and Logo Stories"
 category: Business
 group: "Brands and companies"
 order: 6
-updated: 2026-10-29
+updated: 2026-12-17
 summary: "About 150 Indian startups valued at $200 million to $1 billion, with the story behind each name and logo."
 ---
 
-Based on Inc42's Soonicorn Tracker: 156 Indian startups valued between $200 million and $1 billion (updated 8 September 2026). Founding years and HQs below come from Inc42's table; name, logo and founder stories marked with a link were checked against a source.
+Based on Inc42's Soonicorn Tracker: 156 Indian startups valued between $200 million and $1 billion (updated 8 September 2026). **Since then:** Noida drone-maker **Raphe mPhibr** became India's **first defence-tech unicorn** in December 2026 (a $2.3 billion valuation), one of 13 Indian startups to join the unicorn club in 2026 by Inc42's count. Founding years and HQs below come from Inc42's table; name, logo and founder stories marked with a link were checked against a source.
 
 ## Fintech
 
@@ -218,3 +218,4 @@ Logos are cropped from the Inc42 image you shared, so they are small and low-res
 - Digantara: [Business Standard via Magzter](https://www.magzter.com/de/stories/newspaper/Business-Standard/FROM-PETRI-DISH-TO-PAYLOAD-INDIAS-NEXT-BIG-BANG), [Broadcast and CableSat](https://www.broadcastandcablesat.co.in/?p=58475)
 - [M2P formerly YAP (Craft)](https://craft.co/m2p-fintech)
 - [BookMyShow history (Markhub)](https://www.markhub24.com/post/how-bookmyshow-turned-a-drunk-text-and-a-south-african-rugby-ad-into-india-s-rs-1-400-crore-entertai)
+- [Raphe mPhibr becomes India's first defence-tech unicorn (Inc42)](https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/)

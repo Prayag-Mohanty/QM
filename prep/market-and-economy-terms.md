@@ -3,7 +3,7 @@ title: "Market and Economy Terms: Meanings and Origins"
 category: Business
 group: "Banking, finance and markets"
 order: 6
-updated: 2026-11-03
+updated: 2026-12-17
 summary: "Stock-market, economy and deal jargon, each with a one-line meaning and the origin story behind the term."
 ---
 
@@ -224,7 +224,7 @@ Two dates matter this week. The Nifty's base date is **3 November 1995**, so it 
 
 | Term | Meaning | Hook |
 | --- | --- | --- |
-| **Repo rate** | The rate at which the RBI lends to banks overnight. | Set by the **Monetary Policy Committee**: six members, created in 2016, with an inflation target of 4% ± 2%. |
+| **Repo rate** | The rate at which the RBI lends to banks overnight. | Set by the **Monetary Policy Committee**: six members, created in 2016, with an inflation target of 4% ± 2%. It stands at **6%** after a **50 basis-point hike on 4 December 2026**, when inflation broke the 6% upper limit; the SDF is 5.75% and the MSF and bank rate 6.25%. |
 | **Reverse repo / SDF** | The RBI paying banks to park money. | Since 2022 the **Standing Deposit Facility** has been the floor rate instead. |
 | **MSF / bank rate** | Emergency borrowing for banks; the long-term lending rate. | — |
 | **CRR / SLR** | Cash reserve ratio (held with the RBI) / statutory liquidity ratio (held in government bonds, gold or cash). | — |
@@ -248,3 +248,4 @@ Two dates matter this week. The Nifty's base date is **3 November 1995**, so it 
 - [BSE SENSEX (Wikipedia)](https://en.wikipedia.org/wiki/BSE_SENSEX)
 - [Jio Platforms' ₹30,213 crore IPO (Chronicle India)](https://www.chronicleindia.in/current-affairs/18393-jio-platforms-rs-30-213-crore-ipo-indias-largest-public-issue)
 - [Initial public offering of SpaceX (Wikipedia)](https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX)
+- [RBI raises repo rate by 50 bps to 6% (Moneylife)](https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html)

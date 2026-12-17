@@ -2,7 +2,7 @@
 title: "AI Models and Corporate Chatbots: Name Origins"
 category: SciTech
 order: 2
-updated: 2026-11-10
+updated: 2026-12-17
 summary: "Claude Shannon, Heinlein's Martian verb, a Sesame Street rivalry between Google and Baidu, and the bank chatbots named Erica, Eno and Fargo."
 ---
 
@@ -10,7 +10,7 @@ AI naming has a surprisingly small number of recurring logics: dead scientists, 
 
 ## Quiz-ready stories
 
-1. **Claude** is named after **Claude Shannon**, the founder of information theory.
+1. **Claude** is named after **Claude Shannon**, the founder of information theory. Anthropic's CEO **Dario Amodei** was *Time*'s **2026 Person of the Year** (named 10 December 2026).
 2. **BERT and ERNIE are both Sesame Street references.** Google's **BERT** (Bidirectional Encoder Representations from Transformers, 2018) came first; Baidu's **ERNIE** (Enhanced Representation through kNowledge IntEgration) was named as a deliberate riposte.
 3. **Grok** was coined by **Robert Heinlein** in *Stranger in a Strange Land*. It was Musk's favourite word from his favourite author as a teenager; he later received the **Heinlein Prize** himself.
 4. **Gemini** is a double pun: the **twins** are the 2023 merger of **Google Brain and DeepMind**, and the name also nods to **NASA's Project Gemini**, the programme that bridged Mercury and Apollo. It was codenamed **Titan** before launch.
@@ -20,7 +20,7 @@ AI naming has a surprisingly small number of recurring logics: dead scientists, 
 8. **Amazon's Rufus** was named after a **Welsh Corgi** belonging to early employees, a fixture at Amazon's first Seattle office. The chatbot was **retired on 13 May 2026**, folded into "Alexa for Shopping".
 9. **Capital One's Eno** is "**One**" spelled backwards, and was deliberately built **gender-neutral** after criticism that nearly every banking chatbot had been given a female name and persona.
 10. **Air India's Maharaja** chatbot reuses the airline's **1946 mascot** by Umesh Rao — the first airline to turn its own mascot into a generative-AI agent.
-11. **Qwen's** Chinese name, **Tongyi Qianwen** (通义千问), means roughly "**seeking truth by asking a thousand questions**". Alibaba retired the longer branding for plain "Qwen" in **March 2026**.
+11. **Qwen's** Chinese name, **Tongyi Qianwen** (通义千问), means roughly "**seeking truth by asking a thousand questions**". The app was renamed **Qwen** (Chinese *Qianwen*) in **November 2025**, and in **March 2026** Alibaba put all its AI models under the single "Qwen" brand.
 12. **BHIM**, India's UPI app, is named after **B.R. Ambedkar** — not the Mahabharata's Bheem. Ambedkar's LSE thesis on the rupee problem fed into the creation of the **RBI**.
 
 ## Frontier models and assistants
@@ -99,3 +99,10 @@ A short, quizzable set — rarer than you would expect.
 | **Google Pay** | In India it launched as **Tez** — Hindi for "**fast**" — before the 2018 global unification. The lineage runs Google Wallet (2011) → Android Pay (2015) → Tez (2017) → Google Pay. |
 | **Paytm** | "**Pay Through Mobile**", founded 2010 by Vijay Shekhar Sharma, originally just mobile recharges. |
 | **PhonePe** | Founded by **Sameer Nigam** and **Rahul Chari** after watching Flipkart's payment systems fail during a 2014 sale. Flipkart bought it a year later for under $20 million; Walmart inherited it in 2018. |
+
+## Sources
+
+- [Amazon replaces Rufus with Alexa for Shopping (The Daily Upside)](https://www.thedailyupside.com/technology/artificial-intelligence/amazon-retires-rufus-promotes-alexa-to-ai-personal-shopper/)
+- [How Gemini got its name (Google)](https://blog.google/technology/ai/google-gemini-ai-name-meaning/)
+- [Alibaba unifies its AI branding under Qwen (TechNode)](https://technode.com/2026/03/02/alibaba-unifies-ai-branding-under-qwen/), [Alibaba renames its AI app (Caixin)](https://www.caixinglobal.com/2025-11-18/alibaba-renames-ai-app-to-stand-out-in-chinas-crowded-chatbot-market-102384270.html)
+- [Dario Amodei is Time's 2026 Person of the Year (WSB-TV/CNN)](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/?outputType=amp)

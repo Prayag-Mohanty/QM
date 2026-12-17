@@ -11,7 +11,7 @@ The companion to the alcohol-brands page: fizzy drinks, their patent-medicine be
 
 ## Quiz-ready stories
 
-1. **Fanta** was invented in **Nazi Germany** in 1941, when the US embargo cut Coca-Cola's German plant off from Coke syrup. The name is short for *Fantasie*, "imagination".
+1. **Fanta** was invented in **Nazi Germany** in 1940, when the US embargo cut Coca-Cola's German plant off from Coke syrup. The name is short for *Fantasie*, "imagination".
 2. **7 Up** was launched as "Bib-Label Lithiated Lemon-Lime Soda" and genuinely contained **lithium citrate**, a mood stabiliser, until **1948**.
 3. **Pepsi** is named for **dyspepsia** — pharmacist Caleb Bradham sold it as a digestive remedy.
 4. **Mountain Dew** was Appalachian slang for **moonshine**; the early packaging used hillbilly bootlegger imagery.

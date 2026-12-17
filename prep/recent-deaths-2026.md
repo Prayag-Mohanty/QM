@@ -3,11 +3,77 @@ title: "Recent Deaths: World, India and Kerala (2026)"
 category: Business
 group: "World and current affairs"
 order: 2
-updated: 2026-11-04
-summary: "Notable people from the world, India and Kerala who died in 2026, with the fact a question would be built on."
+updated: 2026-12-17
+summary: "Notable people from the world, India and Kerala who died in 2026, including Warren Buffett, Michael Caine and A. M. Naik, with the fact a question would be built on."
 ---
 
 Thirteenth in the Christ Com prep set: notable people who died in 2026, with the one fact a quizmaster would build a question on.
+
+## Latest: November and December 2026
+
+Dates and descriptions come from Wikipedia's monthly death lists (checked 17 December 2026). The headline deaths (Buffett, Caine, Paul Martin) are confirmed by news reports.
+
+### India and Kerala
+
+| When | Who | Quiz hook |
+| --- | --- | --- |
+| 16 Dec | **A. M. Naik** (84) | Built **Larsen & Toubro** into India's engineering giant: CEO 1999–2023 and chairman 2003–2023. |
+| 10 Nov | **Bunker Roy** (81) | Founded the **Barefoot College** at Tilonia, Rajasthan, which trains rural grandmothers as "**solar engineers**". |
+| 9 Nov | **Arpita Singh** (89) | Painter, one of India's most celebrated contemporary artists. |
+| 13 Nov | **C. S. Karnan** (71) | Former Madras and Calcutta High Court judge; in 2017 he became the **first sitting High Court judge jailed for contempt** by the Supreme Court.\* |
+| 30 Nov | **N. Prabhakaran** (73) | **Malayalam** writer, author of the play *Pulijanmam*. |
+| 16 Nov | **K. P. Prabhakaran Nair** (88) | Agronomist from **Kozhikode**. |
+| 10 Nov | **Shaji Kumar** (57) | Cinematographer of *Ponnar Shankar* and *Saagasam*. |
+| 25 Nov | **Thomas Menamparampil** (90) | Archbishop of **Guwahati**, a peace-maker in the Northeast; Kerala-born.\* |
+| 12 Dec | **Pravin Bhatt** (90) | Cinematographer of *Umrao Jaan*, *Arth* and *Masoom*. |
+| 1 Nov | **Ved Rahi** (93) | Director (*Veer Savarkar*) and writer of *Kali Ghata*. |
+| 14 Nov | **Giri Babu** (83) | Telugu actor and director. |
+| 9 Nov | **Manilal Nag** (87) | Sitar maestro of the Bishnupur gharana.\* |
+| 18 Nov | **Sakuntala Narasimhan** (86) | Singer, journalist and **consumer-rights** activist. |
+| 11 Dec | **Chaturbhuj Meher** (91) | Odisha master weaver of tie-dye (ikat) handloom. |
+| 9 Dec | **B. S. Saroja** (101) | Tamil actress (*Koondukkili*). |
+
+### World: business and money
+
+| When | Who | Quiz hook |
+| --- | --- | --- |
+| 1 Dec | **Warren Buffett** (96) | The "**Oracle of Omaha**". Turned a failing textile mill, **Berkshire Hathaway**, into a $1 trillion conglomerate. He handed over as CEO to **Greg Abel** (Jan 2026) and as chairman to his son **Howard** (Sep 2026). Pledged 99% of his fortune to charity. |
+| 5 Nov | **Julian Brodsky** (93) | Co-founder of **Comcast** (1963), now owner of NBCUniversal and Sky. |
+| 13 Nov | **Dan Carney** (95) | Co-founded **Pizza Hut** with his brother Frank in **Wichita**, Kansas (1958), with $600 borrowed from their mother.\* |
+| 21 Nov | **Paolo Bulgari** (89) | Chairman of **Bulgari** since 1984; the Roman jeweller now belongs to LVMH. |
+| 3 Nov | **John Frieda** (75) | Celebrity hairstylist whose hair-care brand (*Frizz-Ease*) now belongs to Japan's **Kao**. |
+| 25 Nov | **George M. C. Fisher** (85) | CEO of **Motorola** and then **Kodak** (1993–2000), as digital photography arrived. |
+| 9 Dec | **Pat Farrah** (81) | Co-founder of **The Home Depot** (1978). |
+| 8 Dec | **Hans Peter Stihl** (94) | Ran **Stihl**, the world's best-selling chainsaw brand, from 1973 to 2002. |
+| 10 Dec | **Christopher Curry** (80) | Co-founded **Acorn Computers** (with Hermann Hauser), maker of the **BBC Micro**; Acorn's chip team went on to create **ARM**. |
+| 11 Dec | **Jean Bousquet** (94) | Founder of the French fashion house **Cacharel** (named after a bird of the Camargue) and mayor of Nîmes.\* |
+| 21 Nov | **Raymond Lane** (79) | President and COO of **Oracle** (1996–2000). |
+| 30 Nov | **Paul McGuinness** (75) | Manager of **U2** for more than 30 years. |
+| 12 Nov | **Brian Tracy** (82) | Motivational speaker and author of *Eat That Frog!*\* |
+
+### World: film, music, sport and public life
+
+| When | Who | Quiz hook |
+| --- | --- | --- |
+| 1 Dec | **Sir Michael Caine** (93) | Two Oscars (*Hannah and Her Sisters*, *The Cider House Rules*). *Zulu*, *Alfie*, *The Italian Job* ("You're only supposed to blow the bloody doors off!") and Alfred in Nolan's *Batman* films. |
+| 12 Dec | **Lee Majors** (87) | *The Six Million Dollar Man* and *The Fall Guy*. |
+| 10 Dec | **Don McLean** (81) | "**American Pie**", about "the day the music died" (the 1959 Buddy Holly crash), and "Vincent" (Van Gogh). |
+| 28 Nov | **Mike Love** (85) | Co-founder and lead singer of **The Beach Boys**. |
+| 23 Nov | **Andy Taylor** (65) | **Duran Duran** guitarist. |
+| 10 Nov | **Stacy Keach** (85) | TV's *Mike Hammer*. |
+| 23 Nov | **Gerald R. Molen** (91) | Oscar-winning producer of *Schindler's List*; also produced *Jurassic Park*. |
+| 6 Nov | **Sebastián Lelio** (52) | Chilean director of the Oscar-winning *A Fantastic Woman*. |
+| 25 Nov | **James Russell** (95) | American physicist who invented the optical digital recording behind the **compact disc**. |
+| 3 Nov | **Simon Winchester** (82) | *The Surgeon of Crowthorne* (*The Professor and the Madman*), about a murderer who helped write the **Oxford English Dictionary**. |
+| 5 Nov | **Alan Jones** (80) | Australian **Formula One** world champion (1980). |
+| 15 Nov | **Dino Sani** (94) | Brazilian footballer, World Cup winner in **1958**. |
+| 13 Dec | **Paul Martin** (88) | Canada's **21st prime minister** (2003–06) and earlier its finance minister; his family owned the CSL shipping line. |
+| 6 Nov | **Jay Rockefeller** (89) | US senator from West Virginia and great-grandson of John D. Rockefeller. |
+| 14 Dec | **Raoni Metuktire** (94) | Brazilian Kayapó chief and Amazon campaigner, known for his lip plate and his tours with **Sting**. |
+| 10 Dec | **Ethel Caterham** (117) | British supercentenarian, the **world's oldest living person** since 2025. |
+| 11 Dec | **Kazuhisa Kondo** (67) | Manga artist of the **Gundam** series. |
+
+*\* Detail from general knowledge, not from the death lists. Double-check before relying on it.*
 
 ## Kerala
 
@@ -46,7 +112,7 @@ The ones Major Nair is most likely to use. Malayalam cinema plus Kerala institut
 | 2026 | **Palle Rama Rao** (89) | Scientist. | Metallurgist (DMRL); Padma awardee.\* |
 | Aug 2026 | **Gurjeet Singh Toot** (45) | Punjabi kabaddi player. | Sport hook. |
 | Aug 2026 | **Balendu Prakash** (67) | Ayurveda practitioner. |  |
-| 4 Nov 2025 | **Gopichand Hinduja** (85) | Chairman of the **Hinduja Group**; died in London. | Exactly one year ago tomorrow. The group owns **Ashok Leyland**, IndusInd Bank, Gulf Oil and Hinduja Global Solutions. After SP's death in 2023, the eldest surviving brother took the chair.\* |
+| 4 Nov 2025 | **Gopichand Hinduja** (85) | Chairman of the **Hinduja Group**; died in London. | The group owns **Ashok Leyland**, IndusInd Bank, Gulf Oil and Hinduja Global Solutions. After SP's death in 2023, the eldest surviving brother took the chair.\* |
 
 *\* Detail from general knowledge. Dates and ages come from Wikipedia's 2026 death lists and news reports.*
 
@@ -128,3 +194,8 @@ The ones Major Nair is most likely to use. Malayalam cinema plus Kerala institut
 - [Wikipedia: Toshifumi Suzuki](https://en.wikipedia.org/wiki/Toshifumi_Suzuki)
 - [Fortune: Joshua Baer dies at 50](https://fortune.com/2026/06/18/joshua-baer-capital-factory-austin-death/)
 - [Legacy.com: Juan Atkins](https://legacy.com/legacy/notable-deaths/juan-atkins)
+- [Wikipedia: Deaths in November 2026](https://en.wikipedia.org/wiki/Deaths_in_November_2026)
+- [Wikipedia: Deaths in December 2026](https://en.wikipedia.org/wiki/Deaths_in_December_2026)
+- [Warren Buffett dies at 96 (Advisor.ca / AP)](https://www.advisor.ca/industry-news/industry/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/)
+- [Michael Caine dies at 93 (Fox 32)](https://fox32chicago.com/news/michael-caine-legendary-english-actor-dies-93-report)
+- [Paul Martin dies at 88 (Castanet)](https://www.castanet.net/edition/news-story-641032-4-.htm)

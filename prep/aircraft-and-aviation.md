@@ -16,7 +16,7 @@ Aviation runs on naming systems with visible seams — skipped numbers, recycled
 4. **Airbus skipped the A360 and A370** and jumped to the **A380** — the 8 is lucky across much of Asia, and the double-deck cross-section looks like an 8.
 5. There is **no F-13** — skipped for superstition, so the Navy's new fighter became the **F-14 Tomcat**. There is no **F-19** either: Northrop asked for it to be skipped to avoid confusion with the **MiG-19**.
 6. **Soviet aircraft are named after their chief designers**: Antonov, Tupolev, Ilyushin, Sukhoi. **MiG** is two names — **Mikoyan** and **Gurevich**.
-7. The **An-225**, the largest aircraft ever built, was named **Mriya** — Ukrainian for "**Dream**".
+7. The **An-225**, the largest aircraft ever built, was named **Mriya** — Ukrainian for "**Dream**". The only one was destroyed at **Hostomel airport** near Kyiv in the first days of Russia's invasion (February 2022).
 8. **Bombardier** began in **1942** as a **snowmobile** maker; its founder built his first snow vehicle to get his sick son to hospital through a Quebec winter.
 9. **Marcel Dassault** was born **Marcel Bloch**. He took the name after WWII from his brother's Resistance code name, "**Char d'Assaut**" (assault tank).
 10. **Grumman** was nicknamed the "**Iron Works**" for its rugged naval fighters, all named after **cats**: Wildcat, Hellcat, Tigercat, Bearcat, and later the Tomcat.

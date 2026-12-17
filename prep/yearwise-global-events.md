@@ -2,7 +2,7 @@
 title: "Yearwise Global Events 1900–2026"
 category: General
 order: 1
-updated: 2026-10-30
+updated: 2026-12-17
 summary: "Four to seven quiz-worthy events for every year from 1900 to 2026, one table per decade, tagged by theme."
 ---
 
@@ -635,7 +635,16 @@ Pandemic, wars in Ukraine and West Asia, the AI boom, and an Indian run of crick
 | 2026 | Business | SpaceX IPO raises record $75 billion (12 Jun) at $1.77 trillion value; Musk becomes first trillionaire |
 | 2026 | Culture | Spain beat Argentina 1–0 aet in the first 48-team World Cup final (19 Jul); Rodri Golden Ball |
 | 2026 | India | Asian Games in Japan: India's 85 medals (21 gold); BRICS summit in New Delhi |
-| 2026 | Culture | Nobels: optogenetics (Medicine), Francis Halzen for IceCube (Physics), Kagan and Soai (Chemistry), Navi Pillay (Peace), Hall and Woodford (Economics) |
+| 2026 | Culture | Nobels: optogenetics (Medicine), Francis Halzen for IceCube (Physics), Kagan and Soai (Chemistry), Anne Carson (Literature, the Canadian poet), Navi Pillay (Peace), Hall and Woodford (Economics) |
+| 2026 | Culture | Harry Kane wins the Ballon d'Or, England's first since 2001; Alexia Putellas wins her third (26 Oct) |
+| 2026 | World | UN General Assembly defers Bangladesh's and Nepal's graduation from LDC status to November 2029 (29 Oct) |
+| 2026 | World | US midterms (3 Nov): Democrats win both the House and the Senate |
+| 2026 | Culture | M. John Harrison wins the Booker Prize for *The End of Everything* (9 Nov): at 81 the oldest winner, and the first science-fiction writer to win |
+| 2026 | Business | Warren Buffett dies aged 96 (1 Dec), months after handing Berkshire Hathaway to Greg Abel (CEO) and his son Howard (chairman) |
+| 2026 | India | RBI raises the repo rate by 50 basis points to 6% (4 Dec) as inflation breaches its 6% upper limit |
+| 2026 | World | Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Benjamin Netanyahu's tenure (10 Dec) |
+| 2026 | Sci-tech | *Time* names Anthropic CEO **Dario Amodei** its Person of the Year (10 Dec) |
+| 2026 | Culture | Words of the Year, all with an AI flavour: Oxford's **slopaganda** (AI-made propaganda), Collins's **mogging**, Cambridge's **human** and Dictionary.com's **maxxing**. Pantone's 2027 colour is **Aqua Splash** |
 
 ### Sources for 2026 entries
 
@@ -649,3 +658,13 @@ Pandemic, wars in Ukraine and West Asia, the AI boom, and an Indian run of crick
 - [Nobel Prize 2026 winners – Padhai](https://padhai.ai/science-technology/nobel-prize-2026)
 - [2026 In Review – KESQ/CNN](https://kesq.com/news/national-world/cnn-national/2026/10/30/2026-in-review-fast-facts)
 - [Economics Nobel 2026 – Chronicle India](https://www.chronicleindia.in/current-affairs/18284-robert-hall-and-michael-woodford-awarded-nobel-prize-in-economics)
+- [Anne Carson wins the 2026 Nobel Prize in Literature – Al Jazeera](https://www.aljazeera.com/amp/news/2026/10/8/canadian-anne-carson-wins-2026-nobel-prize-in-literature)
+- [Harry Kane wins the 2026 Ballon d'Or – theScore](https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy)
+- [Bangladesh's LDC graduation deferred to 2029 – Prothom Alo](https://en.prothomalo.com/bangladesh/addcsizr3s)
+- [Democrats capture both chambers of Congress – WSB-TV/Cox](https://www.wsbtv.com/news/trending/election-2026-democrats-capture-both-houses-congress/5ILOWTVABVDPZFYP7VBBCX4EWE/?outputType=amp)
+- [M. John Harrison wins the 2026 Booker Prize – NPR/KUOW](https://www.kuow.org/npr-news/2026-11-09/apocalyptic-sci-fi-novel-the-end-of-everything-wins-this-years-booker-prize)
+- [Warren Buffett dies at 96 – Advisor.ca/AP](https://www.advisor.ca/industry-news/industry/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/)
+- [RBI raises repo rate to 6% – Moneylife](https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html)
+- [Gadi Eisenkot becomes Israel's prime minister – Al Jazeera](https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)
+- [Dario Amodei is Time's 2026 Person of the Year – WSB-TV/CNN](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/?outputType=amp)
+- [The 2026 Words of the Year (Smithsonian)](https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/)
