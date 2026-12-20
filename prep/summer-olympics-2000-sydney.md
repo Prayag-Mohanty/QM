@@ -1,0 +1,54 @@
+---
+title: "Sydney 2000 Summer Olympics"
+category: Sports
+group: Summer Olympics
+order: 2000
+updated: 2026-12-20
+summary: "Sydney 2000: facts at a glance, the big stories, little-known trivia and India's part."
+---
+
+[← Atlanta 1996](../summer-olympics-1996-atlanta/) · [All Summer Games](../summer-olympics/) · [Athens 2004 →](../summer-olympics-2004-athens/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Official name** | Games of the XXVII Olympiad |
+| **Host** | Sydney, Australia |
+| **Dates** | 15 September 2000 to 1 October 2000 |
+| **Opened by** | Governor-General Sir William Deane |
+| **Main stadium** | Stadium Australia |
+| **Cauldron lit by** | Cathy Freeman |
+| **Motto** | The Games of the New Millennium |
+| **Nations** | 199 |
+| **Athletes** | 10,647 (6,579 men, 4,068 women) |
+| **Events** | 300 in 28 sports (40 disciplines) |
+| **Top of the medal table** | 1. United States (37 gold, 24 silver, 32 bronze); 2. Russia (32 gold, 28 silver, 29 bronze); 3. China (28 gold, 16 silver, 14 bronze) |
+
+## The big stories
+
+- **Cathy Freeman**, an Aboriginal Australian, lit the cauldron and then won the **400 m** in a full-body suit.
+- **Steve Redgrave** won his **fifth** rowing gold in five Games.
+- North and South Korea marched together under a unification flag.
+
+## Little-known facts
+
+- **Eric Moussambani** of **Equatorial Guinea**, "**Eric the Eel**", had learned to swim months earlier in a hotel pool. He swam his 100 m freestyle heat **alone**, after his two rivals false-started, in 1:52.72, more than twice the winning time.
+- The torch relay included an **underwater** leg on the **Great Barrier Reef**, with a special flare.
+- American sprinter **Marion Jones** won five medals; she admitted doping in 2007 and was stripped of all of them.
+- **Ian Thorpe**, 17, the "Thorpedo", won three golds.
+- **Triathlon**, **taekwondo**, **trampoline** and women's **weightlifting**, **pole vault** and **modern pentathlon** made their debut.
+- Official mascots **Syd** (platypus), **Olly** (kookaburra) and **Millie** (echidna) were upstaged by an unofficial one, "**Fatso the Fat-Arsed Wombat**", from a comedy TV show.
+- **Cameroon** won the men's **football**.
+- IOC president **Juan Antonio Samaranch** called them "the best Olympic Games ever".
+
+## India at Sydney 2000
+
+- **Karnam Malleswari** won **bronze** in women's **69 kg weightlifting**, India's **first woman Olympic medallist** and its only medal of the Games.
+
+## Sources
+
+- Wikipedia: [2000 Summer Olympics](https://en.wikipedia.org/wiki/2000_Summer_Olympics), [2000 Summer Olympics medal table](https://en.wikipedia.org/wiki/2000_Summer_Olympics_medal_table), [India at the 2000 Summer Olympics](https://en.wikipedia.org/wiki/India_at_the_2000_Summer_Olympics)
+- [Olympics.com: past Games](https://www.olympics.com/en/olympic-games)
+
+[← Atlanta 1996](../summer-olympics-1996-atlanta/) · [All Summer Games](../summer-olympics/) · [Athens 2004 →](../summer-olympics-2004-athens/)

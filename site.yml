@@ -89,6 +89,10 @@ prep_categories:
   - name: HELM
   - name: Sports
     blurb: "Players, leagues, trophies, rules and records."
+    groups:
+      - Olympics overview
+      - Summer Olympics
+      - Winter Olympics
   - name: MELA
     blurb: "Music, entertainment, literature and the arts."
   - name: India

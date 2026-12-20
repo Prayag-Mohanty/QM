@@ -1,0 +1,58 @@
+---
+title: "Paris 2024 Summer Olympics"
+category: Sports
+group: Summer Olympics
+order: 2024
+updated: 2026-12-20
+summary: "Paris 2024: facts at a glance, the big stories, little-known trivia and India's part."
+---
+
+[← Tokyo 2020](../summer-olympics-2020-tokyo/) · [All Summer Games](../summer-olympics/) · [Los Angeles 2028 →](../summer-olympics-2028-los-angeles/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Official name** | Games of the XXXIII Olympiad |
+| **Host** | Paris, France |
+| **Dates** | 26 July 2024 to 11 August 2024 |
+| **Opened by** | President Emmanuel Macron |
+| **Main stadium** | Opening along the Seine; athletics and closing ceremony at the Stade de France |
+| **Cauldron lit by** | Teddy Riner and Marie-José Pérec |
+| **Motto** | Games Wide Open |
+| **Nations** | 206 (including the AIN and EOR teams) |
+| **Athletes** | 10,714 |
+| **Events** | 329 in 32 sports (48 disciplines) |
+| **Top of the medal table** | 1. United States (40 gold, 44 silver, 42 bronze); 2. China (40 gold, 27 silver, 24 bronze); 3. Japan (20 gold, 12 silver, 13 bronze) |
+
+## The big stories
+
+- Exactly **100 years** after Paris 1924. The opening ceremony was the first held **outside a stadium**, with athletes on **boats** along the **Seine**, and ended with **Céline Dion** singing Édith Piaf from the **Eiffel Tower**.
+- The cauldron was a ring of light and water mist under a hot-air **balloon** in the Tuileries Garden, lit by judoka **Teddy Riner** and sprinter **Marie-José Pérec**.
+- **Breaking** made its debut, and there were **equal numbers** of male and female athletes for the first time.
+
+## Little-known facts
+
+- Each medal held a hexagon of original **iron** from the **Eiffel Tower**. Many were later replaced after athletes complained they had **deteriorated**.
+- The **surfing** was held at **Teahupo'o** in **Tahiti**, about **15,700 km** from Paris: the farthest an Olympic event has ever been from the host city.
+- After a **€1.4 billion** clean-up, the **triathlon** and marathon swimming took place in the **Seine**; Mayor **Anne Hidalgo** swam in it beforehand to prove it was safe.
+- Turkish shooter **Yusuf Dikeç** won silver wearing ordinary glasses, with one hand in his pocket, and went viral.
+- **Noah Lyles** won the 100 m by **0.005 seconds**.
+- **Saint Lucia** (Julien Alfred) and **Dominica** (Thea LaFond) won their first medals, both gold; **Botswana** won its first gold (Letsile Tebogo, 200 m).
+- **Léon Marchand** won four swimming golds at home.
+- Pakistan's **Arshad Nadeem** threw an Olympic record **92.97 m** to win the javelin, Pakistan's first individual gold.
+
+## India at Paris 2024
+
+- **Six medals**: **Neeraj Chopra** took **silver** in the javelin; bronzes for **Manu Bhaker** (10 m air pistol), **Manu Bhaker and Sarabjot Singh** (mixed 10 m air pistol), **Swapnil Kusale** (50 m rifle three positions), the **men's hockey** team and **Aman Sehrawat** (57 kg wrestling).
+- Manu Bhaker became the first Indian to win **two medals at one Games** since independence. Aman Sehrawat, at 21, became India's **youngest** Olympic medallist.
+- **Vinesh Phogat** was disqualified on the morning of the 50 kg wrestling final for being **100 g overweight**; her appeal to the Court of Arbitration for Sport failed.
+- India had **six fourth-place** finishes, including **Lakshya Sen** (badminton) and **Mirabai Chanu** (weightlifting).
+- Goalkeeper **P. R. Sreejesh** retired after a second straight hockey bronze.
+
+## Sources
+
+- Wikipedia: [2024 Summer Olympics](https://en.wikipedia.org/wiki/2024_Summer_Olympics), [2024 Summer Olympics medal table](https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table), [India at the 2024 Summer Olympics](https://en.wikipedia.org/wiki/India_at_the_2024_Summer_Olympics)
+- [Olympics.com: past Games](https://www.olympics.com/en/olympic-games)
+
+[← Tokyo 2020](../summer-olympics-2020-tokyo/) · [All Summer Games](../summer-olympics/) · [Los Angeles 2028 →](../summer-olympics-2028-los-angeles/)
