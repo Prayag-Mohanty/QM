@@ -1,14 +1,206 @@
 ---
-title: "Nicknames and Monikers"
+title: "Nicknames and Monikers: Witty, Obscure and Famous"
 category: General
 order: 5
 updated: 2026-12-21
-summary: "About 350 nicknames: sportspeople, Indian stars, national teams and clubs, leaders, musicians, cities, countries, companies, buildings and events, from the Thorpedo and the Greek Freak to the Big Apple and the Iron Lady, with the story behind each."
+summary: "Witty, ironic and media-coined nicknames (King of Spain, Fruitfly, Maybot, Neutron Jack, the Walkie-Scorchie) plus about 350 famous ones: sportspeople, Indian stars, national teams and clubs, leaders, musicians, cities, countries, companies, buildings and events, from the Thorpedo and the Greek Freak to the Big Apple and the Iron Lady, with the story behind each."
 ---
 
 "Who was known as…?" is one of the most common quiz formats. This page collects nicknames by field, with the reason behind each where there is one. A gotcha worth knowing: **"Ant-Man"** in basketball is **Anthony Edwards**; **Giannis Antetokounmpo** is the **"Greek Freak"**.
 
-## Swimming and athletics
+## Deep cuts: witty and lesser-known nicknames
+
+These are the ones that make good questions: puns, ironic names, and names coined by newspapers, commentators, team-mates or rivals.
+
+### Cricket
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **King of Spain** | Ashley Giles (England) | Warwickshire ordered souvenir mugs reading "King of Spin"; they came back printed "King of Spain". |
+| **Fruitfly** | Merv Hughes (Australia) | Team-mates said he was "the great Australian pest". |
+| **Tugga** | Steve Waugh | "Tug of war" (Waugh). |
+| **Afghanistan** / **Afghan** | Mark Waugh | "The forgotten Waugh", a pun on Afghanistan's "forgotten war". |
+| **The Sherminator** | Ian Bell (England) | Shane Warne said he looked like the ginger character in *American Pie*. |
+| **Brigadier Block** | Paul Collingwood | For his dead-bat defending. |
+| **The Cat** | Phil Tufnell | Could sleep anywhere in the dressing room. |
+| **Goose** | Bob Willis | His flapping run-up. |
+| **Zap** | Graham Gooch | His moustache made team-mates think of the Mexican revolutionary Zapata. |
+| **Deadly** | Derek Underwood | On wet, uncovered pitches. |
+| **Fiery Fred** | Fred Trueman | Fast bowler with a temper to match. |
+| **Fat Gatt** | Mike Gatting | Tabloid name; he was also the victim of Warne's "Ball of the Century". |
+| **Pup** | Michael Clarke | The youngest in the team. |
+| **Churchy** | Adam Gilchrist | Rod Marsh once called him "Gilchurch". |
+| **Garry** | Nathan Lyon | After Australian Rules footballer **Garry Lyon**. |
+| **Captain Grumpy** | Allan Border | His mood on bad days in the field. |
+| **Slinga Malinga** | Lasith Malinga | His round-arm, slinging action. |
+| **Tuk-tuk** | Misbah-ul-Haq | Ironic name from Pakistani fans for his slow scoring; he then made a 56-ball Test hundred (2014). |
+| **Lala** | Shahid Afridi | Pashto for "elder brother". |
+| **The Tower** | Mohammad Irfan | About 2.16 m tall. |
+| **The Walking Assassin** | Robin Uthappa | He walked down the pitch to fast bowlers. |
+| **Popat** / **Nehraji** | Ashish Nehra | Team-mates' nicknames, used on commentary. |
+| **Lambu** | Ishant Sharma | "Tall one". |
+| **The Turbanator** | Harbhajan Singh | Turban + *Terminator*. |
+| **The Haryana Hurricane** | Kapil Dev | |
+| **The Kolkata Prince** / **Maharaja** | Sourav Ganguly | |
+
+### Football
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Pinturicchio** | Alessandro Del Piero | Juventus owner **Gianni Agnelli** named him after the Renaissance painter; he had called **Roberto Baggio** "Raffaello". |
+| **Ringhio** ("Snarl") | Gennaro Gattuso | His snarling tackles. |
+| **Ibracadabra** | Zlatan Ibrahimović | His acrobatic goals. |
+| **Der Raumdeuter** ("space interpreter") | Thomas Müller | He coined it himself in a 2011 interview. |
+| **El Tractor** | Javier Zanetti | His relentless running. |
+| **Tarzan** | Carles Puyol | His long hair. |
+| **El Golfista** | Gareth Bale | Spanish media mocked his love of golf; Wales fans' banner read "Wales. Golf. Madrid. In that order." |
+| **Sicknote** | Darren Anderton | Frequently injured. |
+| **Psycho** | Stuart Pearce | His tackling. |
+| **The Romford Pelé** | Ray Parlour | Given jokingly by team-mates; he was from Romford. |
+| **Razor** | Neil Ruddock | |
+| **Mighty Mouse** | Kevin Keegan | His size and energy at Hamburg. |
+| **Mr Nice Guy** | Gary Lineker | Never booked in his whole career. |
+| **The Normal One** | Jürgen Klopp | His own joke at his Liverpool unveiling (2015), playing on Mourinho's "Special One". |
+| **Arsène Who?** | Arsène Wenger | The *Evening Standard*'s headline when Arsenal appointed the little-known Frenchman (1996). |
+| **Turnip** | Graham Taylor | *The Sun*'s headline "**Swedes 2 Turnips 1**" after England lost to Sweden (1992) put his face on a turnip. |
+| **The Wally with the Brolly** | Steve McClaren | The *Daily Mail*'s name after he sheltered under an umbrella as England failed to reach Euro 2008. |
+| **Woy** | Roy Hodgson | *The Sun*'s "Bring on the Woy" headline mocked his rhotacism; it was condemned. |
+| **Don Fabio** | Fabio Capello | |
+| **El Loco** | Marcelo Bielsa | His obsessive methods. |
+| **El Cholo** | Diego Simeone | |
+| **Kalo Hiran** (Black Deer) | I. M. Vijayan | Given by Kolkata fans for his speed. |
+| **Super Sub** | Ole Gunnar Solskjær | Came off the bench to score the 1999 Champions League winner. |
+
+### Tennis, golf, snooker and darts
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Good Goran, Bad Goran and Emergency Goran** | Goran Ivanišević | He claimed three personalities on court; won Wimbledon as a wild card in 2001. |
+| **Nasty** | Ilie Năstase | His name and his antics. |
+| **Tiger Tim** | Tim Henman | Ironic tabloid name for a polite player; fans watched him on **Henman Hill**. |
+| **Rusty** | Lleyton Hewitt | After the son in *National Lampoon's Christmas Vacation*. |
+| **Sliderman** | Gaël Monfils | His sliding on hard courts. |
+| **The Walrus** | Craig Stadler | His moustache and build. |
+| **The Great White Shark** | Greg Norman | Given by an Augusta newspaper in 1981. |
+| **Interesting** | Steve Davis | The puppet show *Spitting Image* portrayed the snooker champion as "Steve 'Interesting' Davis"; he embraced it. |
+| **Dracula** | Ray Reardon | His widow's peak. |
+| **The Grinder** | Cliff Thorburn | His slow play. |
+| **The Jester from Leicester** | Mark Selby | |
+| **The Wizard of Wishaw** | John Higgins | |
+| **The Crafty Cockney** | Eric Bristow | Darts. |
+| **The Power** | Phil Taylor | Darts; 16 world titles. |
+| **The Nuke** | Luke Littler | Reached the world final at 16 and won it at 17 (2025). |
+| **Bobby Dazzler** | Bobby George | His sequins and candelabra walk-on. |
+| **Jackpot** | Adrian Lewis | He won a jackpot on a fruit machine in Las Vegas. |
+| **Snakebite** | Peter Wright | His snake-themed hair and outfits. |
+
+### Motor sport, cycling and other sports
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Hunt the Shunt** | James Hunt | His crashes in junior formulas. |
+| **The Rat** | Niki Lauda | His buck teeth. |
+| **Il Leone** | Nigel Mansell | Ferrari fans' name for his fighting style. |
+| **El Nano** | Fernando Alonso | "The little one". |
+| **The Cannibal** | Eddy Merckx | A team-mate's daughter's word for a rider who left nothing for anyone else. |
+| **The Badger** | Bernard Hinault | His aggression. |
+| **Il Pirata** | Marco Pantani | His bandana and earring. |
+| **The Albatross** | Michael Gross (swimmer) | His 2.13-m armspan. |
+| **Chocolate Thunder** | Darryl Dawkins | He named himself, and his dunks ("Chocolate Thunder Flying, Robinzine Crying…"). |
+| **The Big Fundamental** | Tim Duncan | Given by Shaquille O'Neal. |
+| **The Glide** | Clyde Drexler | |
+| **The Worm** | Dennis Rodman | Wriggling while playing pinball as a child. |
+| **Linsanity** | Jeremy Lin | Media word for his 2012 run with the Knicks. |
+| **The Joker** | Nikola Jokić | Pun on his surname. |
+| **The Ambling Alp** | Primo Carnera | The Italian heavyweight champion, about 2 m tall. |
+| **Hands of Stone** (*Manos de Piedra*) | Roberto Durán | |
+| **Marvelous** | Marvin Hagler | He legally changed his name to Marvelous Marvin Hagler (1982). |
+| **The Hitman** / **The Motor City Cobra** | Thomas Hearns | |
+| **Mr October** | Reggie Jackson | His World Series heroics. |
+
+### Business and money
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Neutron Jack** | Jack Welch (GE) | *Newsweek*: like a neutron bomb, he removed the people and left the buildings. |
+| **Chainsaw Al** | Al Dunlap (Sunbeam, Scott Paper) | Mass layoffs. |
+| **Helicopter Ben** | Ben Bernanke | He quoted Milton Friedman's idea of dropping money from a helicopter (2002). |
+| **The Maestro** | Alan Greenspan | Bob Woodward's 2000 book title. |
+| **Super Mario** | Mario Draghi | "Whatever it takes" to save the euro (2012). |
+| **The Oracle of Omaha** | Warren Buffett | |
+| **The Abominable No-Man** | Charlie Munger | Buffett's name for his partner, who said no to most deals. |
+| **The Polyester Prince** | Dhirubhai Ambani | Title of Hamish McDonald's 1998 biography, which was not sold openly in India. |
+| **The Big Bull** | Harshad Mehta and, later, Rakesh Jhunjhunwala | |
+| **Mr White and White** | Radhakishan Damani | DMart founder, always in white. |
+| **The King of Good Times** | Vijay Mallya | Kingfisher's slogan. |
+| **The Rockstar Governor** | Raghuram Rajan | Indian media, after his 2013 arrival at the RBI. |
+| **The Junk Bond King** | Michael Milken | |
+
+### Politicians and public figures
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Maybot** | Theresa May | Coined by *The Guardian*'s sketch writer **John Crace** for her repetitive answers. |
+| **The Member for the 18th Century** | Jacob Rees-Mogg | His old-fashioned manner. |
+| **From Stalin to Mr Bean** | Gordon Brown | Vince Cable's jibe in the Commons (2007). |
+| **Thatcher, Milk Snatcher** | Margaret Thatcher | As education secretary she ended free school milk for over-sevens (1971). |
+| **Flanby** | François Hollande | Named after a wobbly caramel pudding, by his own party colleagues. |
+| **Monsieur Normal** | François Hollande | He promised a "normal" presidency. |
+| **Président bling-bling** | Nicolas Sarkozy | His flashy lifestyle. |
+| **Jupiter** | Emmanuel Macron | He wanted a "Jupiterian" presidency above the fray. |
+| **Il Cavaliere** | Silvio Berlusconi | He was a *Cavaliere del Lavoro* (knight of labour). |
+| **The Governator** | Arnold Schwarzenegger | Media pun when he became California's governor (2003). |
+| **Dubya** | George W. Bush | Texan pronunciation of his middle initial, W. |
+| **Shotgun** | Shatrughan Sinha | His dialogue "Khamosh!" and his name. |
+
+### Entertainers
+
+| Nickname | Who | The story |
+| --- | --- | --- |
+| **Slowhand** | Eric Clapton | Audiences slow-handclapped while he changed broken guitar strings. |
+| **The Singing Budgie** | Kylie Minogue | British press name in the 1980s. |
+| **The Artist Formerly Known as Prince** | Prince | He changed his name to a symbol (1993) in a dispute with Warner Bros. |
+| **Jumping Jack** | Jeetendra | His energetic dance moves. |
+| **Garam Dharam** | Dharmendra | |
+| **The Elvis of India** / **Yahoo Star** | Shammi Kapoor | His "Yahoo!" in *Junglee* (1961). |
+| **Disco King** | Bappi Lahiri | Also wore kilos of gold chains. |
+| **Bennifer** / **Brangelina** | Ben Affleck and Jennifer Lopez; Brad Pitt and Angelina Jolie | Tabloid portmanteaus. |
+
+### Animals, objects and scandals
+
+| Nickname | What | The story |
+| --- | --- | --- |
+| **Dolly the Sheep** | The first cloned mammal (1996) | Cloned from a mammary-gland cell; named after **Dolly Parton**. |
+| **Ötzi** | The 5,300-year-old Iceman | Found in the **Ötztal** Alps (1991). |
+| **Lucy** | *Australopithecus* fossil | The Beatles' "Lucy in the Sky with Diamonds" was playing in camp. |
+| **Paul the Octopus** | Oberhausen aquarium | Correctly predicted all of Germany's matches and the final at the 2010 World Cup. |
+| **The Walkie-Scorchie** | 20 Fenchurch Street, London | Its curved glass melted parts of a parked Jaguar (2013). |
+| **Big Pants** | CCTV Headquarters, Beijing | Its shape. |
+| **The Golden Turd** | Asahi Flame, Tokyo | Philippe Starck's golden sculpture on Asahi Beer Hall. |
+| **The Durian** | Esplanade, Singapore | Its spiky roof. |
+| **Fred and Ginger** | The Dancing House, Prague | Two towers like a dancing couple. |
+| **The Wedding Cake** / **The Typewriter** | Vittoriano, Rome | Its white marble tiers. |
+| **The Old Lady of Boribunder** | *The Times of India* | Its old office at Bori Bunder, Bombay. |
+| **The Mahavishnu of Mount Road** | *The Hindu* | Its Chennai address and its solemn authority. |
+| **The Thunderer** | *The Times* (London) | Its thundering 19th-century editorials. |
+| **The Grauniad** | *The Guardian* | *Private Eye*'s name, for the paper's famous typos. |
+| **Monkeygate** | Harbhajan–Symonds row, Sydney, 2008 | |
+| **Sandpapergate** | Australia's ball-tampering, Cape Town, 2018 | |
+| **Deflategate**, **Bloodgate**, **Crashgate**, **Spygate**, **Antennagate** | NFL 2015; rugby's Harlequins 2009; F1 Singapore 2008; McLaren 2007; iPhone 4, 2010 | All from **Watergate**. |
+
+### Famous headlines that made nicknames
+
+- "**Swedes 2 Turnips 1**" (*The Sun*, 1992): Graham Taylor became "the Turnip".
+- "**Super Caley Go Ballistic, Celtic Are Atrocious**" (*The Sun*, 2000), after Inverness Caledonian Thistle beat Celtic.
+- "**Headless Body in Topless Bar**" (*New York Post*, 1983).
+- "**Gotcha**" (*The Sun*, 1982), on the sinking of the *General Belgrano*.
+- "**Freddie Starr Ate My Hamster**" (*The Sun*, 1986), invented by a publicist.
+
+## The famous ones
+
+The well-known nicknames, for reference.
+
+### Swimming and athletics
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -34,7 +226,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Golden Boy** | Neeraj Chopra | India's first Olympic athletics gold (2020). |
 | **The Fosbury Flop** | Dick Fosbury | A technique named after its inventor. |
 
-## Cricket
+### Cricket
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -73,7 +265,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Murali** / **Smiling Assassin** | Muttiah Muralitharan | 800 Test wickets. |
 | **The Bodyline series** | England v Australia 1932–33 | Leg theory bowling at Bradman. |
 
-## Football
+### Football
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -104,7 +296,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Big Sam** | Sam Allardyce | |
 | **Crazy Gang** | Wimbledon FC (1980s) | Their wild antics. |
 
-## Tennis and golf
+### Tennis and golf
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -125,7 +317,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Lefty** | Phil Mickelson | Plays left-handed, though right-handed otherwise. |
 | **The Black Knight** | Gary Player | Always wore black. |
 
-## Boxing, wrestling and combat sports
+### Boxing, wrestling and combat sports
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -145,7 +337,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Rustam-e-Hind** | Dara Singh | The title "champion of India"; he also played Hanuman. |
 | **The Great Gama** | Ghulam Mohammad Baksh | Undefeated wrestler, "Lion of Punjab". |
 
-## Basketball, American sports and others
+### Basketball, American sports and others
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -181,7 +373,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **The Golden Girl of Badminton** | Saina Nehwal | Also "Shuttle Queen". |
 | **The Monk** | Abhinav Bindra | His calm. |
 
-## National teams
+### National teams
 
 | Nickname | Team | Why |
 | --- | --- | --- |
@@ -215,7 +407,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **The Dream Team** | USA basketball, 1992 | |
 | **Miracle on Ice** | USA ice hockey, 1980 | |
 
-## Clubs
+### Clubs
 
 | Nickname | Club | Why |
 | --- | --- | --- |
@@ -252,7 +444,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **The Yankees** / **Bronx Bombers** | New York Yankees | |
 | **America's Team** | Dallas Cowboys | |
 
-## Leaders and public figures
+### Leaders and public figures
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -302,7 +494,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Great Helmsman** | Mao Zedong | |
 | **The Butcher of Baghdad** | Saddam Hussein | |
 
-## Music, film and entertainment
+### Music, film and entertainment
 
 | Nickname | Who | Why |
 | --- | --- | --- |
@@ -339,7 +531,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **The Master of Suspense** | Alfred Hitchcock | |
 | **The Brat Pack** | 1980s young Hollywood stars | |
 
-## Cities
+### Cities
 
 | Nickname | City | Why |
 | --- | --- | --- |
@@ -378,7 +570,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **Detroit of India** | Chennai | |
 | **Diamond City** | Surat | Cuts most of the world's diamonds. |
 
-## Countries and regions
+### Countries and regions
 
 | Nickname | Place | Why |
 | --- | --- | --- |
@@ -400,7 +592,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **God's Own Country** | Kerala | |
 | **Paradise on Earth** | Kashmir | |
 
-## Companies, brands and buildings
+### Companies, brands and buildings
 
 | Nickname | What | Why |
 | --- | --- | --- |
@@ -420,7 +612,7 @@ summary: "About 350 nicknames: sportspeople, Indian stars, national teams and cl
 | **The Big Owe** | Montreal Olympic Stadium | Took 30 years to pay off. |
 | **The Iron Lady** (*La Dame de Fer*) | Eiffel Tower | |
 
-## Events and miscellaneous
+### Events and miscellaneous
 
 | Nickname | What |
 | --- | --- |
