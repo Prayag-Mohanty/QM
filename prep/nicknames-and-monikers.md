@@ -1,0 +1,443 @@
+---
+title: "Nicknames and Monikers"
+category: General
+order: 5
+updated: 2026-12-21
+summary: "About 350 nicknames: sportspeople, Indian stars, national teams and clubs, leaders, musicians, cities, countries, companies, buildings and events, from the Thorpedo and the Greek Freak to the Big Apple and the Iron Lady, with the story behind each."
+---
+
+"Who was known as…?" is one of the most common quiz formats. This page collects nicknames by field, with the reason behind each where there is one. A gotcha worth knowing: **"Ant-Man"** in basketball is **Anthony Edwards**; **Giannis Antetokounmpo** is the **"Greek Freak"**.
+
+## Swimming and athletics
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **Eric the Eel** | Eric Moussambani (Equatorial Guinea) | Swam the slowest 100 m freestyle in Olympic history at Sydney 2000, having learned to swim months earlier. |
+| **Paula the Crawler** | Paula Barila Bolopa (Equatorial Guinea) | Eric's teammate, also at Sydney 2000. |
+| **The Thorpedo** | Ian Thorpe (Australia) | Torpedo plus Thorpe; won three golds at 17 in 2000. |
+| **The Baltimore Bullet** | Michael Phelps | His home town; also "Flying Fish". |
+| **Madame Butterfly** | Mary T. Meagher (USA) | Butterfly world records that lasted about two decades. |
+| **The Missile** | James Magnussen (Australia) | |
+| **Lightning Bolt** | Usain Bolt | His name; his pose is "To Di World". |
+| **The Flying Finn** | Paavo Nurmi | Also used for other Finnish runners and rally drivers. |
+| **The Flying Sikh** | Milkha Singh | Given by Pakistan's President **Ayub Khan** after Milkha beat Abdul Khaliq in Lahore (1960). |
+| **The Flying Housewife** | Fanny Blankers-Koen (Netherlands) | A mother of two who won four golds in 1948. |
+| **The Czech Locomotive** | Emil Zátopek | His gasping, laborious running style. |
+| **Flo-Jo** | Florence Griffith-Joyner | Her 1988 world records still stand. |
+| **The Pocket Rocket** | Shelly-Ann Fraser-Pryce | She is 1.52 m tall. |
+| **The Golden Girl** | Betty Cuthbert (Australia) | Three sprint golds at Melbourne 1956. |
+| **The Bullet** | Bob Hayes | 100 m champion 1964, later an NFL player. |
+| **King Carl** | Carl Lewis | Nine Olympic golds. |
+| **The Kenyan Express** / **The Maestro** | Eliud Kipchoge | |
+| **Mo-bot** | Mo Farah | Not his name, but his celebration: an "M" over his head. |
+| **Payyoli Express** | P. T. Usha | From Payyoli, Kerala; also "Golden Girl of Indian athletics". |
+| **Golden Boy** | Neeraj Chopra | India's first Olympic athletics gold (2020). |
+| **The Fosbury Flop** | Dick Fosbury | A technique named after its inventor. |
+
+## Cricket
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **The Don** | Sir Donald Bradman | Test average 99.94. |
+| **The Master Blaster**, **Little Master**, **God of Cricket** | Sachin Tendulkar | "Little Master" was also used for **Sunil Gavaskar** and Pakistan's **Hanif Mohammad**. |
+| **Sunny** | Sunil Gavaskar | |
+| **The Wall** / **Mr Dependable** / **Jammy** | Rahul Dravid | Solid defence. "Jammy" comes from his family's Kissan jam connection (his father worked there). |
+| **Dada** / **The Prince of Calcutta** / **The God of the Off Side** | Sourav Ganguly | Geoffrey Boycott called him the Prince of Calcutta; Dravid called him God on the off side. |
+| **Very Very Special** | V. V. S. Laxman | His initials. |
+| **The Nawab of Najafgarh** / **Viru** | Virender Sehwag | |
+| **Captain Cool** / **Thala** / **Mahi** | M. S. Dhoni | *Thala* (leader) from Chennai Super Kings fans. |
+| **King Kohli** / **Chiku** | Virat Kohli | *Chiku* was given by a coach in Delhi after a cartoon rabbit. |
+| **Hitman** | Rohit Sharma | Three ODI double centuries. |
+| **Bhajji** / **The Turbanator** | Harbhajan Singh | |
+| **Jumbo** | Anil Kumble | Bowled faster than a typical leg-spinner, "like a jumbo jet". |
+| **Haryana Hurricane** | Kapil Dev | |
+| **Sir Jadeja** | Ravindra Jadeja | Given jokingly by Dhoni. |
+| **Boom Boom** | Shahid Afridi (Pakistan) | 37-ball ODI hundred (1996). |
+| **The Rawalpindi Express** | Shoaib Akhtar | First recorded 100 mph delivery (2003). |
+| **Sultan of Swing** / **Two Ws** | Wasim Akram; with Waqar Younis | Swing bowling; the pair were "the two Ws". |
+| **Burewala Express** | Waqar Younis | From Burewala. |
+| **Punter** | Ricky Ponting | His love of betting on dogs. |
+| **Warney** / **The Sheikh of Tweak** | Shane Warne | "Ball of the Century" to Mike Gatting (1993). |
+| **Pigeon** | Glenn McGrath | His thin legs. |
+| **Gilly** | Adam Gilchrist | |
+| **Mr Cricket** | Mike Hussey | |
+| **Freddie** | Andrew Flintoff | After Fred Flintstone. |
+| **Beefy** | Ian Botham | |
+| **The Master** | Sir Jack Hobbs | |
+| **The Black Bradman** | George Headley (West Indies) | |
+| **The Master Blaster** | Viv Richards | Also used for Tendulkar. |
+| **Whispering Death** | Michael Holding | His silent run-up. |
+| **Big Bird** | Joel Garner | 2.03 m tall. |
+| **The Universe Boss** | Chris Gayle | His own name for himself. |
+| **Mr 360** | AB de Villiers | Could hit to any part of the ground. |
+| **Murali** / **Smiling Assassin** | Muttiah Muralitharan | 800 Test wickets. |
+| **The Bodyline series** | England v Australia 1932–33 | Leg theory bowling at Bradman. |
+
+## Football
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **The Black Pearl** (*Pérola Negra*) | Pelé | Also "O Rei" (the King). His nickname "Pelé" itself has no clear meaning. |
+| **The Golden Boy** (*El Pibe de Oro*) | Diego Maradona | "Hand of God" goal (1986). |
+| **La Pulga** (the Flea) | Lionel Messi | His small size. Also "GOAT". |
+| **CR7** | Cristiano Ronaldo | His initials and shirt number. |
+| **O Fenômeno** | Ronaldo Nazário (Brazil) | "R9". |
+| **The Divine Ponytail** (*Il Divin Codino*) | Roberto Baggio | |
+| **King Kaiser** (*Der Kaiser*) | Franz Beckenbauer | |
+| **Der Bomber** | Gerd Müller | |
+| **The Black Panther** / **Black Pearl of Mozambique** | Eusébio | Born in Mozambique, played for Portugal. |
+| **The Galloping Major** | Ferenc Puskás | An army major at Honvéd. |
+| **The Flying Dutchman** | Johan Cruyff (and Dennis Bergkamp, who feared flying: "The Non-Flying Dutchman") | |
+| **King Eric** | Eric Cantona | Manchester United. |
+| **Zizou** | Zinedine Zidane | |
+| **El Niño** (the Kid) | Fernando Torres | |
+| **The Egyptian King** | Mohamed Salah | Liverpool fans' song. |
+| **Little Pea** (*Chicharito*) | Javier Hernández | His father was "Chícharo" (pea). |
+| **The Special One** | José Mourinho | His own phrase at Chelsea (2004). |
+| **The Professor** | Arsène Wenger | |
+| **Fergie** / **Sir Alex** | Alex Ferguson | |
+| **Baby-Faced Assassin** | Ole Gunnar Solskjær | |
+| **Sikkimese Sniper** | Bhaichung Bhutia | From Sikkim. |
+| **Captain Fantastic** | Sunil Chhetri | Also used for Steven Gerrard and others. |
+| **The Black Spider** | Lev Yashin (USSR) | His all-black kit; the only goalkeeper to win the Ballon d'Or. |
+| **San Iker** (Saint Iker) | Iker Casillas | His saves. |
+| **Big Sam** | Sam Allardyce | |
+| **Crazy Gang** | Wimbledon FC (1980s) | Their wild antics. |
+
+## Tennis and golf
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **Fedex** / **The Maestro** | Roger Federer | |
+| **Rafa** / **The King of Clay** | Rafael Nadal | 14 French Open titles. |
+| **Djoker** | Novak Djokovic | His impressions of other players. |
+| **Superbrat** | John McEnroe | "You cannot be serious!" |
+| **Ice Borg** / **Ice Man** | Björn Borg | Calm temperament. |
+| **Pistol Pete** | Pete Sampras | His serve. |
+| **Boom Boom** | Boris Becker | Big serve; won Wimbledon at 17. |
+| **Fräulein Forehand** | Steffi Graf | |
+| **The Swiss Miss** | Martina Hingis | |
+| **The Iceman** | Kimi Räikkönen (F1) and Björn Borg | |
+| **The Golden Bear** | Jack Nicklaus | Blond hair and size; 18 majors. |
+| **Tiger** | Eldrick Woods | Named after his father's Vietnamese army friend, Nguyen "Tiger" Phong. |
+| **The King** | Arnold Palmer | His drink, iced tea and lemonade, is the "Arnold Palmer". |
+| **The Big Easy** | Ernie Els | Smooth swing. |
+| **Lefty** | Phil Mickelson | Plays left-handed, though right-handed otherwise. |
+| **The Black Knight** | Gary Player | Always wore black. |
+
+## Boxing, wrestling and combat sports
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **The Greatest** / **The Louisville Lip** | Muhammad Ali | His boasts; born in Louisville. |
+| **Iron Mike** / **Kid Dynamite** | Mike Tyson | |
+| **Smokin' Joe** | Joe Frazier | |
+| **The Brown Bomber** | Joe Louis | |
+| **The Manassa Mauler** | Jack Dempsey | From Manassa, Colorado. |
+| **Raging Bull** | Jake LaMotta | The Scorsese film. |
+| **Sugar Ray** | Ray Robinson and Ray Leonard | "Sweet as sugar". |
+| **Pac-Man** | Manny Pacquiao | |
+| **Money** | Floyd Mayweather | |
+| **Magnificent Mary** / **Mary Kom** | M. C. Mary Kom | Her film biopic. |
+| **The Great Khali** | Dalip Singh Rana | WWE wrestler, 2.16 m tall. |
+| **The Rock** | Dwayne Johnson | |
+| **The Notorious** | Conor McGregor | |
+| **Rustam-e-Hind** | Dara Singh | The title "champion of India"; he also played Hanuman. |
+| **The Great Gama** | Ghulam Mohammad Baksh | Undefeated wrestler, "Lion of Punjab". |
+
+## Basketball, American sports and others
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **Greek Freak** | Giannis Antetokounmpo | His size and skill; born in Athens to Nigerian parents. |
+| **Ant-Man** | Anthony Edwards | |
+| **King James** / **The Chosen One** | LeBron James | A 2002 *Sports Illustrated* cover. |
+| **His Airness** / **Air Jordan** | Michael Jordan | Gave its name to Nike's shoe. |
+| **Magic** | Earvin Johnson | A sportswriter named him after a 36-point high-school game. |
+| **The Mailman** | Karl Malone | He "always delivered". |
+| **Black Mamba** | Kobe Bryant | Named himself after a snake in *Kill Bill*. |
+| **The Admiral** | David Robinson | Served in the US Navy. |
+| **Shaq** / **Diesel** | Shaquille O'Neal | |
+| **Chef Curry** / **Baby-Faced Assassin** | Stephen Curry | |
+| **The Answer** | Allen Iverson | |
+| **The Great One** | Wayne Gretzky (ice hockey) | 894 NHL goals. |
+| **The Babe** / **The Sultan of Swat** / **The Bambino** | Babe Ruth | |
+| **The Iron Horse** | Lou Gehrig | 2,130 consecutive games. |
+| **The Refrigerator** | William Perry | His size. |
+| **Prime Time** | Deion Sanders | |
+| **TB12** / **The GOAT** | Tom Brady | |
+| **The Professor** | Alain Prost (F1) | Calculating driving style. |
+| **Schumi** / **Red Baron** | Michael Schumacher | |
+| **The Rain Master** | Ayrton Senna | Brilliant in the wet. |
+| **The Honey Badger** | Daniel Ricciardo | |
+| **Hammer Time** | Lewis Hamilton | His race engineer's radio call to push hard. |
+| **The Hurricane** | Alex Higgins (snooker) | |
+| **The Rocket** | Ronnie O'Sullivan | Fastest 147 break (5 min 8 s, 1997). |
+| **The Whirlwind** | Jimmy White | |
+| **The Tiger of Madras** / **Vishy** | Viswanathan Anand | India's first chess grandmaster (1988). |
+| **The Mozart of Chess** | Magnus Carlsen | A grandmaster at 13. |
+| **The Wizard of Hockey** / **The Magician** | Dhyan Chand | His dribbling; a popular story says Dutch officials broke his stick to check for a magnet. |
+| **Chand** (moon) | Dhyan Singh (Dhyan Chand) | He practised by moonlight, so friends added *Chand* to his name. |
+| **The Golden Girl of Badminton** | Saina Nehwal | Also "Shuttle Queen". |
+| **The Monk** | Abhinav Bindra | His calm. |
+
+## National teams
+
+| Nickname | Team | Why |
+| --- | --- | --- |
+| **Men in Blue** | India (cricket) | Kit colour. |
+| **Blue Tigers** | India (football) | |
+| **The Proteas** | South Africa (cricket) | National flower. |
+| **The Baggy Greens** | Australia (Test cricket) | Their caps. |
+| **Black Caps** / **White Ferns** | New Zealand cricket (men / women) | |
+| **The Windies** | West Indies | |
+| **Shaheens** / **Men in Green** | Pakistan | |
+| **The Tigers** | Bangladesh | Royal Bengal tiger. |
+| **Selecao** | Brazil (football) | "The selection"; also **Canarinho** (little canary) for the yellow kit. |
+| **La Albiceleste** | Argentina | "White and sky blue". |
+| **La Roja** | Spain | "The Red". |
+| **Les Bleus** | France | |
+| **Azzurri** | Italy | The blue of the House of Savoy. |
+| **Die Mannschaft** | Germany | "The team"; dropped as a brand in 2022. |
+| **Oranje** / **Clockwork Orange** | Netherlands | 1974 Total Football side. |
+| **The Three Lions** | England | The crest. |
+| **The Red Devils** | Belgium | |
+| **The Super Eagles** | Nigeria | |
+| **The Indomitable Lions** | Cameroon | |
+| **The Black Stars** | Ghana | The star on its flag. |
+| **The Pharaohs** | Egypt | |
+| **The Atlas Lions** | Morocco | |
+| **Bafana Bafana** | South Africa (football) | "The boys, the boys" in Zulu. |
+| **The Socceroos** | Australia (football) | |
+| **All Blacks** | New Zealand (rugby) | Black kit; the story that it began as a typo for "All Backs" is popular but doubtful. |
+| **Springboks** | South Africa (rugby) | |
+| **Wallabies** | Australia (rugby) | |
+| **The Dream Team** | USA basketball, 1992 | |
+| **Miracle on Ice** | USA ice hockey, 1980 | |
+
+## Clubs
+
+| Nickname | Club | Why |
+| --- | --- | --- |
+| **The Red Devils** | Manchester United | Taken from Salford's rugby league team in the 1960s. |
+| **The Gunners** | Arsenal | Founded by workers at the Royal Arsenal, Woolwich. |
+| **The Reds** | Liverpool | |
+| **The Blues** / **The Pensioners** | Chelsea | The Chelsea pensioners of the Royal Hospital. |
+| **The Citizens** / **Cityzens** | Manchester City | |
+| **Spurs** / **Lilywhites** | Tottenham Hotspur | From **Harry Hotspur** (Henry Percy) in Shakespeare's *Henry IV*. |
+| **The Toffees** | Everton | A local toffee shop. |
+| **The Magpies** | Newcastle United | Black-and-white stripes. |
+| **The Hammers** / **The Irons** | West Ham | Founded as Thames Ironworks. |
+| **The Foxes** | Leicester City | 5000–1 champions in 2016. |
+| **The Saints** | Southampton | Founded by a church. |
+| **The Canaries** | Norwich City | Norwich's canary breeders. |
+| **The Cottagers** | Fulham | Craven Cottage. |
+| **The Old Lady** (*La Vecchia Signora*) | Juventus | Also *Bianconeri* (black and whites). |
+| **Rossoneri** / **Nerazzurri** | AC Milan / Inter | Red-black and black-blue. |
+| **Los Blancos** / **Los Merengues** | Real Madrid | All-white kit. |
+| **Blaugrana** / **Culés** | Barcelona | *Culés* (backsides): fans seen from the street sitting on the wall of the old ground. |
+| **Los Colchoneros** | Atlético Madrid | "Mattress makers": their stripes looked like old mattress covers. |
+| **Die Roten** / **FC Hollywood** | Bayern Munich | |
+| **Die Borussen** / **Yellow Wall** | Borussia Dortmund | The Südtribüne stand. |
+| **Les Parisiens** | PSG | |
+| **Ajax** / **Godenzonen** (sons of the gods) | Ajax Amsterdam | Named after the Greek hero. |
+| **The Bhoys** / **The Gers** | Celtic / Rangers | |
+| **Mariners** / **Green and Maroon** | Mohun Bagan | |
+| **Red and Gold Brigade** | East Bengal | |
+| **Whistle Podu** / **Super Kings** | Chennai Super Kings | The fans' chant; "Thala" for Dhoni. |
+| **Paltan** | Mumbai Indians | "Platoon", from the fans' army. |
+| **Ee Sala Cup Namde** | Royal Challengers Bengaluru | "This year the cup is ours", until they finally won in **2025**. |
+| **Knights** | Kolkata Knight Riders | |
+| **The Lakers** | Los Angeles Lakers | Moved from Minneapolis, the "Land of 10,000 Lakes". |
+| **The Yankees** / **Bronx Bombers** | New York Yankees | |
+| **America's Team** | Dallas Cowboys | |
+
+## Leaders and public figures
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **The Iron Lady** | Margaret Thatcher | Coined by a Soviet army newspaper (1976). |
+| **The Iron Chancellor** | Otto von Bismarck | |
+| **The Iron Man of India** / **Sardar** | Vallabhbhai Patel | Unified the princely states. |
+| **Mahatma** / **Bapu** | Mohandas Gandhi | "Great soul"; "father". **Rabindranath Tagore** is credited with "Mahatma". |
+| **Gurudev** | Rabindranath Tagore | Given by Gandhi. |
+| **Netaji** | Subhas Chandra Bose | "Respected leader". |
+| **Chacha** | Jawaharlal Nehru | "Uncle"; Children's Day is his birthday, 14 November. |
+| **Lokmanya** | Bal Gangadhar Tilak | "Accepted by the people". |
+| **Frontier Gandhi** / **Badshah Khan** | Khan Abdul Ghaffar Khan | |
+| **Punjab Kesari** / **Lion of Punjab** | Lala Lajpat Rai (also Maharaja Ranjit Singh) | |
+| **Deshbandhu** | Chittaranjan Das | "Friend of the nation". |
+| **Missile Man of India** / **People's President** | A. P. J. Abdul Kalam | |
+| **Amma** / **Puratchi Thalaivi** | J. Jayalalithaa | "Revolutionary leader". |
+| **Puratchi Thalaivar** / **MGR** | M. G. Ramachandran | |
+| **Didi** | Mamata Banerjee | "Elder sister". |
+| **Behenji** | Mayawati | |
+| **Kalaignar** | M. Karunanidhi | "Artist", for his scripts. |
+| **Atal ji** | Atal Bihari Vajpayee | |
+| **Nightingale of India** / **Bharat Kokila** | Sarojini Naidu | |
+| **Grand Old Man of India** | Dadabhai Naoroji | |
+| **Madiba** | Nelson Mandela | His Xhosa clan name. |
+| **Quaid-e-Azam** | Muhammad Ali Jinnah | "Great leader". |
+| **Le Grand Charles** | Charles de Gaulle | |
+| **The Gipper** | Ronald Reagan | His film role as George Gipp. |
+| **Honest Abe** | Abraham Lincoln | |
+| **Old Hickory** | Andrew Jackson | |
+| **Tricky Dick** | Richard Nixon | |
+| **The Comeback Kid** | Bill Clinton | 1992 New Hampshire primary. |
+| **Teflon Ron** / **Teflon Don** | Ronald Reagan; John Gotti | Nothing stuck to them. |
+| **Mutti** | Angela Merkel | "Mum". |
+| **The Iron Duke** | Duke of Wellington | Also a battleship. |
+| **The Little Corporal** | Napoleon Bonaparte | |
+| **The Desert Fox** | Erwin Rommel | |
+| **Bonnie Prince Charlie** / **The Young Pretender** | Charles Edward Stuart | |
+| **The Virgin Queen** / **Gloriana** | Elizabeth I | Virginia is named after her. |
+| **Bloody Mary** | Mary I | |
+| **The Sun King** | Louis XIV | |
+| **The Lionheart** | Richard I | |
+| **Ivan the Terrible** | Ivan IV | *Grozny* means "formidable". |
+| **The Lady with the Lamp** | Florence Nightingale | |
+| **The Maid of Orléans** | Joan of Arc | |
+| **Che** | Ernesto Guevara | Argentine filler word, roughly "mate". |
+| **Uncle Ho** | Ho Chi Minh | |
+| **Great Helmsman** | Mao Zedong | |
+| **The Butcher of Baghdad** | Saddam Hussein | |
+
+## Music, film and entertainment
+
+| Nickname | Who | Why |
+| --- | --- | --- |
+| **The King of Pop** | Michael Jackson | |
+| **The King** / **Elvis the Pelvis** | Elvis Presley | |
+| **The Queen of Soul** | Aretha Franklin | |
+| **The Boss** | Bruce Springsteen | He collected the band's pay. |
+| **Ol' Blue Eyes** / **The Chairman of the Board** | Frank Sinatra | |
+| **The Fab Four** | The Beatles | |
+| **The Material Girl** / **Queen of Pop** | Madonna | |
+| **Queen B** | Beyoncé | |
+| **RiRi** | Rihanna | |
+| **The Godfather of Soul** | James Brown | |
+| **Satchmo** | Louis Armstrong | "Satchel mouth". |
+| **Mozart of Madras** / **Isai Puyal** | A. R. Rahman | "Musical storm". |
+| **Nightingale of India** / **Swar Kokila** | Lata Mangeshkar | |
+| **The Shahenshah** / **Big B** | Amitabh Bachchan | Also "Angry Young Man" for his 1970s roles. |
+| **King Khan** / **King of Romance** / **Baadshah** | Shah Rukh Khan | |
+| **Mr Perfectionist** | Aamir Khan | |
+| **Bhaijaan** / **Sallu** | Salman Khan | |
+| **Thalaivar** | Rajinikanth | "Leader". |
+| **Ulaganayagan** | Kamal Haasan | "Universal hero". |
+| **Thalapathy** | Vijay | "Commander". |
+| **Mega Star** | Chiranjeevi; Mammootty | |
+| **Lalettan** / **The Complete Actor** | Mohanlal | |
+| **Dream Girl** | Hema Malini | Her 1977 film. |
+| **The Tragedy King** | Dilip Kumar | |
+| **The Showman** | Raj Kapoor | |
+| **The Jubilee Kumar** | Rajendra Kumar | His films ran 25 weeks. |
+| **Kaka** / **The First Superstar** | Rajesh Khanna | |
+| **Dharam paaji** / **He-Man** | Dharmendra | |
+| **The Little Tramp** | Charlie Chaplin | His screen character. |
+| **The Duke** | John Wayne | His childhood dog was "Little Duke". |
+| **The Master of Suspense** | Alfred Hitchcock | |
+| **The Brat Pack** | 1980s young Hollywood stars | |
+
+## Cities
+
+| Nickname | City | Why |
+| --- | --- | --- |
+| **The Big Apple** | New York City | Popularised by a 1920s racing columnist and a 1970s tourism campaign. Also "Gotham". |
+| **The Windy City** | Chicago | Possibly its boastful politicians, not the wind. |
+| **The Big Easy** | New Orleans | |
+| **Sin City** | Las Vegas | |
+| **City of Angels** | Los Angeles | Its Spanish name. |
+| **City of Brotherly Love** | Philadelphia | The Greek meaning. |
+| **Motor City** / **Motown** | Detroit | Car industry; the record label. |
+| **The Eternal City** | Rome | |
+| **City of Light** (*Ville Lumière*) | Paris | An early adopter of street lighting, and a centre of the Enlightenment. |
+| **The Big Smoke** | London | Coal smoke. |
+| **Auld Reekie** | Edinburgh | "Old smoky". |
+| **The Venice of the North** | Amsterdam, St Petersburg, Bruges, Stockholm and others | |
+| **The Pearl of the Orient** | Manila, Hong Kong | |
+| **The Lion City** | Singapore | *Singa pura*. |
+| **City of a Hundred Spires** | Prague | |
+| **The Pink City** | Jaipur | Painted for the Prince of Wales (1876). |
+| **The Blue City** / **Sun City** | Jodhpur | |
+| **The Golden City** | Jaisalmer | |
+| **City of Lakes** / **Venice of the East** | Udaipur | |
+| **City of Joy** | Kolkata | Dominique Lapierre's novel (1985). |
+| **Maximum City** / **City of Dreams** | Mumbai | Suketu Mehta's book (2004). |
+| **Silicon Valley of India** / **Garden City** / **Pensioners' Paradise** | Bengaluru | |
+| **City of Nawabs** | Lucknow | |
+| **City of Pearls** | Hyderabad | |
+| **Manchester of India** | Ahmedabad, also Coimbatore ("Manchester of South India") and Kanpur | Textile mills. |
+| **Oxford of the East** | Pune | |
+| **Scotland of the East** | Shillong | |
+| **Queen of the Hills** | Mussoorie (also Darjeeling) | |
+| **Queen of the Arabian Sea** | Kochi | |
+| **Orange City** | Nagpur | |
+| **Steel City** | Jamshedpur | |
+| **Temple City** | Bhubaneswar | |
+| **Detroit of India** | Chennai | |
+| **Diamond City** | Surat | Cuts most of the world's diamonds. |
+
+## Countries and regions
+
+| Nickname | Place | Why |
+| --- | --- | --- |
+| **Land of the Rising Sun** | Japan | *Nihon* means "origin of the sun". |
+| **Land of the Midnight Sun** | Norway | |
+| **Land of Thunder Dragon** (*Druk Yul*) | Bhutan | |
+| **Land of a Thousand Lakes** | Finland | |
+| **The Emerald Isle** | Ireland | |
+| **The Pearl of Africa** | Uganda | Churchill. |
+| **The Rainbow Nation** | South Africa | Desmond Tutu's phrase. |
+| **The Hermit Kingdom** | North Korea (historically all of Korea) | |
+| **Land of Smiles** | Thailand | |
+| **The Lucky Country** | Australia | Donald Horne's 1964 book, meant ironically. |
+| **Land of the Long White Cloud** (*Aotearoa*) | New Zealand | |
+| **The Sick Man of Europe** | The Ottoman Empire (later used for others) | Tsar Nicholas I. |
+| **Land of Fire** | Azerbaijan | |
+| **The Roof of the World** | The Pamirs and Tibet | |
+| **The Seven Sisters** | Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura | Coined by journalist **Jyoti Prasad Saikia** (1972). Sikkim is "the brother". |
+| **God's Own Country** | Kerala | |
+| **Paradise on Earth** | Kashmir | |
+
+## Companies, brands and buildings
+
+| Nickname | What | Why |
+| --- | --- | --- |
+| **Big Blue** | IBM | Its blue logo and suits. |
+| **The Mouse House** | Disney | |
+| **Ma Bell** | AT&T (old Bell System) | |
+| **The Old Lady of Threadneedle Street** | Bank of England | |
+| **The Grey Lady** | *The New York Times* | |
+| **Auntie** / **The Beeb** | BBC | |
+| **The Pink Paper** | *Financial Times* | |
+| **The Big Four** | Deloitte, PwC, EY, KPMG | |
+| **The Magnificent Seven** | Apple, Microsoft, Alphabet, Amazon, Nvidia, Meta, Tesla | |
+| **FAANG** | Facebook, Apple, Amazon, Netflix, Google | |
+| **The Gherkin** | 30 St Mary Axe, London | Also the Walkie-Talkie, the Cheesegrater and the Shard. |
+| **The Bird's Nest** | Beijing National Stadium | |
+| **The Water Cube** | Beijing aquatics centre | |
+| **The Big Owe** | Montreal Olympic Stadium | Took 30 years to pay off. |
+| **The Iron Lady** (*La Dame de Fer*) | Eiffel Tower | |
+
+## Events and miscellaneous
+
+| Nickname | What |
+| --- | --- |
+| **The Rumble in the Jungle** | Ali v Foreman, Kinshasa, 1974 |
+| **The Thrilla in Manila** | Ali v Frazier, 1975 |
+| **The Miracle of Bern** | West Germany's 1954 World Cup win |
+| **The Hand of God** | Maradona's handball goal, 1986 |
+| **The Maracanazo** | Uruguay beating Brazil, 1950 |
+| **The Ball of the Century** | Warne to Gatting, 1993 |
+| **The Lord's shirt-wave** | Sourav Ganguly at the NatWest Series final, 2002 |
+| **The Tied Test** | Australia v West Indies, Brisbane, 1960 (also Madras, 1986) |
+| **The Battle of Santiago** | Chile v Italy, 1962 World Cup |
+| **The Black Swan** | An unpredictable event (Nassim Taleb) |
+| **The Spanish Flu** | 1918 pandemic, so called because neutral Spain reported it openly |
+| **The Great Stink** | London, 1858, which led to Bazalgette's sewers |
+| **The Iron Curtain** | Churchill, Fulton speech, 1946 |
+
+## Sources
+
+- Wikipedia articles on the individuals, teams, cities and events named; [List of sportspeople by nickname (Wikipedia)](https://en.wikipedia.org/wiki/List_of_sportspeople_by_nickname)
