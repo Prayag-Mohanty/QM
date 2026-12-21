@@ -3,7 +3,7 @@ title: "Nicknames and Monikers: Witty, Obscure and Famous"
 category: General
 order: 5
 updated: 2026-12-21
-summary: "About 215 witty, ironic and press-coined nicknames with their stories (King of Spain, Fruitfly, Bazball, Maybot, Two Jags, Neutron Jack, the vampire squid, the Walkie-Scorchie), plus about 350 famous ones for reference."
+summary: "About 300 witty, ironic and press-coined nicknames with their stories (King of Spain, Fruitfly, Bazball, Maybot, Two Jags, Neutron Jack, the vampire squid, the Walkie-Scorchie), plus about 350 famous ones for reference."
 ---
 
 "Who was known as…?" is one of the most common quiz formats. This page collects nicknames by field, with the reason behind each where there is one. A gotcha worth knowing: **"Ant-Man"** in basketball is **Anthony Edwards**; **Giannis Antetokounmpo** is the **"Greek Freak"**.
@@ -266,6 +266,109 @@ These are the ones that make good questions: puns, ironic names, and names coine
 | **Monkeygate** | Harbhajan–Symonds row, Sydney, 2008 | |
 | **Sandpapergate** | Australia's ball-tampering, Cape Town, 2018 | |
 | **Deflategate**, **Bloodgate**, **Crashgate**, **Spygate**, **Antennagate** | NFL 2015; rugby's Harlequins 2009; F1 Singapore 2008; McLaren 2007; iPhone 4, 2010 | All from **Watergate**. |
+
+### Science, technology and medicine
+
+| Nickname | Who or what | The story |
+| --- | --- | --- |
+| **Darwin's Bulldog** | Thomas Henry Huxley | For his fierce defence of evolution, including the 1860 Oxford debate with Bishop "Soapy Sam" Wilberforce. |
+| **Soapy Sam** | Samuel Wilberforce | Bishop of Oxford, for his slippery debating. |
+| **The Father of the Atomic Bomb** | J. Robert Oppenheimer | He quoted the Gita: "Now I am become Death, the destroyer of worlds." |
+| **Typhoid Mary** | Mary Mallon | An Irish-born cook in New York, a symptomless carrier who infected dozens and was quarantined for 26 years. |
+| **The Lady with the Lamp** | Florence Nightingale | Night rounds at Scutari in the Crimean War. |
+| **The Angel of the Battlefield** | Clara Barton | Founded the American Red Cross. |
+| **The Wizard of Menlo Park** | Thomas Edison | His laboratory in Menlo Park, New Jersey. |
+| **Woz** | Steve Wozniak | Apple co-founder. |
+| **Rocket Boys** | Homi Bhabha and Vikram Sarabhai | Title of the 2022 web series about India's space and nuclear pioneers. |
+| **Missile Man of India** | A. P. J. Abdul Kalam |  |
+| **Metro Man** | E. Sreedharan | Built the Konkan Railway and Delhi Metro. |
+| **The Milkman of India** | Verghese Kurien | Father of the White Revolution (Amul). |
+| **Father of the Green Revolution** | M. S. Swaminathan (India); Norman Borlaug (world) |  |
+| **The Human Computer** | Shakuntala Devi | Multiplied two 13-digit numbers in 28 seconds (1980, Guinness). |
+| **The Man Who Knew Infinity** | Srinivasa Ramanujan | Title of Robert Kanigel's 1991 biography and the 2015 film. |
+| **Taxicab number** | 1729 | Hardy said his cab's number was dull; Ramanujan replied it was the smallest number expressible as a sum of two cubes in two ways. |
+| **Dr Death** | Jack Kevorkian | Assisted-suicide campaigner. |
+
+### Art, literature and music
+
+| Nickname | Who or what | The story |
+| --- | --- | --- |
+| **The Bard / the Swan of Avon** | William Shakespeare | Ben Jonson called him "Sweet Swan of Avon". |
+| **The Great Cham of Literature** | Samuel Johnson | Tobias Smollett's name for him. |
+| **The Sage of Concord** | Ralph Waldo Emerson |  |
+| **Papa** | Ernest Hemingway |  |
+| **The Bard of Ayrshire** | Robert Burns |  |
+| **The Divine Sarah** | Sarah Bernhardt | French actress. |
+| **Il Divino** | Michelangelo |  |
+| **Il Moro** | Ludovico Sforza | Leonardo's patron in Milan. |
+| **The Red Priest** | Antonio Vivaldi | A priest with red hair. |
+| **The Waltz King** | Johann Strauss II |  |
+| **The Piano Man** | Billy Joel | His 1973 song. |
+| **The Man in Black** | Johnny Cash | He wore black for the poor and the oppressed, he said. |
+| **Bird** | Charlie Parker | Jazz saxophonist; short for "Yardbird". |
+| **Lady Day** | Billie Holiday | Given by saxophonist Lester Young, whom she called "Prez". |
+| **Prez** | Lester Young | For "president" of the tenor saxophone. |
+| **The Thin White Duke** | David Bowie | A 1976 stage persona. |
+| **Ziggy Stardust** | David Bowie | His 1972 alter ego. |
+| **Mother Monster** | Lady Gaga | Her name for herself; fans are "Little Monsters". |
+| **Swifties** | Taylor Swift's fans | Fan-base names: **Beliebers** (Bieber), the **BeyHive**, the **Navy** (Rihanna), **ARMY** (BTS). |
+| **Mozart of Madras** | A. R. Rahman |  |
+| **The Nightingale of Bollywood** | Lata Mangeshkar | Also *Swar Kokila*. |
+| **Kishore da** | Kishore Kumar |  |
+| **The Showman** | Raj Kapoor |  |
+
+### History, royalty and crime
+
+| Nickname | Who or what | The story |
+| --- | --- | --- |
+| **The Hammer of the Scots** | Edward I of England | Inscribed on his tomb. |
+| **The Unready** | Æthelred II | From *unræd*, "bad counsel", a pun on his name, which meant "noble counsel". |
+| **Longshanks** | Edward I | His height. |
+| **The Venerable Bede** | Bede | English monk-historian. |
+| **The Conqueror / the Bastard** | William I |  |
+| **The Winter King** | Frederick V of the Palatinate | Ruled Bohemia for only one winter (1619–20). |
+| **The Mad King** | Ludwig II of Bavaria | Built **Neuschwanstein**. |
+| **The Butcher of Lyon** | Klaus Barbie |  |
+| **The Red Baron** | Manfred von Richthofen | WWI flying ace with a red Fokker triplane; 80 victories. |
+| **The Desert Fox** | Erwin Rommel |  |
+| **Stormin' Norman** | Norman Schwarzkopf | Commander in the 1991 Gulf War. |
+| **The Unabomber** | Ted Kaczynski | The FBI's code name: UNiversity and Airline BOMber. |
+| **Jack the Ripper** | Unidentified, London, 1888 | The name came from a letter, probably a hoax by a journalist. |
+| **Natwarlal** | Mithilesh Kumar Srivastava | India's most famous conman, said to have "sold" the Taj Mahal and Parliament. |
+| **Veerappan** | Koose Muniswamy Veerappan | The sandalwood smuggler; famous for his moustache. |
+| **Bandit Queen** | Phoolan Devi | Later an MP; Shekhar Kapur's 1994 film. |
+| **Al Capone, "Scarface"** | Al Capone | Scarred in a bar fight. |
+| **Bonnie and Clyde** | Bonnie Parker and Clyde Barrow |  |
+| **D. B. Cooper** | Unknown hijacker, 1971 | A reporter's mistake: he gave the name "Dan Cooper". |
+
+### Places, things and phrases
+
+| Nickname | Who or what | The story |
+| --- | --- | --- |
+| **The Big Apple** | New York | Popularised by sportswriter **John J. Fitz Gerald** in the 1920s, then by a 1970s tourism campaign. |
+| **Silicon Valley / Silicon Fen / Silicon Glen / Silicon Plateau** | Santa Clara Valley; Cambridge; Scotland; Bengaluru |  |
+| **The Square Mile** | The City of London |  |
+| **The Forbidden City** | Beijing's palace; also **Lhasa**, the "Forbidden City" to Westerners |  |
+| **Tinseltown** | Hollywood |  |
+| **Foggy Bottom** | The US State Department | Its Washington neighbourhood. |
+| **The Beltway** | Washington insiders | The ring road round Washington. |
+| **Whitehall, Westminster, Downing Street, Number 10** | UK government |  |
+| **Raisina Hill** | India's government | Where Rashtrapati Bhavan and the North and South Blocks stand. |
+| **Lutyens' Delhi** | India's political elite |  |
+| **Dalal Street** | Indian stock market |  |
+| **Wall Street, Main Street, the Street** | US finance; ordinary people; Wall Street |  |
+| **Fleet Street** | British national press |  |
+| **Harley Street** | Private medicine in London |  |
+| **Savile Row** | Bespoke tailoring |  |
+| **Madison Avenue** | US advertising |  |
+| **Bollywood, Tollywood, Kollywood, Mollywood, Sandalwood, Ollywood** | Hindi, Telugu (and Bengali), Tamil, Malayalam, Kannada, Odia cinema | *Tollywood* began with Kolkata's **Tollygunge** studios. |
+| **Nollywood, Lollywood, Dhallywood** | Nigerian, Pakistani (Lahore) and Bangladeshi (Dhaka) cinema |  |
+| **Black Monday, Black Friday, Black Tuesday** | 1987 crash; Thanksgiving sales; 1929 crash |  |
+| **The Iron Curtain, the Bamboo Curtain, the Cactus Curtain** | Europe's Cold War divide; China's; Cuba's |  |
+| **The Chicken's Neck** | Siliguri Corridor |  |
+| **Ring of Fire** | Pacific volcano belt |  |
+| **The Roof of the World** | Pamirs and Tibet |  |
+| **The Graveyard of Empires** | Afghanistan |  |
 
 ### Famous headlines that made nicknames
 
