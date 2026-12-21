@@ -27,18 +27,28 @@ summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food
 - Has the world's longest land border (with the USA).
 - **Basketball** (James Naismith), **insulin** (Banting and Best, 1921), the **paint roller**, **Trivial Pursuit**, **IMAX**, the **Wonderbra** and **poutine** are Canadian.
 - The **Strategic Maple Syrup Reserve** in Quebec; a 2012 theft of about C$18 million of syrup.
+- Canada has the most **lakes** of any country (about 60% of the world's lakes).
+- The **Trans-Canada Highway** is one of the world's longest national highways.
+- Canada's **Nunavut** territory (1999) is about the size of Western Europe with fewer than 40,000 people.
+- **Canadian Tire** money; **Inuktitut** syllabics on stop signs in Nunavut.
 
 ## Places and landmarks
 
 - **L'Anse aux Meadows** (UNESCO), a **Viking** site from about 1000 AD, the oldest known European settlement in the Americas.
 
+## History and politics
+
+- Canada's last link to British law ended with the **Constitution Act, 1982**.
+
 ## Culture, food and sport
 
 - **Ice hockey** and **lacrosse** are the national sports; **Wayne Gretzky**; Canada won men's ice hockey Olympic gold in 2002, 2010 and 2014.
+- **Céline Dion**, **Drake**, **Justin Bieber**, **The Weeknd**; **Tim Hortons**; **Cirque du Soleil**.
 
 ## Nature
 
 - Canada's 1,000-plus **polar bears** in **Churchill**, Manitoba, the "polar bear capital"; **Bay of Fundy** has the world's highest **tides** (up to 16 m).
+- **Wood Buffalo National Park** is larger than Switzerland and has the world's largest beaver dam (850 m).
 
 ## India connection
 

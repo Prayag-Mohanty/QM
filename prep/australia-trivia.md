@@ -28,18 +28,25 @@ summary: "Australia for quizzers: deep-cut facts, landmarks, history, culture, f
 - **Canberra** was built as a compromise between Sydney and Melbourne; it was designed by **Walter Burley Griffin** and **Marion Mahony Griffin**.
 - Inventions: **wifi** (CSIRO patents), the **black box** flight recorder, **Google Maps** (by two Danish-born brothers in Sydney), the **cochlear implant**.
 - **Voting is compulsory**; Australia introduced the secret ("Australian") ballot.
+- Australia's **Anna Creek** cattle station is larger than Israel.
+- **Canberra**'s name may come from an Aboriginal word meaning "meeting place".
+- Australia was the second country to give women the vote (1902, after New Zealand).
+- The **Great Barrier Reef** can be seen from space.
 
 ## History and politics
 
 - The **Emu War** (1932): soldiers with machine guns failed to cut emu numbers.
+- The **First Fleet** arrived at Sydney Cove on **26 January 1788** (Australia Day); about 160,000 convicts were transported.
 
 ## Culture, food and sport
 
 - **Don Bradman**'s Test average of **99.94**; Aussie rules football; the **Sydney Opera House** (Jørn Utzon, 1973).
+- **Vegemite**, **pavlova** (also claimed by New Zealand), **lamingtons**; the **Melbourne Cup** "stops the nation".
 
 ## Nature
 
 - Over 80% of its mammals, reptiles and frogs are found nowhere else; the **platypus** and **echidna** lay eggs; the **Great Barrier Reef** is the largest living structure.
+- Australia has more **venomous snakes** than any other country, and the **box jellyfish**; **Uluru** (Ayers Rock) is sacred to the Anangu.
 
 ## India connection
 

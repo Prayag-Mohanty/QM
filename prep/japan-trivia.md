@@ -27,6 +27,10 @@ summary: "Japan for quizzers: deep-cut facts, landmarks, history, culture, food,
 - The **Kongō Gumi** construction company, founded in **578 AD**, was one of the world's oldest companies; Japan has thousands of businesses over 100 years old (*shinise*).
 - The **Shinkansen** (1964) has had no passenger deaths from derailments or collisions; trains are late by an average of under a minute.
 - **Hachikō**, the dog who waited at Shibuya station for nearly ten years after his owner died; **Aokigahara** forest; **Okunoshima** ("Rabbit Island").
+- Japan's emperors claim descent from the sun goddess **Amaterasu**; the **Chrysanthemum Throne** is the world's oldest continuous hereditary monarchy.
+- Japan has more **vending machines** per person than any other country, about 4 million in total.
+- In Japan **4** (*shi*) sounds like death and many buildings skip the fourth floor.
+- **Japan Standard Time** has no daylight saving; Japanese **trains** apologise publicly for leaving 20 seconds early.
 
 ## Places and landmarks
 
@@ -36,16 +40,25 @@ summary: "Japan for quizzers: deep-cut facts, landmarks, history, culture, food,
 
 - The only country attacked with **atomic bombs**: **Hiroshima** (6 August 1945) and **Nagasaki** (9 August). **Sadako Sasaki**'s 1,000 paper cranes.
 - **Sanae Takaichi** became Japan's first woman prime minister in **October 2025**.
+- **Commodore Perry**'s "Black Ships" (1853) forced Japan to open after over 200 years of isolation (*sakoku*); the **Meiji Restoration** (1868) followed.
+- **Hiroo Onoda**, a Japanese soldier, kept fighting in the Philippine jungle until **1974**, not believing the war had ended.
 
 ## Culture, food and sport
 
 - **Kintsugi** (repairing pottery with gold), **wabi-sabi**, **ikigai**, **karoshi** (death from overwork), **tsundoku** (buying books and never reading them).
 - Inventions: instant noodles (**Momofuku Ando**, 1958), the **Walkman**, **karaoke**, **emoji**, the **QR code** (Denso Wave, 1994), **Pokémon**.
 - **Sumo**, **judo** and **baseball** (Shohei Ohtani).
+- **Haiku**, **manga**, **anime** (Studio Ghibli's *Spirited Away* won the Oscar in 2003), **origami**, **bonsai**, **ikebana**; **Pac-Man**, **Super Mario** and **PlayStation**.
+- **Tokyo**'s **Tsukiji** (now **Toyosu**) fish market; a bluefin tuna sold for a record ¥333.6 million in 2019.
+
+## Nature
+
+- **Mount Fuji** last erupted in **1707**; Japan has about 10% of the world's active volcanoes. The **2011** Tōhoku earthquake and tsunami caused the **Fukushima** nuclear disaster.
 
 ## India connection
 
 - The **Delhi Metro** and **Mumbai–Ahmedabad bullet train** have Japanese funding; **Radha Binod Pal**, the Indian judge at the Tokyo trials, is honoured at Yasukuni; **Subhas Chandra Bose**'s ashes are said to be at **Renkō-ji** temple in Tokyo.
+- India and Japan: the **Bodhi** link (Buddhism via China and Korea); Japan's PM **Shinzo Abe** was close to India; Japanese loans built much of the **Delhi Metro**.
 
 ## Sources
 

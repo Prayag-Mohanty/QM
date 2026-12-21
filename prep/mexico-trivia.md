@@ -27,16 +27,27 @@ summary: "Mexico for quizzers: deep-cut facts, landmarks, history, culture, food
 - The **Cenotes** of Yucatán; the asteroid that killed the dinosaurs hit **Chicxulub**.
 - Has the world's largest **Spanish-speaking** population.
 - **Claudia Sheinbaum** became Mexico's first woman president in **2024**.
+- Mexico City's **Zócalo** is one of the largest city squares in the world.
+- Mexico introduced **chocolate**, **chewing gum** (chicle) and the **Caesar salad** (invented in **Tijuana**, 1924) to the world.
 
 ## Places and landmarks
 
 - **Chichén Itzá**'s **El Castillo** pyramid casts a snake shadow at the equinoxes; **Teotihuacan**; the **Great Pyramid of Cholula** is the world's largest pyramid by volume.
+
+## History and politics
+
+- The **Aztec** capital **Tenochtitlan** fell to **Hernán Cortés** in **1521**.
 
 ## Culture, food and sport
 
 - **Chocolate**, **vanilla**, **chilli**, **avocado**, **maize** and **tomatoes** came from Mexico; **Día de Muertos** (UNESCO); **Mexican cuisine** is UNESCO heritage.
 - **Frida Kahlo** and **Diego Rivera**; **lucha libre**; **mariachi** (UNESCO).
 - Hosted the World Cup in 1970 and 1986 and will co-host 2026; the **Azteca** will be the first stadium to host three World Cups.
+- **Tequila** comes only from the blue agave around the town of Tequila, Jalisco (UNESCO landscape).
+
+## Nature
+
+- The **monarch butterfly** migrates up to 4,500 km to winter in **Michoacán**.
 
 ## Sources
 

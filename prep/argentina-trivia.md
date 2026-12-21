@@ -28,11 +28,15 @@ summary: "Argentina for quizzers: deep-cut facts, landmarks, history, culture, f
 - Argentina has the most **psychologists** per head in the world.
 - Claims the **Falklands** (*Malvinas*); the 1982 war with Britain.
 - The **fingerprint** identification system was pioneered by **Juan Vucetich** (1891).
+- Argentina claims a slice of **Antarctica**; **Emilio Palma** (1978) was the first person born there.
+- **Ushuaia** calls itself the southernmost city in the world.
+- **Buenos Aires** has more bookshops per head than most cities; its **Teatro Colón** has superb acoustics.
 
 ## Culture, food and sport
 
 - World Cup winners in **1978**, **1986** (**Maradona**'s "Hand of God") and **2022** (**Messi**); **polo** and **pato** (the national sport, played on horseback with a ball in a basket).
 - **Asado**, **dulce de leche**, **mate** (drunk through a *bombilla*), **Malbec** wine.
+- **Lionel Messi** (Rosario); **Diego Maradona**'s "Goal of the Century" (1986).
 
 ## Nature
 

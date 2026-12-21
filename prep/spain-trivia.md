@@ -27,6 +27,8 @@ summary: "Spain for quizzers: deep-cut facts, landmarks, history, culture, food,
 - Spain's **Botín** restaurant (1725), Madrid, is the world's oldest continuously operating restaurant (Guinness).
 - Spain produces about 45% of the world's **olive oil**; **saffron** of La Mancha; **jamón ibérico**.
 - Spaniards have two surnames, father's and mother's.
+- Spain's **Canary Islands** are in Africa; **Madrid** is the geographical centre (Kilometre Zero in the Puerta del Sol).
+- The **Guggenheim Bilbao** (Frank Gehry, 1997) started the "Bilbao effect".
 
 ## Places and landmarks
 
@@ -35,11 +37,14 @@ summary: "Spain for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## History and politics
 
 - Has a territory in Africa (**Ceuta**, **Melilla**, the **Canary Islands**); **Llívia** is a Spanish town entirely surrounded by France.
+- **Columbus** sailed for Spain in **1492**, the same year Granada fell and the Jews were expelled.
 
 ## Culture, food and sport
 
 - **La Tomatina** (Buñol) tomato fight; the **Running of the Bulls** (San Fermín, Pamplona); **Las Fallas**; flamenco (UNESCO).
 - **Picasso**, **Dalí**, **Miró**, **Goya**, **Velázquez**; **Cervantes**'s *Don Quixote*, often called the first modern novel.
+- Spain has the most **bars** per head in Europe; **tapas** and **paella** (Valencia).
+- **Real Madrid** has won the most **European Cups** (15).
 
 ## Sources
 

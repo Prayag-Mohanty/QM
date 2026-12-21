@@ -27,6 +27,8 @@ summary: "South Africa for quizzers: deep-cut facts, landmarks, history, culture
 - The only country to build **nuclear weapons** and then voluntarily give them all up (early 1990s).
 - **Vilakazi Street** in Soweto is the only street in the world where two Nobel Peace laureates lived: **Mandela** and **Desmond Tutu**.
 - **Christiaan Barnard** did the world's first human **heart transplant** in Cape Town, **1967**.
+- South Africa produces most of the world's **platinum**.
+- **J. R. R. Tolkien** was born in **Bloemfontein** (1892); **Elon Musk** in Pretoria.
 
 ## Places and landmarks
 
@@ -39,10 +41,12 @@ summary: "South Africa for quizzers: deep-cut facts, landmarks, history, culture
 ## Culture, food and sport
 
 - Won the Rugby World Cup in **1995** (Mandela in the Springbok jersey, *Invictus*), 2007, 2019 and 2023, a record four titles. Hosted the first African football World Cup (**2010**; vuvuzelas).
+- **Biltong**, **braai**, **bobotie**, **bunny chow** (curry in a hollowed loaf, from Durban's Indian community), **rooibos** tea.
 
 ## Nature
 
 - Has more than 9,000 plant species found nowhere else, in the tiny **Cape Floral Kingdom** (the **fynbos**); **protea** is the national flower.
+- The **Big Five** game animals; **Kruger** is about the size of Israel.
 
 ## India connection
 

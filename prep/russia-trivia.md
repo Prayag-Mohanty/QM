@@ -26,19 +26,26 @@ summary: "Russia for quizzers: deep-cut facts, landmarks, history, culture, food
 - The world's largest country, with **11 time zones**; it spans Europe and Asia.
 - The **Trans-Siberian Railway** (Moscow–Vladivostok, about 9,289 km) is the world's longest railway line.
 - **Alaska** was sold to the USA in **1867** for $7.2 million.
+- Russia shares borders with **14** countries, the most (with China), and spans **11** time zones.
+- The **Moscow Metro**'s stations are "underground palaces"; it was built partly as bomb shelters.
+- **Saint Petersburg** has been called Petrograd and Leningrad; the **Siege of Leningrad** lasted 872 days.
 
 ## History and politics
 
 - **Sputnik** (1957), **Laika**, **Yuri Gagarin** (1961), **Valentina Tereshkova** (1963); **Chernobyl** (now in Ukraine).
+- The **Tunguska event** (1908) flattened about 80 million trees.
 
 ## Culture, food and sport
 
 - **Tchaikovsky**, **Tolstoy**, **Dostoevsky**; the **Bolshoi**; the **Hermitage** keeps about 50–70 cats to guard against mice.
+- **Matryoshka** dolls first appeared in **1890**; **Fabergé** eggs for the tsars.
+- The **periodic table** was devised by **Dmitri Mendeleev** (1869); **Tetris** (Alexey Pajitnov, 1984).
 
 ## Nature
 
 - **Lake Baikal** is the world's deepest and oldest lake and holds about 20% of the world's unfrozen fresh surface water; the **Baikal seal** is the only freshwater seal.
 - **Oymyakon** is the coldest permanently inhabited place (−67.7 °C, 1933).
+- Russia has about a fifth of the world's **forests**; the **Siberian tiger** (Amur tiger); **Kamchatka**'s volcanoes.
 
 ## India connection
 
