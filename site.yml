@@ -95,6 +95,8 @@ prep_categories:
       - Winter Olympics
   - name: MELA
     blurb: "Music, entertainment, literature and the arts."
+    groups:
+      - Literature
   - name: India
     blurb: "Indian history, geography, culture and current affairs."
   - name: General
