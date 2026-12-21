@@ -1,0 +1,34 @@
+---
+title: "Liechtenstein: Country Trivia"
+category: World
+group: Europe
+order: 22
+updated: 2026-12-21
+summary: "Liechtenstein for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | Europe |
+| **Capital** | Vaduz |
+| **Currency** | Swiss franc |
+| **Area** | 160 km² (ranked 190th) |
+| **Population** | 41,237 (2025), ranked 189th |
+| **Calling code** | +423 |
+| **Internet domain** | .li |
+
+## Deep cuts and records
+
+- One of only two **doubly landlocked** countries (with Uzbekistan).
+- A world leader in **false teeth** (Ivoclar Vivadent).
+- Has had no army since **1868**; its last army of 80 men is said to have come back from war with 81, having picked up a friend on the way.
+- Its prince, **Hans-Adam II**, has more power than any other European monarch; voters gave him extra powers in 2003.
+- More registered **companies** than citizens.
+
+## Sources
+
+- [Liechtenstein (Wikipedia)](https://en.wikipedia.org/wiki/Liechtenstein): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

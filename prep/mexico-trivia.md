@@ -1,0 +1,43 @@
+---
+title: "Mexico: Country Trivia"
+category: World
+group: North America
+order: 16
+updated: 2026-12-21
+summary: "Mexico for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | North America |
+| **Capital** | Mexico City |
+| **Currency** | Mexican peso |
+| **Area** | 1,972,550 km² (ranked 13th) |
+| **Population** | 130,911,314 (2025), ranked 10th |
+| **Calling code** | +52 |
+| **Internet domain** | .mx |
+
+## Deep cuts and records
+
+- **Mexico City** is sinking by up to 50 cm a year; it was built on **Lake Texcoco**, the Aztec capital Tenochtitlan.
+- The **Cenotes** of Yucatán; the asteroid that killed the dinosaurs hit **Chicxulub**.
+- Has the world's largest **Spanish-speaking** population.
+- **Claudia Sheinbaum** became Mexico's first woman president in **2024**.
+
+## Places and landmarks
+
+- **Chichén Itzá**'s **El Castillo** pyramid casts a snake shadow at the equinoxes; **Teotihuacan**; the **Great Pyramid of Cholula** is the world's largest pyramid by volume.
+
+## Culture, food and sport
+
+- **Chocolate**, **vanilla**, **chilli**, **avocado**, **maize** and **tomatoes** came from Mexico; **Día de Muertos** (UNESCO); **Mexican cuisine** is UNESCO heritage.
+- **Frida Kahlo** and **Diego Rivera**; **lucha libre**; **mariachi** (UNESCO).
+- Hosted the World Cup in 1970 and 1986 and will co-host 2026; the **Azteca** will be the first stadium to host three World Cups.
+
+## Sources
+
+- [Mexico (Wikipedia)](https://en.wikipedia.org/wiki/Mexico): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

@@ -1,0 +1,43 @@
+---
+title: "Argentina: Country Trivia"
+category: World
+group: South America
+order: 1
+updated: 2026-12-21
+summary: "Argentina for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | South America |
+| **Capital** | Buenos Aires |
+| **Currency** | Argentine peso ($) |
+| **Area** | 2,780,085 km² (ranked 8th) |
+| **Population** | 46,735,004 (2025), ranked 33rd |
+| **Calling code** | +54 |
+| **Internet domain** | .ar |
+
+## Deep cuts and records
+
+- Its national dance, the **tango**, began in the working-class districts of Buenos Aires and Montevideo (UNESCO).
+- **Pope Francis** (Jorge Bergoglio, 2013–2025) was Argentine; so was **Che Guevara** (Rosario).
+- Argentina has the most **psychologists** per head in the world.
+- Claims the **Falklands** (*Malvinas*); the 1982 war with Britain.
+- The **fingerprint** identification system was pioneered by **Juan Vucetich** (1891).
+
+## Culture, food and sport
+
+- World Cup winners in **1978**, **1986** (**Maradona**'s "Hand of God") and **2022** (**Messi**); **polo** and **pato** (the national sport, played on horseback with a ball in a basket).
+- **Asado**, **dulce de leche**, **mate** (drunk through a *bombilla*), **Malbec** wine.
+
+## Nature
+
+- **Aconcagua** (6,961 m), the highest peak outside Asia; **Iguazú Falls**; the **Perito Moreno** glacier, famous for its spectacular ice collapses.
+
+## Sources
+
+- [Argentina (Wikipedia)](https://en.wikipedia.org/wiki/Argentina): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

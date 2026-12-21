@@ -1,0 +1,46 @@
+---
+title: "Spain: Country Trivia"
+category: World
+group: Europe
+order: 40
+updated: 2026-12-21
+summary: "Spain for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | Europe |
+| **Capital** | Madrid |
+| **Currency** | Euro (€) |
+| **Area** | 506,030 km² (ranked 50th) |
+| **Population** | 49,935,642 (2026), ranked 31st |
+| **Calling code** | +34 |
+| **Internet domain** | .es |
+
+## Deep cuts and records
+
+- The national anthem, the **Marcha Real**, has **no official lyrics**.
+- Spain's **Botín** restaurant (1725), Madrid, is the world's oldest continuously operating restaurant (Guinness).
+- Spain produces about 45% of the world's **olive oil**; **saffron** of La Mancha; **jamón ibérico**.
+- Spaniards have two surnames, father's and mother's.
+
+## Places and landmarks
+
+- **Sagrada Família** (Gaudí), begun in **1882**, is expected to be finished around 2026–2030; the **Alhambra**; the **Camino de Santiago**.
+
+## History and politics
+
+- Has a territory in Africa (**Ceuta**, **Melilla**, the **Canary Islands**); **Llívia** is a Spanish town entirely surrounded by France.
+
+## Culture, food and sport
+
+- **La Tomatina** (Buñol) tomato fight; the **Running of the Bulls** (San Fermín, Pamplona); **Las Fallas**; flamenco (UNESCO).
+- **Picasso**, **Dalí**, **Miró**, **Goya**, **Velázquez**; **Cervantes**'s *Don Quixote*, often called the first modern novel.
+
+## Sources
+
+- [Spain (Wikipedia)](https://en.wikipedia.org/wiki/Spain): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

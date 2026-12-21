@@ -1,0 +1,40 @@
+---
+title: "Countries of the World: Trivia for Every Country"
+category: World
+group: Overview
+order: 1
+updated: 2026-12-21
+summary: "Deep-cut quiz trivia for all 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan, grouped by continent, from landmarks and records to food, sport and India links."
+---
+
+One page for every country: the 193 UN members plus **Vatican City**, **Palestine**, **Kosovo** and **Taiwan**. Each page has an at-a-glance table (capital, currency, area, population, calling code, internet domain) and then the deep cuts: records and oddities, landmarks, history, culture, food and sport, nature, and the link with India.
+
+Companion pages: [World Capitals](../world-capitals/), [World Flags and Emblems](../world-flags-and-emblems/), [Countries: Business Fact File](../countries-business-fact-file/) and [Geography of Europe](../geography-of-europe/).
+
+## Africa (54)
+
+[Algeria](../algeria-trivia/) · [Angola](../angola-trivia/) · [Benin](../benin-trivia/) · [Botswana](../botswana-trivia/) · [Burkina Faso](../burkina-faso-trivia/) · [Burundi](../burundi-trivia/) · [Cameroon](../cameroon-trivia/) · [Cape Verde](../cape-verde-trivia/) · [Central African Republic](../central-african-republic-trivia/) · [Chad](../chad-trivia/) · [Comoros](../comoros-trivia/) · [Democratic Republic of the Congo](../democratic-republic-of-the-congo-trivia/) · [Djibouti](../djibouti-trivia/) · [Egypt](../egypt-trivia/) · [Equatorial Guinea](../equatorial-guinea-trivia/) · [Eritrea](../eritrea-trivia/) · [Eswatini](../eswatini-trivia/) · [Ethiopia](../ethiopia-trivia/) · [Gabon](../gabon-trivia/) · [Ghana](../ghana-trivia/) · [Guinea](../guinea-trivia/) · [Guinea-Bissau](../guinea-bissau-trivia/) · [Ivory Coast](../ivory-coast-trivia/) · [Kenya](../kenya-trivia/) · [Lesotho](../lesotho-trivia/) · [Liberia](../liberia-trivia/) · [Libya](../libya-trivia/) · [Madagascar](../madagascar-trivia/) · [Malawi](../malawi-trivia/) · [Mali](../mali-trivia/) · [Mauritania](../mauritania-trivia/) · [Mauritius](../mauritius-trivia/) · [Morocco](../morocco-trivia/) · [Mozambique](../mozambique-trivia/) · [Namibia](../namibia-trivia/) · [Niger](../niger-trivia/) · [Nigeria](../nigeria-trivia/) · [Republic of the Congo](../republic-of-the-congo-trivia/) · [Rwanda](../rwanda-trivia/) · [Senegal](../senegal-trivia/) · [Seychelles](../seychelles-trivia/) · [Sierra Leone](../sierra-leone-trivia/) · [Somalia](../somalia-trivia/) · [South Africa](../south-africa-trivia/) · [South Sudan](../south-sudan-trivia/) · [Sudan](../sudan-trivia/) · [São Tomé and Príncipe](../sao-tome-and-principe-trivia/) · [Tanzania](../tanzania-trivia/) · [The Gambia](../the-gambia-trivia/) · [Togo](../togo-trivia/) · [Tunisia](../tunisia-trivia/) · [Uganda](../uganda-trivia/) · [Zambia](../zambia-trivia/) · [Zimbabwe](../zimbabwe-trivia/)
+
+## Asia (49)
+
+[Afghanistan](../afghanistan-trivia/) · [Armenia](../armenia-trivia/) · [Azerbaijan](../azerbaijan-trivia/) · [Bahrain](../bahrain-trivia/) · [Bangladesh](../bangladesh-trivia/) · [Bhutan](../bhutan-trivia/) · [Brunei](../brunei-trivia/) · [Cambodia](../cambodia-trivia/) · [China](../china-trivia/) · [Cyprus](../cyprus-trivia/) · [East Timor (Timor-Leste)](../east-timor-trivia/) · [Georgia](../georgia-trivia/) · [India](../india-trivia/) · [Indonesia](../indonesia-trivia/) · [Iran](../iran-trivia/) · [Iraq](../iraq-trivia/) · [Israel](../israel-trivia/) · [Japan](../japan-trivia/) · [Jordan](../jordan-trivia/) · [Kazakhstan](../kazakhstan-trivia/) · [Kuwait](../kuwait-trivia/) · [Kyrgyzstan](../kyrgyzstan-trivia/) · [Laos](../laos-trivia/) · [Lebanon](../lebanon-trivia/) · [Malaysia](../malaysia-trivia/) · [Maldives](../maldives-trivia/) · [Mongolia](../mongolia-trivia/) · [Myanmar](../myanmar-trivia/) · [Nepal](../nepal-trivia/) · [North Korea](../north-korea-trivia/) · [Oman](../oman-trivia/) · [Pakistan](../pakistan-trivia/) · [Palestine](../palestine-trivia/) · [Philippines](../philippines-trivia/) · [Qatar](../qatar-trivia/) · [Saudi Arabia](../saudi-arabia-trivia/) · [Singapore](../singapore-trivia/) · [South Korea](../south-korea-trivia/) · [Sri Lanka](../sri-lanka-trivia/) · [Syria](../syria-trivia/) · [Taiwan](../taiwan-trivia/) · [Tajikistan](../tajikistan-trivia/) · [Thailand](../thailand-trivia/) · [Turkey](../turkey-trivia/) · [Turkmenistan](../turkmenistan-trivia/) · [United Arab Emirates](../united-arab-emirates-trivia/) · [Uzbekistan](../uzbekistan-trivia/) · [Vietnam](../vietnam-trivia/) · [Yemen](../yemen-trivia/)
+
+## Europe (45)
+
+[Albania](../albania-trivia/) · [Andorra](../andorra-trivia/) · [Austria](../austria-trivia/) · [Belarus](../belarus-trivia/) · [Belgium](../belgium-trivia/) · [Bosnia and Herzegovina](../bosnia-and-herzegovina-trivia/) · [Bulgaria](../bulgaria-trivia/) · [Croatia](../croatia-trivia/) · [Czech Republic](../czech-republic-trivia/) · [Denmark](../denmark-trivia/) · [Estonia](../estonia-trivia/) · [Finland](../finland-trivia/) · [France](../france-trivia/) · [Germany](../germany-trivia/) · [Greece](../greece-trivia/) · [Hungary](../hungary-trivia/) · [Iceland](../iceland-trivia/) · [Ireland](../ireland-trivia/) · [Italy](../italy-trivia/) · [Kosovo](../kosovo-trivia/) · [Latvia](../latvia-trivia/) · [Liechtenstein](../liechtenstein-trivia/) · [Lithuania](../lithuania-trivia/) · [Luxembourg](../luxembourg-trivia/) · [Malta](../malta-trivia/) · [Moldova](../moldova-trivia/) · [Monaco](../monaco-trivia/) · [Montenegro](../montenegro-trivia/) · [Netherlands](../netherlands-trivia/) · [North Macedonia](../north-macedonia-trivia/) · [Norway](../norway-trivia/) · [Poland](../poland-trivia/) · [Portugal](../portugal-trivia/) · [Romania](../romania-trivia/) · [Russia](../russia-trivia/) · [San Marino](../san-marino-trivia/) · [Serbia](../serbia-trivia/) · [Slovakia](../slovakia-trivia/) · [Slovenia](../slovenia-trivia/) · [Spain](../spain-trivia/) · [Sweden](../sweden-trivia/) · [Switzerland](../switzerland-trivia/) · [Ukraine](../ukraine-trivia/) · [United Kingdom](../united-kingdom-trivia/) · [Vatican City](../vatican-city-trivia/)
+
+## North America (23)
+
+[Antigua and Barbuda](../antigua-and-barbuda-trivia/) · [Bahamas](../bahamas-trivia/) · [Barbados](../barbados-trivia/) · [Belize](../belize-trivia/) · [Canada](../canada-trivia/) · [Costa Rica](../costa-rica-trivia/) · [Cuba](../cuba-trivia/) · [Dominica](../dominica-trivia/) · [Dominican Republic](../dominican-republic-trivia/) · [El Salvador](../el-salvador-trivia/) · [Grenada](../grenada-trivia/) · [Guatemala](../guatemala-trivia/) · [Haiti](../haiti-trivia/) · [Honduras](../honduras-trivia/) · [Jamaica](../jamaica-trivia/) · [Mexico](../mexico-trivia/) · [Nicaragua](../nicaragua-trivia/) · [Panama](../panama-trivia/) · [Saint Kitts and Nevis](../saint-kitts-and-nevis-trivia/) · [Saint Lucia](../saint-lucia-trivia/) · [Saint Vincent and the Grenadines](../saint-vincent-and-the-grenadines-trivia/) · [Trinidad and Tobago](../trinidad-and-tobago-trivia/) · [United States](../united-states-trivia/)
+
+## South America (12)
+
+[Argentina](../argentina-trivia/) · [Bolivia](../bolivia-trivia/) · [Brazil](../brazil-trivia/) · [Chile](../chile-trivia/) · [Colombia](../colombia-trivia/) · [Ecuador](../ecuador-trivia/) · [Guyana](../guyana-trivia/) · [Paraguay](../paraguay-trivia/) · [Peru](../peru-trivia/) · [Suriname](../suriname-trivia/) · [Uruguay](../uruguay-trivia/) · [Venezuela](../venezuela-trivia/)
+
+## Oceania (14)
+
+[Australia](../australia-trivia/) · [Fiji](../fiji-trivia/) · [Kiribati](../kiribati-trivia/) · [Marshall Islands](../marshall-islands-trivia/) · [Micronesia](../micronesia-trivia/) · [Nauru](../nauru-trivia/) · [New Zealand](../new-zealand-trivia/) · [Palau](../palau-trivia/) · [Papua New Guinea](../papua-new-guinea-trivia/) · [Samoa](../samoa-trivia/) · [Solomon Islands](../solomon-islands-trivia/) · [Tonga](../tonga-trivia/) · [Tuvalu](../tuvalu-trivia/) · [Vanuatu](../vanuatu-trivia/)
+
+## Sources
+
+- Wikipedia articles on each country, and on the places, people and events named on each page.

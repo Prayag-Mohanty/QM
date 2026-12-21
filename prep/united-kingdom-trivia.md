@@ -1,0 +1,46 @@
+---
+title: "United Kingdom: Country Trivia"
+category: World
+group: Europe
+order: 44
+updated: 2026-12-21
+summary: "United Kingdom for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | Europe |
+| **Capital** | London |
+| **Currency** | Sterling (£) |
+| **Area** | 244,376 km² (ranked 78th) |
+| **Population** | 66,912,637 (2021), ranked 20th |
+| **Calling code** | +44 |
+| **Internet domain** | .uk |
+
+## Deep cuts and records
+
+- The UK has no single written **constitution**, and the monarch needs no passport, since British passports are issued in the monarch's name.
+- **Big Ben** is the bell, not the tower (the Elizabeth Tower, renamed in 2012).
+- The **London Underground** (1863) is the world's oldest; **Wimbledon** is the oldest tennis tournament; the **FA Cup** the oldest football competition (1871–72).
+- All **swans** on the Thames technically belong to the Crown (Swan Upping); **ravens** must stay at the Tower of London, or the kingdom will fall.
+- The UK flag is the **Union Jack**; Wales is not represented on it.
+
+## Places and landmarks
+
+- **Stonehenge**; **Hadrian's Wall**; the **Giant's Causeway** (Northern Ireland); **Edinburgh**; Wales's town with the longest name, **Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch**.
+
+## Culture, food and sport
+
+- Inventions: the **telephone** (Bell, a Scot), **television** (Baird), the **steam engine** (Watt), the **World Wide Web** (Berners-Lee), **penicillin** (Fleming).
+
+## India connection
+
+- **Kohinoor**; the **East India Company** (1600); **Rishi Sunak**, the first British PM of Indian origin (2022–24); chicken tikka masala, claimed by a Glasgow restaurant.
+
+## Sources
+
+- [United Kingdom (Wikipedia)](https://en.wikipedia.org/wiki/United_Kingdom): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

@@ -1,0 +1,39 @@
+---
+title: "Saint Vincent and the Grenadines: Country Trivia"
+category: World
+group: North America
+order: 21
+updated: 2026-12-21
+summary: "Saint Vincent and the Grenadines for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | North America |
+| **Capital** | Kingstown |
+| **Currency** | East Caribbean dollar |
+| **Area** | 389 km² (ranked 184th) |
+| **Population** | 109,296 (2023), ranked 180th |
+| **Calling code** | +1-784 |
+| **Internet domain** | .vc |
+
+## Deep cuts and records
+
+- **Mustique**, the private island where **Princess Margaret** had a villa.
+- The **Tobago Cays** marine park and its turtles.
+
+## Places and landmarks
+
+- *Pirates of the Caribbean* was filmed at **Wallilabou Bay**.
+
+## Nature
+
+- **La Soufrière** erupted in **2021**.
+
+## Sources
+
+- [Saint Vincent and the Grenadines (Wikipedia)](https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

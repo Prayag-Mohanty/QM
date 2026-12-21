@@ -1,0 +1,44 @@
+---
+title: "Georgia: Country Trivia"
+category: World
+group: Asia
+order: 12
+updated: 2026-12-21
+summary: "Georgia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | Asia |
+| **Capital** | Tbilisi |
+| **Currency** | Georgian lari (₾) |
+| **Area** | 69,700 km² (ranked 119th) |
+| **Population** | 3,657,000 (2024), ranked 129th |
+| **Calling code** | +995 |
+| **Internet domain** | .ge |
+
+## Deep cuts and records
+
+- Georgians call their country **Sakartvelo**; the English name may come from Persian *gurj*, not St George.
+- Has the world's oldest continuous **winemaking** (about 8,000 years), in clay jars called **qvevri** (UNESCO intangible heritage).
+- **Dmanisi** has the oldest human fossils outside Africa (about 1.8 million years).
+
+## Places and landmarks
+
+- **Gergeti Trinity Church** below **Mount Kazbek**; **Ushguli**, among Europe's highest permanently inhabited villages, with Svan defence towers; **Vardzia** cave monastery.
+
+## History and politics
+
+- **Joseph Stalin** was born in **Gori**, which has a Stalin museum.
+
+## Culture, food and sport
+
+- **Khachapuri** (cheese bread), **khinkali** dumplings, the **supra** feast led by a toastmaster (*tamada*); **polyphonic singing** (UNESCO).
+
+## Sources
+
+- [Georgia (Wikipedia)](https://en.wikipedia.org/wiki/Georgia_(country)): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

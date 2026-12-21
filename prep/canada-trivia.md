@@ -1,0 +1,49 @@
+---
+title: "Canada: Country Trivia"
+category: World
+group: North America
+order: 5
+updated: 2026-12-21
+summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | North America |
+| **Capital** | Ottawa |
+| **Currency** | Canadian dollar ($) |
+| **Area** | 9,984,670 km² (ranked 2nd) |
+| **Population** | about 41.6 million, ranked 37th |
+| **Calling code** | +1 |
+| **Internet domain** | .ca |
+
+## Deep cuts and records
+
+- Has the world's **longest coastline** and more **lakes** than the rest of the world combined.
+- Has the world's longest land border (with the USA).
+- **Basketball** (James Naismith), **insulin** (Banting and Best, 1921), the **paint roller**, **Trivial Pursuit**, **IMAX**, the **Wonderbra** and **poutine** are Canadian.
+- The **Strategic Maple Syrup Reserve** in Quebec; a 2012 theft of about C$18 million of syrup.
+
+## Places and landmarks
+
+- **L'Anse aux Meadows** (UNESCO), a **Viking** site from about 1000 AD, the oldest known European settlement in the Americas.
+
+## Culture, food and sport
+
+- **Ice hockey** and **lacrosse** are the national sports; **Wayne Gretzky**; Canada won men's ice hockey Olympic gold in 2002, 2010 and 2014.
+
+## Nature
+
+- Canada's 1,000-plus **polar bears** in **Churchill**, Manitoba, the "polar bear capital"; **Bay of Fundy** has the world's highest **tides** (up to 16 m).
+
+## India connection
+
+- The **Komagata Maru** (1914) was turned away from Vancouver; Canada has one of the largest **Sikh** populations outside India.
+
+## Sources
+
+- [Canada (Wikipedia)](https://en.wikipedia.org/wiki/Canada): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.

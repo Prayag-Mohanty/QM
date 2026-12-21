@@ -103,6 +103,16 @@ prep_categories:
       - Overview
       - States
       - Union territories
+  - name: World
+    blurb: "Every country of the world: deep-cut trivia, landmarks, history, culture and India links."
+    groups:
+      - Overview
+      - Africa
+      - Asia
+      - Europe
+      - North America
+      - South America
+      - Oceania
   - name: General
     blurb: "Timelines and references that help in any quiz."
 

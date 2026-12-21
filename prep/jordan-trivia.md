@@ -1,0 +1,41 @@
+---
+title: "Jordan: Country Trivia"
+category: World
+group: Asia
+order: 19
+updated: 2026-12-21
+summary: "Jordan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
+---
+
+[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| **Continent** | Asia |
+| **Capital** | Amman |
+| **Currency** | Jordanian dinar |
+| **Area** | 89,342 km² (ranked 110th) |
+| **Population** | 11,484,805 (2023), ranked 84th |
+| **Calling code** | +962 |
+| **Internet domain** | .jo |
+
+## Deep cuts and records
+
+- Jordan is mostly desert and among the world's most water-scarce countries.
+- The **Baptism Site** "Bethany beyond the Jordan" (Al-Maghtas) is a UNESCO site.
+- Has hosted one of the largest refugee populations per head in the world (Palestinians, Iraqis, Syrians).
+
+## Places and landmarks
+
+- **Petra**, the rose-red city of the **Nabataeans**, carved into sandstone; **Al-Khazneh** (the Treasury) starred in *Indiana Jones and the Last Crusade*.
+- **Wadi Rum** ("Valley of the Moon"), where **T. E. Lawrence** fought and where *The Martian* and *Dune* were filmed; **Jerash**, a Roman city.
+
+## Culture, food and sport
+
+- **Mansaf**, lamb in fermented yoghurt (UNESCO intangible heritage), is the national dish.
+
+## Sources
+
+- [Jordan (Wikipedia)](https://en.wikipedia.org/wiki/Jordan): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
