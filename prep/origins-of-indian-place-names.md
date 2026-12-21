@@ -1,7 +1,8 @@
 ---
 title: "Origins of Indian Place Names"
 category: India
-order: 1
+group: Overview
+order: 2
 updated: 2026-11-15
 summary: "How every Indian state, union territory and capital got its name, plus regions, renamed cities and the temples behind city names."
 ---

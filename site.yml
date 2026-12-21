@@ -99,6 +99,10 @@ prep_categories:
       - Literature
   - name: India
     blurb: "Indian history, geography, culture and current affairs."
+    groups:
+      - Overview
+      - States
+      - Union territories
   - name: General
     blurb: "Timelines and references that help in any quiz."
 
