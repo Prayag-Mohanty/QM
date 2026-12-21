@@ -3,7 +3,7 @@ title: "Nicknames and Monikers: Witty, Obscure and Famous"
 category: General
 order: 5
 updated: 2026-12-21
-summary: "Witty, ironic and media-coined nicknames (King of Spain, Fruitfly, Maybot, Neutron Jack, the Walkie-Scorchie) plus about 350 famous ones: sportspeople, Indian stars, national teams and clubs, leaders, musicians, cities, countries, companies, buildings and events, from the Thorpedo and the Greek Freak to the Big Apple and the Iron Lady, with the story behind each."
+summary: "About 215 witty, ironic and press-coined nicknames with their stories (King of Spain, Fruitfly, Bazball, Maybot, Two Jags, Neutron Jack, the vampire squid, the Walkie-Scorchie), plus about 350 famous ones for reference."
 ---
 
 "Who was known as…?" is one of the most common quiz formats. This page collects nicknames by field, with the reason behind each where there is one. A gotcha worth knowing: **"Ant-Man"** in basketball is **Anthony Edwards**; **Giannis Antetokounmpo** is the **"Greek Freak"**.
@@ -42,6 +42,27 @@ These are the ones that make good questions: puns, ironic names, and names coine
 | **The Turbanator** | Harbhajan Singh | Turban + *Terminator*. |
 | **The Haryana Hurricane** | Kapil Dev | |
 | **The Kolkata Prince** / **Maharaja** | Sourav Ganguly | |
+| **Strokeless Wonder → Sixer Sidhu** | Navjot Singh Sidhu | Journalist Rajan Bala called the young Sidhu a "strokeless wonder"; he reinvented himself as a six-hitter. |
+| **Champion of Champions** | Ravi Shastri | He won an **Audi** as Champion of Champions at the 1985 World Championship of Cricket and drove his team-mates round the MCG in it. |
+| **Sardar of Spin** | Bishan Singh Bedi | Left-arm spinner in a colourful *patka*. |
+| **Cheeka** | Krishnamachari Srikkanth | A childhood name that stuck. |
+| **Desert Storm** | Sachin Tendulkar's two Sharjah hundreds, April 1998 | The first was interrupted by an actual sandstorm; Tony Greig's commentary made the innings famous. |
+| **Spidey** | Rishabh Pant | Sang "Spiderman, Spiderman" from behind the stumps on the 2021 tour of Australia. |
+| **Kung Fu Pandya** | Hardik Pandya | A name he uses for himself on social media. |
+| **Chakdaha Express** | Jhulan Goswami | From Chakdaha, West Bengal; once the fastest bowler in women's cricket. Her biopic is titled *Chakda 'Xpress*. |
+| **Lady Tendulkar** | Mithali Raj | Women's cricket's leading run-scorer for years. |
+| **Dhing Express** | Hima Das | Sprinter from Dhing, Assam; world U-20 400 m champion (2018). |
+| **Dubki King** | Pardeep Narwal | Pro Kabaddi raider famous for ducking under defenders' arms (*dubki*). |
+| **Bazball** | England's Test cricket under Brendon "Baz" McCullum | Coined by ESPNcricinfo's **Andrew Miller** in 2022; shortlisted for Collins Word of the Year 2023. |
+| **Dizzy** | Jason Gillespie | After the jazz trumpeter **Dizzy Gillespie**. |
+| **Binga** | Brett Lee | After the Australian electronics chain **Bing Lee**. |
+| **Roy** | Andrew Symonds | Said to look like basketballer **Leroy Loggins**. |
+| **White Lightning** | Allan Donald | South Africa's fast bowler, with white sunscreen on his face. |
+| **The Prince of Port of Spain** | Brian Lara | Trinidad's 375 (1994) and 400* (2004). |
+| **The Crab** | Shivnarine Chanderpaul | His crab-like, side-on stance. |
+| **Harry Potter** | Daniel Vettori | His round glasses. |
+| **The Burnley Express** | James Anderson | From Burnley, Lancashire; England's leading Test wicket-taker. |
+| **Boof** | Darren Lehmann | A schoolboy nickname for his solid build. |
 
 ### Football
 
@@ -70,6 +91,33 @@ These are the ones that make good questions: puns, ironic names, and names coine
 | **El Cholo** | Diego Simeone | |
 | **Kalo Hiran** (Black Deer) | I. M. Vijayan | Given by Kolkata fans for his speed. |
 | **Super Sub** | Ole Gunnar Solskjær | Came off the bench to score the 1999 Champions League winner. |
+| **Le God** | Matt Le Tissier | Southampton's Channel Islander, who missed only one of 48 penalties. |
+| **God** | Robbie Fowler | Liverpool fans' name for their goal-scorer. |
+| **The Preston Plumber** | Tom Finney | He was a qualified plumber and ran the business while playing. |
+| **The Maradona of the Carpathians** | Gheorghe Hagi | Romania's playmaker. |
+| **El Loco** | René Higuita | Colombian goalkeeper of the **scorpion kick** (Wembley, 1995). |
+| **Batigol** | Gabriel Batistuta | Batistuta + *gol*. |
+| **Valdanito** | Hernán Crespo | "Little Valdano", after his idol Jorge Valdano. |
+| **Kun** | Sergio Agüero | From a Japanese cartoon character, **Kum-Kum**, he loved as a child. |
+| **Fideo (Noodle)** | Ángel Di María | His thin build. |
+| **Apache** | Carlos Tevez | His home neighbourhood, **Fuerte Apache**, Buenos Aires. |
+| **Dibu** | Emiliano Martínez | After a children's TV character. |
+| **El Guaje** | David Villa | Asturian for "the kid". |
+| **The Pitbull** | Edgar Davids | Given by **Louis van Gaal**. |
+| **The Man of Glass** | Arjen Robben | His frequent injuries. |
+| **Er Pupone (the Big Baby)** | Francesco Totti | Roman dialect; he played 25 years for Roma. |
+| **Capitan Futuro** | Daniele De Rossi | Roma's "future captain", waiting behind Totti for years. |
+| **The Berlin Wall** | Fabio Cannavaro | After his defending in the 2006 World Cup, won in Berlin; he then won the Ballon d'Or. |
+| **Garrincha (little bird)** | Manuel Francisco dos Santos | A sister named him after the wren; he had a bent spine and legs of different lengths. |
+| **The White Pelé** | Zico | Brazil's playmaker of the 1980s. |
+| **Doctor** | Sócrates | A qualified physician who smoked and led the **Corinthians Democracy** movement. |
+| **Kaká** | Ricardo Izecson dos Santos Leite | His younger brother couldn't say "Ricardo". |
+| **Hulk** | Givanildo Vieira de Sousa | Likened to the comic-book Hulk. |
+| **Fergie Time** | Added time at Old Trafford | United seemed to get extra minutes when behind under Ferguson. |
+| **Squeaky-bum time** | The tense end of a title race | Ferguson's phrase (2003); now in the dictionary. |
+| **Bouncebackability** | — | Coined by Crystal Palace manager **Iain Dowie** (2004); added to the *OED*. |
+| **Spursy** | Tottenham Hotspur | Fans' word for throwing away a winning position. |
+| **Galácticos** | Real Madrid of the early 2000s | Florentino Pérez's buying of a superstar every summer. |
 
 ### Tennis, golf, snooker and darts
 
@@ -135,6 +183,18 @@ These are the ones that make good questions: puns, ironic names, and names coine
 | **The King of Good Times** | Vijay Mallya | Kingfisher's slogan. |
 | **The Rockstar Governor** | Raghuram Rajan | Indian media, after his 2013 arrival at the RBI. |
 | **The Junk Bond King** | Michael Milken | |
+| **Technoking** | Elon Musk | His official title at Tesla from 2021; the CFO became "Master of Coin". |
+| **The vampire squid** | Goldman Sachs | *Rolling Stone*'s **Matt Taibbi** (2009): "a great vampire squid wrapped around the face of humanity". |
+| **India's Enron** | Satyam Computer | After **Ramalinga Raju** confessed to faking accounts (2009). |
+| **Captain** | G. R. Gopinath | Air Deccan's founder, a former army captain; the film *Soorarai Pottru* is based on him. |
+| **Retail King** | Kishore Biyani | Big Bazaar's founder. |
+| **BRICs** | Brazil, Russia, India, China | Coined by Goldman Sachs economist **Jim O'Neill** (2001); South Africa joined the real BRICS in 2010. |
+| **The Fragile Five** | Brazil, India, Indonesia, South Africa, Turkey | A **Morgan Stanley** label (2013) for economies hit by the "taper tantrum". |
+| **The Hindu rate of growth** | India's 3.5% growth, 1950s–80s | Coined by economist **Raj Krishna**. |
+| **Licence Raj** | India's permit system before 1991 | Coined by **C. Rajagopalachari**. |
+| **The Bond King** | Bill Gross | Founder of PIMCO. |
+| **Dr Doom** | Nouriel Roubini | Predicted the 2008 crash. |
+| **The Sage of Omaha** | Warren Buffett | Alternative to the Oracle of Omaha. |
 
 ### Politicians and public figures
 
@@ -152,6 +212,25 @@ These are the ones that make good questions: puns, ironic names, and names coine
 | **The Governator** | Arnold Schwarzenegger | Media pun when he became California's governor (2003). |
 | **Dubya** | George W. Bush | Texan pronunciation of his middle initial, W. |
 | **Shotgun** | Shatrughan Sinha | His dialogue "Khamosh!" and his name. |
+| **Two Jags** | John Prescott | As deputy PM he had both an official and a private Jaguar. |
+| **The Prince of Darkness** | Peter Mandelson | For his skill as a spin doctor. |
+| **Tarzan** | Michael Heseltine | His long hair and swinging the Commons mace in 1976. |
+| **Attila the Hen** | Margaret Thatcher | A jibe by her opponents. |
+| **Red Ed** | Ed Miliband | Tabloid name for the Labour leader. |
+| **The lettuce** | Liz Truss | The *Daily Star* livestreamed a lettuce to see if it would outlast her; it did (2022). |
+| **Slick Willie** | Bill Clinton | For his smooth talk. |
+| **No Drama Obama** | Barack Obama | His calm style. |
+| **Silent Cal** | Calvin Coolidge | Famously few words; a guest bet she could get more than two words from him; "You lose," he replied. |
+| **Amtrak Joe** | Joe Biden | He commuted by train from Delaware to Washington for decades. |
+| **Rocket Man** | Kim Jong-un | Donald Trump's name at the UN (2017). |
+| **The Mad Dog of the Middle East** | Muammar Gaddafi | Ronald Reagan's name for him (1986). |
+| **Papa Doc / Baby Doc** | François and Jean-Claude Duvalier | Haiti's father-and-son dictators; Papa Doc was a doctor. |
+| **Lula** | Luiz Inácio da Silva | A childhood nickname ("squid") that he legally added to his name in 1982. |
+| **Goongi Gudiya (dumb doll)** | Indira Gandhi | Socialist leader **Ram Manohar Lohia**'s jibe when she became PM (1966); she proved him wrong. |
+| **Al-Seshan** | T. N. Seshan | The Chief Election Commissioner who cleaned up elections; he was said to eat politicians for breakfast. |
+| **The Accidental Prime Minister** | Manmohan Singh | Title of **Sanjaya Baru**'s 2014 memoir, filmed in 2019. |
+| **Loh Purush (Iron Man)** | L. K. Advani | Echoing Patel's title. |
+| **Saharasri** | Subrata Roy | The Sahara group founder's self-styled title. |
 
 ### Entertainers
 
