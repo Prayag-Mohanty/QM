@@ -24,6 +24,7 @@ summary: "Milan–Cortina 2026: facts at a glance, the big stories, little-known
 | **Athletes** | 2,884 (1,535 men, 1,349 women) |
 | **Events** | 116 in 8 sports (16 disciplines) |
 | **Top of the medal table** | 1. Norway (18 gold, 12 silver, 11 bronze); 2. United States (12 gold, 12 silver, 9 bronze); 3. Netherlands (10 gold, 7 silver, 3 bronze) |
+| **Mascot** | **Tina** (Olympic) and **Milo** (Paralympic), stoat siblings designed by pupils of a school in **Taverna**, Calabria. Milo was born without a paw and uses his tail. |
 
 ## The big stories
 

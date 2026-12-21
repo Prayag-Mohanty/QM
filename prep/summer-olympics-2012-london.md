@@ -24,6 +24,7 @@ summary: "London 2012: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,518 (5,863 men, 4,655 women) |
 | **Events** | 302 in 26 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (48 gold, 26 silver, 32 bronze); 2. China (39 gold, 31 silver, 22 bronze); 3. Great Britain (29 gold, 18 silver, 18 bronze) |
+| **Mascot** | **Wenlock**, a one-eyed drop of steel named after **Much Wenlock**, whose Olympian Games inspired Coubertin; the Paralympic mascot was **Mandeville**, after Stoke Mandeville. |
 
 ## The big stories
 

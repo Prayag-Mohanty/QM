@@ -24,6 +24,7 @@ summary: "Munich 1972: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 7,134 (6,075 men, 1,059 women) |
 | **Events** | 195 in 21 sports (28 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (50 gold, 27 silver, 22 bronze); 2. United States (33 gold, 31 silver, 30 bronze); 3. East Germany (20 gold, 23 silver, 23 bronze) |
+| **Mascot** | **Waldi**, a striped dachshund designed by **Otl Aicher**'s team: the **first official** Olympic mascot. The marathon route is said to trace his outline. |
 
 ## The big stories
 

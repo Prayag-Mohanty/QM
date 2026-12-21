@@ -24,6 +24,7 @@ summary: "Athens 2004: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,557 (6,257 men, 4,300 women) |
 | **Events** | 301 in 28 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (36 gold, 39 silver, 26 bronze); 2. China (32 gold, 17 silver, 14 bronze); 3. Russia (28 gold, 26 silver, 36 bronze) |
+| **Mascot** | **Athena** and **Phevos**, a sister and brother based on ancient Greek clay dolls (*daidala*). |
 
 ## The big stories
 

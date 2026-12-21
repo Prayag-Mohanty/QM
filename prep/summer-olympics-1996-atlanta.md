@@ -24,6 +24,7 @@ summary: "Atlanta 1996: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 10,318 (6,806 men, 3,512 women) |
 | **Events** | 271 in 26 sports (37 disciplines) |
 | **Top of the medal table** | 1. United States (44 gold, 32 silver, 25 bronze); 2. Russia (26 gold, 21 silver, 16 bronze); 3. Germany (20 gold, 18 silver, 27 bronze) |
+| **Mascot** | **Izzy** (first called **Whatizit**), the first computer-generated mascot, widely mocked. |
 
 ## The big stories
 

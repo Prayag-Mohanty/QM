@@ -24,6 +24,7 @@ summary: "Calgary 1988: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 1,426 (1,111 men, 315 women) |
 | **Events** | 46 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (11 gold, 9 silver, 9 bronze); 2. East Germany (9 gold, 10 silver, 6 bronze); 3. Switzerland (5 gold, 5 silver, 5 bronze) |
+| **Mascot** | **Hidy and Howdy**, two polar bears in cowboy hats, reflecting Western Canadian hospitality. |
 
 ## The big stories
 

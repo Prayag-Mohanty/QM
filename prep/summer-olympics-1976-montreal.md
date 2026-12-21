@@ -23,6 +23,7 @@ summary: "Montreal 1976: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 6,073 (4,813 men, 1,260 women) |
 | **Events** | 198 in 21 sports (27 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (49 gold, 41 silver, 35 bronze); 2. East Germany (40 gold, 25 silver, 25 bronze); 3. United States (34 gold, 35 silver, 25 bronze) |
+| **Mascot** | **Amik**, a beaver (*amik* means beaver in Algonquin). |
 
 ## The big stories
 

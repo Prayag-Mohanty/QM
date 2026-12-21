@@ -23,6 +23,7 @@ summary: "Mexico City 1968: facts at a glance, the big stories, little-known tri
 | **Athletes** | 5,516 (4,735 men, 781 women) |
 | **Events** | 172 in 18 sports (24 disciplines) |
 | **Top of the medal table** | 1. United States (45 gold, 28 silver, 34 bronze); 2. Soviet Union (29 gold, 32 silver, 30 bronze); 3. Japan (11 gold, 7 silver, 7 bronze) |
+| **Mascot** | None official; **Chac Mool**, a pink jaguar, was used unofficially. |
 
 ## The big stories
 

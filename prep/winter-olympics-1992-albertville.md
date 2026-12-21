@@ -24,6 +24,7 @@ summary: "Albertville 1992: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,802 (1,314 men, 488 women) |
 | **Events** | 57 in 6 sports (12 disciplines) |
 | **Top of the medal table** | 1. Germany (10 gold, 10 silver, 6 bronze); 2. Unified Team (9 gold, 6 silver, 8 bronze); 3. Norway (9 gold, 6 silver, 5 bronze) |
+| **Mascot** | **Magique**, a star-shaped imp in a cube. |
 
 ## The big stories
 

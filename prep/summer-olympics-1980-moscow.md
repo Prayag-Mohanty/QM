@@ -23,6 +23,7 @@ summary: "Moscow 1980: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 5,256 (4,137 men, 1,119 women) |
 | **Events** | 203 in 21 sports (27 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (80 gold, 69 silver, 46 bronze); 2. East Germany (47 gold, 37 silver, 42 bronze); 3. Bulgaria (8 gold, 16 silver, 17 bronze) |
+| **Mascot** | **Misha**, a bear cub drawn by **Viktor Chizhikov**; a card stunt made him cry at the closing ceremony. |
 
 ## The big stories
 

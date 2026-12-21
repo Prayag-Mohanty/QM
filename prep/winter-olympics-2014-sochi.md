@@ -24,6 +24,7 @@ summary: "Sochi 2014: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 2,865 (1,762 men, 1,103 women) |
 | **Events** | 98 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (11 gold, 6 silver, 10 bronze); 2. Russia (10 gold, 10 silver, 9 bronze); 3. Canada (10 gold, 10 silver, 5 bronze) |
+| **Mascot** | Three animals chosen in a TV vote: the **Leopard**, the **Hare** (*Zaika*) and the **Polar Bear** (*Bely Mishka*). Putin was said to favour the leopard. |
 
 ## The big stories
 

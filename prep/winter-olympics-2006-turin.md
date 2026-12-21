@@ -24,6 +24,7 @@ summary: "Turin 2006: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 2,563 (1,608 men and 955 women) |
 | **Events** | 84 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Germany (11 gold, 12 silver, 6 bronze); 2. United States (9 gold, 9 silver, 7 bronze); 3. Austria (9 gold, 7 silver, 7 bronze) |
+| **Mascot** | **Neve** (a snowball) and **Gliz** (an ice cube). |
 
 ## The big stories
 

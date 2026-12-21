@@ -24,6 +24,7 @@ summary: "Barcelona 1992: facts at a glance, the big stories, little-known trivi
 | **Athletes** | 9,356 (6,652 men, 2,704 women) |
 | **Events** | 257 in 25 sports (34 disciplines) |
 | **Top of the medal table** | 1. Unified Team (45 gold, 38 silver, 29 bronze); 2. United States (37 gold, 34 silver, 37 bronze); 3. Germany (33 gold, 21 silver, 28 bronze) |
+| **Mascot** | **Cobi**, a Catalan sheepdog drawn in a cubist style by **Javier Mariscal**. |
 
 ## The big stories
 

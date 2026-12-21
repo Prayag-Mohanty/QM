@@ -24,6 +24,7 @@ summary: "Lillehammer 1994: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,738 (1,216 men, 522 women) |
 | **Events** | 61 in 6 sports (12 disciplines) |
 | **Top of the medal table** | 1. Russia (11 gold, 8 silver, 4 bronze); 2. Norway (10 gold, 11 silver, 5 bronze); 3. Germany (9 gold, 7 silver, 8 bronze) |
+| **Mascot** | **Håkon** and **Kristin**, two children in Viking-era clothes, the first **human** Olympic mascots, named after medieval royals. |
 
 ## The big stories
 

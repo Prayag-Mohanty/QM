@@ -23,6 +23,7 @@ summary: "Sapporo 1972: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 1,010 (805 men, 205 women) |
 | **Events** | 35 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (8 gold, 5 silver, 3 bronze); 2. East Germany (4 gold, 3 silver, 7 bronze); 3. Switzerland (4 gold, 3 silver, 3 bronze) |
+| **Mascot** | None official; **Takuchan**, a bear, was used by sponsors. |
 
 ## The big stories
 

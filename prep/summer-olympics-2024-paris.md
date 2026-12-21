@@ -24,6 +24,7 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 10,714 |
 | **Events** | 329 in 32 sports (48 disciplines) |
 | **Top of the medal table** | 1. United States (40 gold, 44 silver, 42 bronze); 2. China (40 gold, 27 silver, 24 bronze); 3. Japan (20 gold, 12 silver, 13 bronze) |
+| **Mascot** | The **Phryges**, two red **Phrygian caps**, symbols of the French Revolution; the Paralympic Phryge has a prosthetic leg. The plush toys were mostly made in China, which caused a row. |
 
 ## The big stories
 

@@ -24,6 +24,7 @@ summary: "Beijing 2022: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 2,880 |
 | **Events** | 109 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (16 gold, 8 silver, 13 bronze); 2. Germany (12 gold, 10 silver, 5 bronze); 3. United States (9 gold, 9 silver, 7 bronze) |
+| **Mascot** | **Bing Dwen Dwen**, a panda in an ice shell, which sold out across China; the Paralympic mascot was **Shuey Rhon Rhon**, a lantern. |
 
 ## The big stories
 

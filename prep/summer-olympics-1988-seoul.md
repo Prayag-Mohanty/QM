@@ -24,6 +24,7 @@ summary: "Seoul 1988: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 8,453 (6,250 men, 2,203 women) |
 | **Events** | 237 in 23 sports (31 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (55 gold, 31 silver, 46 bronze); 2. East Germany (37 gold, 35 silver, 30 bronze); 3. United States (36 gold, 31 silver, 27 bronze) |
+| **Mascot** | **Hodori**, a tiger cub (with a female partner, **Hosuni**). |
 
 ## The big stories
 

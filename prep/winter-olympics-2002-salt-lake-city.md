@@ -24,6 +24,7 @@ summary: "Salt Lake City 2002: facts at a glance, the big stories, little-known 
 | **Athletes** | 2,409 (1,523 men, 886 women) |
 | **Events** | 78 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (13 gold, 5 silver, 7 bronze); 2. Germany (12 gold, 16 silver, 8 bronze); 3. United States (10 gold, 13 silver, 11 bronze) |
+| **Mascot** | **Powder** (snowshoe hare), **Copper** (coyote) and **Coal** (black bear), based on Native American legends. |
 
 ## The big stories
 

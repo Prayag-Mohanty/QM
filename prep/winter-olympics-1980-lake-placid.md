@@ -23,6 +23,7 @@ summary: "Lake Placid 1980: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,073 (841 men, 232 women) |
 | **Events** | 38 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (10 gold, 6 silver, 6 bronze); 2. East Germany (9 gold, 7 silver, 7 bronze); 3. United States (6 gold, 4 silver, 2 bronze) |
+| **Mascot** | **Roni**, a raccoon whose face markings look like a skier's goggles (a live raccoon called **Rocky** was the first choice but died). |
 
 ## The big stories
 

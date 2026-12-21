@@ -24,6 +24,7 @@ summary: "Sydney 2000: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,647 (6,579 men, 4,068 women) |
 | **Events** | 300 in 28 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (37 gold, 24 silver, 32 bronze); 2. Russia (32 gold, 28 silver, 29 bronze); 3. China (28 gold, 16 silver, 14 bronze) |
+| **Mascot** | **Syd** (platypus), **Olly** (kookaburra) and **Millie** (echidna): Sydney, Olympic and millennium. The unofficial "**Fatso the Fat-Arsed Wombat**" upstaged them. |
 
 ## The big stories
 

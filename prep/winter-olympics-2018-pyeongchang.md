@@ -24,6 +24,7 @@ summary: "PyeongChang 2018: facts at a glance, the big stories, little-known tri
 | **Athletes** | 2,899 (1,657 men and 1,242 women) |
 | **Events** | 102 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (14 gold, 14 silver, 11 bronze); 2. Germany (14 gold, 10 silver, 7 bronze); 3. Canada (11 gold, 8 silver, 10 bronze) |
+| **Mascot** | **Soohorang**, a white tiger; the Paralympic mascot was **Bandabi**, an Asiatic black bear. |
 
 ## The big stories
 

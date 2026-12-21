@@ -23,6 +23,7 @@ summary: "Grenoble 1968: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 1,163 (952 men, 211 women) |
 | **Events** | 35 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Norway (6 gold, 6 silver, 2 bronze); 2. Soviet Union (5 gold, 5 silver, 3 bronze); 3. France (4 gold, 3 silver, 2 bronze) |
+| **Mascot** | **Schuss**, a skier on one ski, unofficial: often called the first Olympic mascot of any kind. |
 
 ## The big stories
 

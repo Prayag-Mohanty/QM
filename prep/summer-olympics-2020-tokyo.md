@@ -24,6 +24,7 @@ summary: "Tokyo 2020: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 11,319 (5,910 men, 5,409 women) |
 | **Events** | 339 in 33 sports (51 disciplines) |
 | **Top of the medal table** | 1. United States (39 gold, 41 silver, 33 bronze); 2. China (38 gold, 32 silver, 19 bronze); 3. Japan (27 gold, 14 silver, 17 bronze) |
+| **Mascot** | **Miraitowa**, a blue-checked robot (from *mirai*, future, and *towa*, eternity), chosen by schoolchildren's votes; the Paralympic mascot was **Someity**. |
 
 ## The big stories
 

@@ -24,6 +24,7 @@ summary: "Rio de Janeiro 2016: facts at a glance, the big stories, little-known 
 | **Athletes** | 11,180 (6,146 men, 5,034 women) |
 | **Events** | 306 in 28 sports (42 disciplines) |
 | **Top of the medal table** | 1. United States (46 gold, 37 silver, 38 bronze); 2. Great Britain (27 gold, 23 silver, 17 bronze); 3. China (26 gold, 18 silver, 26 bronze) |
+| **Mascot** | **Vinicius**, a mix of Brazilian animals named after poet **Vinicius de Moraes** ("The Girl from Ipanema"); the Paralympic mascot **Tom** was named after **Tom Jobim**. |
 
 ## The big stories
 

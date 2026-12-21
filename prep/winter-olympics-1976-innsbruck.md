@@ -23,6 +23,7 @@ summary: "Innsbruck 1976: facts at a glance, the big stories, little-known trivi
 | **Athletes** | 1,129 (898 men, 231 women) |
 | **Events** | 37 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (13 gold, 6 silver, 8 bronze); 2. East Germany (7 gold, 5 silver, 7 bronze); 3. United States (3 gold, 3 silver, 4 bronze) |
+| **Mascot** | **Schneemandl**, a snowman in a Tyrolean hat. |
 
 ## The big stories
 

@@ -24,6 +24,7 @@ summary: "Nagano 1998: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 2,180 (1,393 men, 787 women) |
 | **Events** | 68 in 7 sports (14 disciplines) |
 | **Top of the medal table** | 1. Germany (12 gold, 9 silver, 8 bronze); 2. Norway (10 gold, 10 silver, 5 bronze); 3. Russia (9 gold, 6 silver, 3 bronze) |
+| **Mascot** | The **Snowlets**: four owls, **Sukki**, **Nokki**, **Lekki** and **Tsukki**; the name blends "snow", "let's" and "owlets". |
 
 ## The big stories
 

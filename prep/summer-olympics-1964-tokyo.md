@@ -23,6 +23,7 @@ summary: "Tokyo 1964: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 5,137 (4,457 men, 680 women) |
 | **Events** | 163 in 19 sports (25 disciplines) |
 | **Top of the medal table** | 1. United States (36 gold, 26 silver, 28 bronze); 2. Soviet Union (30 gold, 31 silver, 35 bronze); 3. Japan (16 gold, 5 silver, 8 bronze) |
+| **Mascot** | None official; **Kapa**, a *kappa* water spirit of Japanese folklore, was used unofficially. |
 
 ## The big stories
 

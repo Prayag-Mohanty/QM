@@ -23,6 +23,7 @@ summary: "Sarajevo 1984: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 1,273 (999 men, 274 women) |
 | **Events** | 39 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. East Germany (9 gold, 9 silver, 6 bronze); 2. Soviet Union (6 gold, 10 silver, 9 bronze); 3. United States (4 gold, 4 silver, 0 bronze) |
+| **Mascot** | **Vučko**, a little wolf, chosen in a newspaper readers' vote. |
 
 ## The big stories
 
