@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Lithuania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Liechtenstein](../liechtenstein-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Luxembourg →](../luxembourg-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -42,3 +44,6 @@ summary: "Lithuania for quizzers: deep-cut facts, landmarks, history, culture, f
 ## Sources
 
 - [Lithuania (Wikipedia)](https://en.wikipedia.org/wiki/Lithuania): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Liechtenstein](../liechtenstein-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Luxembourg →](../luxembourg-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Thailand for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Tajikistan](../tajikistan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Turkey →](../turkey-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -48,3 +50,6 @@ summary: "Thailand for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Thailand (Wikipedia)](https://en.wikipedia.org/wiki/Thailand): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Tajikistan](../tajikistan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Turkey →](../turkey-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Latvia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Kosovo](../kosovo-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Liechtenstein →](../liechtenstein-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Latvia for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Latvia (Wikipedia)](https://en.wikipedia.org/wiki/Latvia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Kosovo](../kosovo-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Liechtenstein →](../liechtenstein-trivia/)
+

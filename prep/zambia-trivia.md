@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Zambia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Uganda](../uganda-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Zimbabwe →](../zimbabwe-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Zambia for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Zambia (Wikipedia)](https://en.wikipedia.org/wiki/Zambia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Uganda](../uganda-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Zimbabwe →](../zimbabwe-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Taiwan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Syria](../syria-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Tajikistan →](../tajikistan-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -39,3 +41,6 @@ summary: "Taiwan for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Taiwan (Wikipedia)](https://en.wikipedia.org/wiki/Taiwan): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Syria](../syria-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Tajikistan →](../tajikistan-trivia/)
+

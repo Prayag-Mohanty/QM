@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Montenegro for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Monaco](../monaco-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Netherlands →](../netherlands-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Montenegro for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [Montenegro (Wikipedia)](https://en.wikipedia.org/wiki/Montenegro): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Monaco](../monaco-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Netherlands →](../netherlands-trivia/)
+

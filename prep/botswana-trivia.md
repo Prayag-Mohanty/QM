@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Botswana for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Benin](../benin-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Burkina Faso →](../burkina-faso-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -46,3 +48,6 @@ summary: "Botswana for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Botswana (Wikipedia)](https://en.wikipedia.org/wiki/Botswana): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Benin](../benin-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Burkina Faso →](../burkina-faso-trivia/)
+

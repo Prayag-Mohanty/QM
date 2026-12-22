@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Moldova for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Malta](../malta-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Monaco →](../monaco-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -34,3 +36,6 @@ summary: "Moldova for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Moldova (Wikipedia)](https://en.wikipedia.org/wiki/Moldova): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Malta](../malta-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Monaco →](../monaco-trivia/)
+

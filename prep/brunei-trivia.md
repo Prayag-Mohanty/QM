@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Brunei for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Bhutan](../bhutan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Cambodia →](../cambodia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "Brunei for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Brunei (Wikipedia)](https://en.wikipedia.org/wiki/Brunei): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Bhutan](../bhutan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Cambodia →](../cambodia-trivia/)
+

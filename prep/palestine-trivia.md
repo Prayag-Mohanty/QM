@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Palestine for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Pakistan](../pakistan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Philippines →](../philippines-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Palestine for quizzers: deep-cut facts, landmarks, history, culture, f
 ## Sources
 
 - [Palestine (Wikipedia)](https://en.wikipedia.org/wiki/State_of_Palestine): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Pakistan](../pakistan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Philippines →](../philippines-trivia/)
+

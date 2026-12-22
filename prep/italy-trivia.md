@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Italy for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Ireland](../ireland-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Kosovo →](../kosovo-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -58,3 +60,6 @@ summary: "Italy for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [Italy (Wikipedia)](https://en.wikipedia.org/wiki/Italy): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Ireland](../ireland-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Kosovo →](../kosovo-trivia/)
+

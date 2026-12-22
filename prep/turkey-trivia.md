@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Turkey for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Thailand](../thailand-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Turkmenistan →](../turkmenistan-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -47,3 +49,6 @@ summary: "Turkey for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Turkey (Wikipedia)](https://en.wikipedia.org/wiki/Turkey): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Thailand](../thailand-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Turkmenistan →](../turkmenistan-trivia/)
+

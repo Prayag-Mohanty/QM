@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Poland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Norway](../norway-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Portugal →](../portugal-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -49,3 +51,6 @@ summary: "Poland for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Poland (Wikipedia)](https://en.wikipedia.org/wiki/Poland): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Norway](../norway-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Portugal →](../portugal-trivia/)
+

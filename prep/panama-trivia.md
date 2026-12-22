@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Panama for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Nicaragua](../nicaragua-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Kitts and Nevis →](../saint-kitts-and-nevis-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "Panama for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Panama (Wikipedia)](https://en.wikipedia.org/wiki/Panama): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Nicaragua](../nicaragua-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Kitts and Nevis →](../saint-kitts-and-nevis-trivia/)
+

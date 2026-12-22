@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "San Marino for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Russia](../russia-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Serbia →](../serbia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "San Marino for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [San Marino (Wikipedia)](https://en.wikipedia.org/wiki/San_Marino): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Russia](../russia-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Serbia →](../serbia-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Guinea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Ghana](../ghana-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Guinea-Bissau →](../guinea-bissau-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Guinea for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Guinea (Wikipedia)](https://en.wikipedia.org/wiki/Guinea): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Ghana](../ghana-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Guinea-Bissau →](../guinea-bissau-trivia/)
+

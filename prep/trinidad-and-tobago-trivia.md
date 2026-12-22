@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Trinidad and Tobago for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Saint Vincent and the Grenadines](../saint-vincent-and-the-grenadines-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [United States →](../united-states-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Trinidad and Tobago for quizzers: deep-cut facts, landmarks, history, 
 ## Sources
 
 - [Trinidad and Tobago (Wikipedia)](https://en.wikipedia.org/wiki/Trinidad_and_Tobago): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Saint Vincent and the Grenadines](../saint-vincent-and-the-grenadines-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [United States →](../united-states-trivia/)
+

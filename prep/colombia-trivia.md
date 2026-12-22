@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Colombia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Chile](../chile-trivia/) · [All of South America](../countries-of-the-world/#south-america-12) · [Ecuador →](../ecuador-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -45,3 +47,6 @@ summary: "Colombia for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Colombia (Wikipedia)](https://en.wikipedia.org/wiki/Colombia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Chile](../chile-trivia/) · [All of South America](../countries-of-the-world/#south-america-12) · [Ecuador →](../ecuador-trivia/)
+

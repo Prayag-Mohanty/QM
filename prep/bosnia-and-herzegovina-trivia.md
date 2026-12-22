@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Bosnia and Herzegovina for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Belgium](../belgium-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Bulgaria →](../bulgaria-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Bosnia and Herzegovina for quizzers: deep-cut facts, landmarks, histor
 ## Sources
 
 - [Bosnia and Herzegovina (Wikipedia)](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Belgium](../belgium-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Bulgaria →](../bulgaria-trivia/)
+

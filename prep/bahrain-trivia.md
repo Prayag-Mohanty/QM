@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Bahrain for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Azerbaijan](../azerbaijan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Bangladesh →](../bangladesh-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Bahrain for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Bahrain (Wikipedia)](https://en.wikipedia.org/wiki/Bahrain): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Azerbaijan](../azerbaijan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Bangladesh →](../bangladesh-trivia/)
+

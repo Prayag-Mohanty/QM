@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Nicaragua for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Mexico](../mexico-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Panama →](../panama-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Nicaragua for quizzers: deep-cut facts, landmarks, history, culture, f
 ## Sources
 
 - [Nicaragua (Wikipedia)](https://en.wikipedia.org/wiki/Nicaragua): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Mexico](../mexico-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Panama →](../panama-trivia/)
+

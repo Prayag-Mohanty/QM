@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Tanzania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← São Tomé and Príncipe](../sao-tome-and-principe-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [The Gambia →](../the-gambia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -47,3 +49,6 @@ summary: "Tanzania for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Tanzania (Wikipedia)](https://en.wikipedia.org/wiki/Tanzania): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← São Tomé and Príncipe](../sao-tome-and-principe-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [The Gambia →](../the-gambia-trivia/)
+

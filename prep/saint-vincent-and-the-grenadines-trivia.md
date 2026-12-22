@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Saint Vincent and the Grenadines for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Saint Lucia](../saint-lucia-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Trinidad and Tobago →](../trinidad-and-tobago-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Saint Vincent and the Grenadines for quizzers: deep-cut facts, landmar
 ## Sources
 
 - [Saint Vincent and the Grenadines (Wikipedia)](https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Saint Lucia](../saint-lucia-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Trinidad and Tobago →](../trinidad-and-tobago-trivia/)
+

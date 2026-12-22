@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Ghana for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Gabon](../gabon-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Guinea →](../guinea-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -50,3 +52,6 @@ summary: "Ghana for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [Ghana (Wikipedia)](https://en.wikipedia.org/wiki/Ghana): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Gabon](../gabon-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Guinea →](../guinea-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "East Timor (Timor-Leste) for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Cyprus](../cyprus-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Georgia →](../georgia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -31,3 +33,6 @@ summary: "East Timor (Timor-Leste) for quizzers: deep-cut facts, landmarks, hist
 ## Sources
 
 - [East Timor (Timor-Leste) (Wikipedia)](https://en.wikipedia.org/wiki/East_Timor): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Cyprus](../cyprus-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Georgia →](../georgia-trivia/)
+

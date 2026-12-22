@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "India for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Georgia](../georgia-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Indonesia →](../indonesia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "India for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [India (Wikipedia)](https://en.wikipedia.org/wiki/India): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Georgia](../georgia-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Indonesia →](../indonesia-trivia/)
+

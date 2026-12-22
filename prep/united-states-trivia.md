@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "United States for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Trinidad and Tobago](../trinidad-and-tobago-trivia/) · [All of North America](../countries-of-the-world/#north-america-23)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -61,3 +63,6 @@ summary: "United States for quizzers: deep-cut facts, landmarks, history, cultur
 ## Sources
 
 - [United States (Wikipedia)](https://en.wikipedia.org/wiki/United_States): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Trinidad and Tobago](../trinidad-and-tobago-trivia/) · [All of North America](../countries-of-the-world/#north-america-23)
+

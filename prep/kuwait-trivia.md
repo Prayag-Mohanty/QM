@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Kuwait for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Kazakhstan](../kazakhstan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Kyrgyzstan →](../kyrgyzstan-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Kuwait for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Kuwait (Wikipedia)](https://en.wikipedia.org/wiki/Kuwait): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Kazakhstan](../kazakhstan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Kyrgyzstan →](../kyrgyzstan-trivia/)
+

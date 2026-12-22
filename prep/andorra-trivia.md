@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Andorra for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Albania](../albania-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Austria →](../austria-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "Andorra for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Andorra (Wikipedia)](https://en.wikipedia.org/wiki/Andorra): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Albania](../albania-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Austria →](../austria-trivia/)
+

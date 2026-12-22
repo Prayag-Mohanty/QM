@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Belize](../belize-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Costa Rica →](../costa-rica-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -57,3 +59,6 @@ summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Canada (Wikipedia)](https://en.wikipedia.org/wiki/Canada): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Belize](../belize-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Costa Rica →](../costa-rica-trivia/)
+

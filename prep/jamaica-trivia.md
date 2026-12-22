@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Jamaica for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Honduras](../honduras-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Mexico →](../mexico-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -43,3 +45,6 @@ summary: "Jamaica for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Jamaica (Wikipedia)](https://en.wikipedia.org/wiki/Jamaica): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Honduras](../honduras-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Mexico →](../mexico-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Honduras for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Haiti](../haiti-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Jamaica →](../jamaica-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -40,3 +42,6 @@ summary: "Honduras for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Honduras (Wikipedia)](https://en.wikipedia.org/wiki/Honduras): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Haiti](../haiti-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Jamaica →](../jamaica-trivia/)
+

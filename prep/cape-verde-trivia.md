@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Cape Verde for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Cameroon](../cameroon-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Central African Republic →](../central-african-republic-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Cape Verde for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [Cape Verde (Wikipedia)](https://en.wikipedia.org/wiki/Cape_Verde): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Cameroon](../cameroon-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Central African Republic →](../central-african-republic-trivia/)
+

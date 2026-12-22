@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Slovenia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Slovakia](../slovakia-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Spain →](../spain-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Slovenia for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Slovenia (Wikipedia)](https://en.wikipedia.org/wiki/Slovenia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Slovakia](../slovakia-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Spain →](../spain-trivia/)
+

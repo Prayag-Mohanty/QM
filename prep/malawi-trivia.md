@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Malawi for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Madagascar](../madagascar-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Mali →](../mali-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Malawi for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Malawi (Wikipedia)](https://en.wikipedia.org/wiki/Malawi): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Madagascar](../madagascar-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Mali →](../mali-trivia/)
+

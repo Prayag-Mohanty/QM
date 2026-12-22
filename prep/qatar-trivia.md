@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Qatar for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Philippines](../philippines-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Saudi Arabia →](../saudi-arabia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Qatar for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [Qatar (Wikipedia)](https://en.wikipedia.org/wiki/Qatar): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Philippines](../philippines-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Saudi Arabia →](../saudi-arabia-trivia/)
+

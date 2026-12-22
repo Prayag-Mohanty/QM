@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Namibia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Mozambique](../mozambique-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Niger →](../niger-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -43,3 +45,6 @@ summary: "Namibia for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Namibia (Wikipedia)](https://en.wikipedia.org/wiki/Namibia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Mozambique](../mozambique-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Niger →](../niger-trivia/)
+

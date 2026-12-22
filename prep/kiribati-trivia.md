@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Kiribati for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Fiji](../fiji-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Marshall Islands →](../marshall-islands-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -35,3 +37,6 @@ summary: "Kiribati for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Kiribati (Wikipedia)](https://en.wikipedia.org/wiki/Kiribati): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Fiji](../fiji-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Marshall Islands →](../marshall-islands-trivia/)
+

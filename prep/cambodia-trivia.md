@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Cambodia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Brunei](../brunei-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [China →](../china-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -45,3 +47,6 @@ summary: "Cambodia for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Cambodia (Wikipedia)](https://en.wikipedia.org/wiki/Cambodia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Brunei](../brunei-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [China →](../china-trivia/)
+

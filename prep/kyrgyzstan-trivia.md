@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Kyrgyzstan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Kuwait](../kuwait-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Laos →](../laos-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Kyrgyzstan for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [Kyrgyzstan (Wikipedia)](https://en.wikipedia.org/wiki/Kyrgyzstan): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Kuwait](../kuwait-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Laos →](../laos-trivia/)
+

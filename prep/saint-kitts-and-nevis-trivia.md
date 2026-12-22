@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Saint Kitts and Nevis for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Panama](../panama-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Lucia →](../saint-lucia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Saint Kitts and Nevis for quizzers: deep-cut facts, landmarks, history
 ## Sources
 
 - [Saint Kitts and Nevis (Wikipedia)](https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Panama](../panama-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Lucia →](../saint-lucia-trivia/)
+

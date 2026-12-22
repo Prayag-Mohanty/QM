@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Comoros for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Chad](../chad-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Democratic Republic of the Congo →](../democratic-republic-of-the-congo-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -34,3 +36,6 @@ summary: "Comoros for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Comoros (Wikipedia)](https://en.wikipedia.org/wiki/Comoros): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Chad](../chad-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Democratic Republic of the Congo →](../democratic-republic-of-the-congo-trivia/)
+

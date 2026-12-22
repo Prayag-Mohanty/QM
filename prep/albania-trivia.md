@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Albania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[All of Europe](../countries-of-the-world/#europe-45) · [Andorra →](../andorra-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -43,3 +45,6 @@ summary: "Albania for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Albania (Wikipedia)](https://en.wikipedia.org/wiki/Albania): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[All of Europe](../countries-of-the-world/#europe-45) · [Andorra →](../andorra-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Tajikistan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Taiwan](../taiwan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Thailand →](../thailand-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -39,3 +41,6 @@ summary: "Tajikistan for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [Tajikistan (Wikipedia)](https://en.wikipedia.org/wiki/Tajikistan): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Taiwan](../taiwan-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [Thailand →](../thailand-trivia/)
+

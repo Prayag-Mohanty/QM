@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Saint Lucia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Saint Kitts and Nevis](../saint-kitts-and-nevis-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Vincent and the Grenadines →](../saint-vincent-and-the-grenadines-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Saint Lucia for quizzers: deep-cut facts, landmarks, history, culture,
 ## Sources
 
 - [Saint Lucia (Wikipedia)](https://en.wikipedia.org/wiki/Saint_Lucia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Saint Kitts and Nevis](../saint-kitts-and-nevis-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Saint Vincent and the Grenadines →](../saint-vincent-and-the-grenadines-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Micronesia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Marshall Islands](../marshall-islands-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Nauru →](../nauru-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -33,3 +35,6 @@ summary: "Micronesia for quizzers: deep-cut facts, landmarks, history, culture, 
 ## Sources
 
 - [Micronesia (Wikipedia)](https://en.wikipedia.org/wiki/Federated_States_of_Micronesia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Marshall Islands](../marshall-islands-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Nauru →](../nauru-trivia/)
+

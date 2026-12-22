@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Dominica for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Cuba](../cuba-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Dominican Republic →](../dominican-republic-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Dominica for quizzers: deep-cut facts, landmarks, history, culture, fo
 ## Sources
 
 - [Dominica (Wikipedia)](https://en.wikipedia.org/wiki/Dominica): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Cuba](../cuba-trivia/) · [All of North America](../countries-of-the-world/#north-america-23) · [Dominican Republic →](../dominican-republic-trivia/)
+

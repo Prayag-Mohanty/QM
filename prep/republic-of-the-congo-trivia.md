@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Republic of the Congo for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Nigeria](../nigeria-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Rwanda →](../rwanda-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Republic of the Congo for quizzers: deep-cut facts, landmarks, history
 ## Sources
 
 - [Republic of the Congo (Wikipedia)](https://en.wikipedia.org/wiki/Republic_of_the_Congo): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Nigeria](../nigeria-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Rwanda →](../rwanda-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Sierra Leone for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Seychelles](../seychelles-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Somalia →](../somalia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Sierra Leone for quizzers: deep-cut facts, landmarks, history, culture
 ## Sources
 
 - [Sierra Leone (Wikipedia)](https://en.wikipedia.org/wiki/Sierra_Leone): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Seychelles](../seychelles-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Somalia →](../somalia-trivia/)
+

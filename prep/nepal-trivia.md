@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Nepal for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Myanmar](../myanmar-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [North Korea →](../north-korea-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -43,3 +45,6 @@ summary: "Nepal for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [Nepal (Wikipedia)](https://en.wikipedia.org/wiki/Nepal): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Myanmar](../myanmar-trivia/) · [All of Asia](../countries-of-the-world/#asia-49) · [North Korea →](../north-korea-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Afghanistan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[All of Asia](../countries-of-the-world/#asia-49) · [Armenia →](../armenia-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -47,3 +49,6 @@ summary: "Afghanistan for quizzers: deep-cut facts, landmarks, history, culture,
 ## Sources
 
 - [Afghanistan (Wikipedia)](https://en.wikipedia.org/wiki/Afghanistan): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[All of Asia](../countries-of-the-world/#asia-49) · [Armenia →](../armenia-trivia/)
+

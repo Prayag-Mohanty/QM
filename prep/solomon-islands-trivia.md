@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Solomon Islands for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Samoa](../samoa-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Tonga →](../tonga-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Solomon Islands for quizzers: deep-cut facts, landmarks, history, cult
 ## Sources
 
 - [Solomon Islands (Wikipedia)](https://en.wikipedia.org/wiki/Solomon_Islands): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Samoa](../samoa-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Tonga →](../tonga-trivia/)
+

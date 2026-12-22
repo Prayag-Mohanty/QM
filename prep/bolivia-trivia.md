@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Bolivia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Argentina](../argentina-trivia/) · [All of South America](../countries-of-the-world/#south-america-12) · [Brazil →](../brazil-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -38,3 +40,6 @@ summary: "Bolivia for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Bolivia (Wikipedia)](https://en.wikipedia.org/wiki/Bolivia): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Argentina](../argentina-trivia/) · [All of South America](../countries-of-the-world/#south-america-12) · [Brazil →](../brazil-trivia/)
+

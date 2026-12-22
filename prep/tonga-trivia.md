@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Tonga for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Solomon Islands](../solomon-islands-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Tuvalu →](../tuvalu-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "Tonga for quizzers: deep-cut facts, landmarks, history, culture, food,
 ## Sources
 
 - [Tonga (Wikipedia)](https://en.wikipedia.org/wiki/Tonga): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Solomon Islands](../solomon-islands-trivia/) · [All of Oceania](../countries-of-the-world/#oceania-14) · [Tuvalu →](../tuvalu-trivia/)
+

@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "São Tomé and Príncipe for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Sudan](../sudan-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Tanzania →](../tanzania-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -37,3 +39,6 @@ summary: "São Tomé and Príncipe for quizzers: deep-cut facts, landmarks, hist
 ## Sources
 
 - [São Tomé and Príncipe (Wikipedia)](https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Sudan](../sudan-trivia/) · [All of Africa](../countries-of-the-world/#africa-54) · [Tanzania →](../tanzania-trivia/)
+

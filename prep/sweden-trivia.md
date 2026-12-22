@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Sweden for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Spain](../spain-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Switzerland →](../switzerland-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -41,3 +43,6 @@ summary: "Sweden for quizzers: deep-cut facts, landmarks, history, culture, food
 ## Sources
 
 - [Sweden (Wikipedia)](https://en.wikipedia.org/wiki/Sweden): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Spain](../spain-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Switzerland →](../switzerland-trivia/)
+

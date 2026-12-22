@@ -7,7 +7,9 @@ updated: 2026-12-21
 summary: "Iceland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
-[← All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
+[← Hungary](../hungary-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Ireland →](../ireland-trivia/)
+
+[All countries](../countries-of-the-world/) · [World capitals](../world-capitals/) · [Flags and emblems](../world-flags-and-emblems/) · [Business fact file](../countries-business-fact-file/)
 
 ## At a glance
 
@@ -40,3 +42,6 @@ summary: "Iceland for quizzers: deep-cut facts, landmarks, history, culture, foo
 ## Sources
 
 - [Iceland (Wikipedia)](https://en.wikipedia.org/wiki/Iceland): the at-a-glance figures come from its infobox; other facts from Wikipedia articles on the places and people named.
+
+[← Hungary](../hungary-trivia/) · [All of Europe](../countries-of-the-world/#europe-45) · [Ireland →](../ireland-trivia/)
+
