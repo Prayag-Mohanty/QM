@@ -14,6 +14,7 @@ summary: "London 1908: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the IV Olympiad |
+| **Poster** | ![London 1908 poster](images/oly-poster-summer-1908.jpg){: .oly-img } |
 | **Host** | London, United Kingdom |
 | **Dates** | 27 April 1908 to 31 October 1908 |
 | **Opened by** | King Edward VII |

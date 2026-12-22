@@ -14,6 +14,7 @@ summary: "Amsterdam 1928: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the IX Olympiad |
+| **Poster** | ![Amsterdam 1928 poster](images/oly-poster-summer-1928.jpg){: .oly-img } |
 | **Host** | Amsterdam, Netherlands |
 | **Dates** | 28 July 1928 to 12 August 1928 |
 | **Opened by** | Prince Hendrik |

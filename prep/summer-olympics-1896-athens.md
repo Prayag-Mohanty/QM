@@ -14,6 +14,7 @@ summary: "Athens 1896: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the I Olympiad |
+| **Official report cover** | ![Athens 1896 official report cover](images/oly-poster-summer-1896.jpg){: .oly-img } |
 | **Host** | Athens, Greece |
 | **Dates** | 6 April 1896 (25 March on the Julian calendar) to 15 April 1896 |
 | **Opened by** | King George I |

@@ -14,6 +14,7 @@ summary: "Paris 1900: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the II Olympiad |
+| **Poster** | ![Paris 1900 poster](images/oly-poster-summer-1900.jpg){: .oly-img } |
 | **Host** | Paris, France |
 | **Dates** | 14 May 1900 to 28 October 1900 |
 | **Main stadium** | Vélodrome de Vincennes |

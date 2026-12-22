@@ -14,6 +14,7 @@ summary: "Los Angeles 1932: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the X Olympiad |
+| **Emblem** | ![Los Angeles 1932 emblem](images/oly-logo-summer-1932.png){: .oly-img } |
 | **Host** | Los Angeles, United States |
 | **Dates** | 30 July 1932 to 14 August 1932 |
 | **Opened by** | Vice President Charles Curtis |

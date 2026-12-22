@@ -14,6 +14,7 @@ summary: "Paris 1924: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the VIII Olympiad |
+| **Emblem** | ![Paris 1924 emblem](images/oly-logo-summer-1924.png){: .oly-img } |
 | **Host** | Paris, France |
 | **Dates** | 5 July 1924 to 27 July 1924 |
 | **Opened by** | President Gaston Doumergue |

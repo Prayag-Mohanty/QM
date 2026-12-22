@@ -14,6 +14,7 @@ summary: "Berlin 1936: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XI Olympiad |
+| **Emblem** | ![Berlin 1936 emblem](images/oly-logo-summer-1936.png){: .oly-img } |
 | **Host** | Berlin, Germany |
 | **Dates** | 1 August 1936 to 16 August 1936 |
 | **Opened by** | Chancellor Adolf Hitler |

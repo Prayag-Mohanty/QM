@@ -14,6 +14,7 @@ summary: "London 1948: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XIV Olympiad |
+| **Emblem** | ![London 1948 emblem](images/oly-logo-summer-1948.png){: .oly-img } |
 | **Host** | London, United Kingdom |
 | **Dates** | 29 July 1948 to 14 August 1948 |
 | **Opened by** | King George VI |

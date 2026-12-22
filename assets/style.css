@@ -625,6 +625,7 @@ body.embed .stage { flex: 1; width: 100%; max-height: calc(100vh - 55px); }
 .prep-prose img.flag-thumb.flag-extra { margin-top: 8px; }
 .prep-prose img.logo-thumb { height: 44px; width: auto; max-width: 150px; object-fit: contain; display: block; margin: 0 0 6px; padding: 3px; background: #fff; border-radius: 4px; }
 .prep-prose img.chart-thumb { width: 180px; max-width: none; height: auto; display: block; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.prep-prose img.oly-img { max-height: 150px; max-width: 170px; width: auto; height: auto; display: block; object-fit: contain; margin: 2px 0 8px; padding: 4px; background: #fff; border-radius: 6px; }
 .table-wrap:has(img.chart-thumb) td:first-child { width: 1%; }
 .table-wrap:has(img.chart-thumb) td:last-child { min-width: 240px; }
 .table-wrap:has(img.flag-thumb) td:first-child { min-width: 0; width: 1%; }

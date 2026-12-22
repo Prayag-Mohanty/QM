@@ -14,6 +14,7 @@ summary: "Stockholm 1912: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the V Olympiad |
+| **Poster** | ![Stockholm 1912 poster](images/oly-poster-summer-1912.jpg){: .oly-img } |
 | **Host** | Stockholm, Sweden |
 | **Dates** | 6 July 1912 to 22 July 1912 |
 | **Opened by** | King Gustaf V |

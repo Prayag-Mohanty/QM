@@ -14,6 +14,7 @@ summary: "St. Louis 1904: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the III Olympiad |
+| **Poster** | ![St. Louis 1904 poster](images/oly-poster-summer-1904.jpg){: .oly-img } |
 | **Host** | St. Louis, United States |
 | **Dates** | 1 July 1904 to 23 November 1904 |
 | **Opened by** | David R. Francis |

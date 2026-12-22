@@ -14,6 +14,7 @@ summary: "Antwerp 1920: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the VII Olympiad |
+| **Poster** | ![Antwerp 1920 poster](images/oly-poster-summer-1920.jpg){: .oly-img } |
 | **Host** | Antwerp, Belgium |
 | **Dates** | 14 August 1920 to 12 September 1920 |
 | **Opened by** | King Albert I |
