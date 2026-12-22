@@ -36,7 +36,8 @@ Not a list of languages, just the facts that make good questions.
 
 | English word | From |
 | --- | --- |
-| **Shampoo** | Hindi *chāmpo*, "press, massage"; popularised in Brighton by **Sake Dean Mahomed**, who also opened Britain's first Indian restaurant (1810). |
+| **Shampoo** | Hindi *chāmpo*, "press, massage"; popularised in Brighton by **Sake Dean Mahomed**, who also opened Britain's first Indian restaurant, the **Hindoostane Coffee House** in London (1810). |
+| **Mulligatawny** | Tamil *milagu-tanni*, "pepper water", a thin rasam that British cooks in Madras turned into a thick soup. It was on the menu of Dean Mahomed's Hindoostane Coffee House and helped make it famous in Britain, though he did not invent it. |
 | **Pyjamas**, **bungalow**, **dungarees**, **khaki**, **jodhpurs**, **cot**, **chintz**, **calico** | Persian/Hindi; Bengali *bangla*; *Dongri* (Mumbai) cloth; "dust-coloured"; Jodhpur; *khat*; *chint*; **Calicut**. |
 | **Juggernaut** | **Jagannath** of Puri and its huge chariots. |
 | **Thug** | The *thuggee* gangs. |
