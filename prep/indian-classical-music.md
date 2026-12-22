@@ -95,6 +95,10 @@ Indian classical music has two great systems: **Hindustani** in the north and **
 | **Jal tarang** | Porcelain bowls with water | Pitched by the water level. |
 | **Harmonium** | Reed organ | Brought by Europeans; **All India Radio** banned it from 1940 to 1971 as un-Indian, at the urging of **John Foulds** and others. |
 | **Violin** | Bowed | Carnatic since the 19th century; played sitting with the scroll on the foot. **L. Subramaniam**, **N. Rajam** (Hindustani). |
+| **Mandolin** | Plucked, electric | Made a Carnatic instrument by **U. Srinivas** ("Mandolin Srinivas"), who rebuilt it with single strings to bend notes for *gamakas*.\* His younger brother **U. Rajesh** plays it too. |
+| **Saxophone** | Wind | **Kadri Gopalnath** (1949–2019) played Carnatic on the alto sax; his sax is all over A. R. Rahman's score for *Duet* (1994). |
+| **Clarinet** | Wind | **A. K. C. Natarajan** brought it to Carnatic concerts. |
+| **Mohan veena** | Slide guitar, modified | **Vishwa Mohan Bhatt** invented it; won a **Grammy** (1994) for *A Meeting by the River* with **Ry Cooder**. |
 
 ### Famous ragas
 
@@ -143,6 +147,7 @@ Indian classical music has two great systems: **Hindustani** in the north and **
 
 ## Stories and gotchas
 
+- **Mandolin U. Srinivas** (1969–2014), from **Palakollu**, Andhra Pradesh, picked up his father's mandolin as a child and debuted at the **Tyagaraja Aradhana at Gudivada in 1978, aged 9**. He took a Western folk instrument into the Carnatic mainstream, got the **Padma Shri in 1998** (about 29 years old) and the Sangeet Natak Akademi Award in 2009. He played with **John McLaughlin** in **Remember Shakti**, with **Michael Brook** on *Dream* (1995) and with **Michael Nyman** on *Sangam* (2003). He died in Chennai on 19 September 2014, aged 45, after liver complications.
 - **"Raghupati Raghava Raja Ram"** was popularised by Gandhi but set to music by **Vishnu Digambar Paluskar**.
 - **Jagjit Singh** and **Chitra Singh** brought the ghazal to the masses; the first Indian digital recording was their *Beyond Time* (1987).
 - The **Dagar Brothers** kept dhrupad alive through 20 generations of one family.
