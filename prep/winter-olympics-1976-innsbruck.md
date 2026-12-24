@@ -14,6 +14,7 @@ summary: "Innsbruck 1976: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | XII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1976_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Innsbruck 1976 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Innsbruck, Austria |
 | **Dates** | 4 February 1976 to 15 February 1976 |
 | **Opened by** | President Rudolf Kirchschläger |
@@ -23,7 +24,7 @@ summary: "Innsbruck 1976: facts at a glance, the big stories, little-known trivi
 | **Athletes** | 1,129 (898 men, 231 women) |
 | **Events** | 37 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (13 gold, 6 silver, 8 bronze); 2. East Germany (7 gold, 5 silver, 7 bronze); 3. United States (3 gold, 3 silver, 4 bronze) |
-| **Mascot** | **Schneemandl**, a snowman in a Tyrolean hat. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Schneemann.png?width=250" data-alt="" alt="Innsbruck 1976 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Schneemandl**, a snowman in a Tyrolean hat. |
 
 ## The big stories
 

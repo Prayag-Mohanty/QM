@@ -14,6 +14,7 @@ summary: "Helsinki 1952: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XV Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1952_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Helsinki 1952 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Helsinki, Finland |
 | **Dates** | 19 July 1952 to 3 August 1952 |
 | **Opened by** | President Juho Kusti Paasikivi |

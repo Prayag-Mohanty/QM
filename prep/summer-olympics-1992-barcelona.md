@@ -14,6 +14,7 @@ summary: "Barcelona 1992: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXV Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1992_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Barcelona 1992 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Barcelona, Spain |
 | **Dates** | 25 July 1992 to 9 August 1992 |
 | **Opened by** | King Juan Carlos I |
@@ -24,7 +25,7 @@ summary: "Barcelona 1992: facts at a glance, the big stories, little-known trivi
 | **Athletes** | 9,356 (6,652 men, 2,704 women) |
 | **Events** | 257 in 25 sports (34 disciplines) |
 | **Top of the medal table** | 1. Unified Team (45 gold, 38 silver, 29 bronze); 2. United States (37 gold, 34 silver, 37 bronze); 3. Germany (33 gold, 21 silver, 28 bronze) |
-| **Mascot** | **Cobi**, a Catalan sheepdog drawn in a cubist style by **Javier Mariscal**. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Cobi.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Cobi.png?width=250 https://en.wikipedia.org/wiki/Special:FilePath/Cobi_mascot.png?width=250" alt="Barcelona 1992 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Cobi**, a Catalan sheepdog drawn in a cubist style by **Javier Mariscal**. |
 
 ## The big stories
 

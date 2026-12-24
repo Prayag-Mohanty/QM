@@ -14,6 +14,7 @@ summary: "Turin 2006: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | XX Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Torino_2006_logo.svg?width=250" data-alt="" alt="Turin 2006 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Turin, Italy |
 | **Dates** | 10 February 2006 to 26 February 2006 |
 | **Opened by** | President Carlo Azeglio Ciampi |
@@ -24,7 +25,7 @@ summary: "Turin 2006: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 2,563 (1,608 men and 955 women) |
 | **Events** | 84 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Germany (11 gold, 12 silver, 6 bronze); 2. United States (9 gold, 9 silver, 7 bronze); 3. Austria (9 gold, 7 silver, 7 bronze) |
-| **Mascot** | **Neve** (a snowball) and **Gliz** (an ice cube). |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Torino_Olympic_Mascots.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Gliz_and_Neve_%28102298258%29.jpg?width=250" alt="Turin 2006 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Neve** (a snowball) and **Gliz** (an ice cube). |
 
 ## The big stories
 

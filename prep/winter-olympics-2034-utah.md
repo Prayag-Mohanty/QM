@@ -14,6 +14,7 @@ summary: "Utah 2034: facts at a glance, the big stories, little-known trivia."
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXVII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Utah_2034_Logo.svg?width=250" data-alt="" alt="Utah 2034 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Utah, United States |
 | **Dates** | 10 February 2034 to 26 February 2034 |
 | **Main stadium** | Rice–Eccles Stadium |

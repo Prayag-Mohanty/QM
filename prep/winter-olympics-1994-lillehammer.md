@@ -14,6 +14,7 @@ summary: "Lillehammer 1994: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | XVII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1994_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Lillehammer 1994 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Lillehammer, Norway |
 | **Dates** | 12 February 1994 to 27 February 1994 |
 | **Opened by** | King Harald V |
@@ -24,7 +25,7 @@ summary: "Lillehammer 1994: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,738 (1,216 men, 522 women) |
 | **Events** | 61 in 6 sports (12 disciplines) |
 | **Top of the medal table** | 1. Russia (11 gold, 8 silver, 4 bronze); 2. Norway (10 gold, 11 silver, 5 bronze); 3. Germany (9 gold, 7 silver, 8 bronze) |
-| **Mascot** | **Håkon** and **Kristin**, two children in Viking-era clothes, the first **human** Olympic mascots, named after medieval royals. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/H%C3%A5kon_and_Kristin.png?width=250" data-alt="" alt="Lillehammer 1994 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Håkon** and **Kristin**, two children in Viking-era clothes, the first **human** Olympic mascots, named after medieval royals. |
 
 ## The big stories
 

@@ -14,6 +14,7 @@ summary: "Lake Placid 1932: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | III Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1932_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Lake Placid 1932 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Lake Placid, New York, United States |
 | **Dates** | 4 February 1932 to 13 February 1932 |
 | **Opened by** | Governor Franklin D. Roosevelt |

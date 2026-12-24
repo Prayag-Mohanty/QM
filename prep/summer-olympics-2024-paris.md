@@ -14,6 +14,7 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXXIII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2024_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Paris 2024 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Paris, France |
 | **Dates** | 26 July 2024 to 11 August 2024 |
 | **Opened by** | President Emmanuel Macron |
@@ -24,7 +25,7 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 10,714 |
 | **Events** | 329 in 32 sports (48 disciplines) |
 | **Top of the medal table** | 1. United States (40 gold, 44 silver, 42 bronze); 2. China (40 gold, 27 silver, 24 bronze); 3. Japan (20 gold, 12 silver, 13 bronze) |
-| **Mascot** | The **Phryges**, two red **Phrygian caps**, symbols of the French Revolution; the Paralympic Phryge has a prosthetic leg. The plush toys were mostly made in China, which caused a row. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Phryges.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Olympic_Phryge.svg?width=250 https://en.wikipedia.org/wiki/Special:FilePath/Paris_2024_mascots.svg?width=250" alt="Paris 2024 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">The **Phryges**, two red **Phrygian caps**, symbols of the French Revolution; the Paralympic Phryge has a prosthetic leg. The plush toys were mostly made in China, which caused a row. |
 
 ## The big stories
 

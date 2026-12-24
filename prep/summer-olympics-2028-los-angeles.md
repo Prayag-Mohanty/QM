@@ -14,6 +14,7 @@ summary: "Los Angeles 2028: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXXIV Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2028_Summer_Olympics_Logo.svg?width=250" data-alt="" alt="Los Angeles 2028 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Los Angeles, United States |
 | **Dates** | 14 July 2028 to 30 July 2028 |
 | **Motto** | Stars Align |

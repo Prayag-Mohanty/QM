@@ -14,6 +14,7 @@ summary: "Vancouver 2010: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXI Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2010_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Vancouver 2010 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Vancouver, Canada |
 | **Dates** | 12 February 2010 to 28 February 2010 |
 | **Opened by** | Governor General Michaëlle Jean |
@@ -24,7 +25,7 @@ summary: "Vancouver 2010: facts at a glance, the big stories, little-known trivi
 | **Athletes** | 2,619 (1,586 men, 1,033 women) |
 | **Events** | 86 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Canada (14 gold, 7 silver, 5 bronze); 2. Germany (10 gold, 13 silver, 7 bronze); 3. United States (9 gold, 15 silver, 13 bronze) |
-| **Mascot** | **Quatchi** (a sasquatch) and **Miga** (a sea bear, part orca and part Kermode bear), with the Paralympic **Sumi** and the sidekick **Mukmuk**, a marmot. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Miga_and_Quatchi.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Quatchi_and_Miga.png?width=250 https://en.wikipedia.org/wiki/Special:FilePath/Rogge_Miga_and_Quatchi.jpg?width=250" alt="Vancouver 2010 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Quatchi** (a sasquatch) and **Miga** (a sea bear, part orca and part Kermode bear), with the Paralympic **Sumi** and the sidekick **Mukmuk**, a marmot. |
 
 ## The big stories
 

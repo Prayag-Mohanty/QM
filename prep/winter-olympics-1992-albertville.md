@@ -14,6 +14,7 @@ summary: "Albertville 1992: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | XVI Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1992_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Albertville 1992 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Albertville, France |
 | **Dates** | 8 February 1992 to 23 February 1992 |
 | **Opened by** | President François Mitterrand |
@@ -24,7 +25,7 @@ summary: "Albertville 1992: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,802 (1,314 men, 488 women) |
 | **Events** | 57 in 6 sports (12 disciplines) |
 | **Top of the medal table** | 1. Germany (10 gold, 10 silver, 6 bronze); 2. Unified Team (9 gold, 6 silver, 8 bronze); 3. Norway (9 gold, 6 silver, 5 bronze) |
-| **Mascot** | **Magique**, a star-shaped imp in a cube. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Magique.png?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Magique.svg?width=250" alt="Albertville 1992 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Magique**, a star-shaped imp in a cube. |
 
 ## The big stories
 

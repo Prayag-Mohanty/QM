@@ -14,6 +14,7 @@ summary: "Montreal 1976: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXI Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1976_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Montreal 1976 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Montreal, Canada |
 | **Dates** | 17 July 1976 to 1 August 1976 |
 | **Opened by** | Queen Elizabeth II |
@@ -23,7 +24,7 @@ summary: "Montreal 1976: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 6,073 (4,813 men, 1,260 women) |
 | **Events** | 198 in 21 sports (27 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (49 gold, 41 silver, 35 bronze); 2. East Germany (40 gold, 25 silver, 25 bronze); 3. United States (34 gold, 35 silver, 25 bronze) |
-| **Mascot** | **Amik**, a beaver (*amik* means beaver in Algonquin). |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Amik.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Amik.png?width=250" alt="Montreal 1976 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Amik**, a beaver (*amik* means beaver in Algonquin). |
 
 ## The big stories
 

@@ -14,6 +14,7 @@ summary: "St. Moritz 1948: facts at a glance, the big stories, little-known triv
 | Item | Detail |
 | --- | --- |
 | **Official name** | V Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1948_Winter_Olympics_logo.png?width=250" data-alt="" alt="St. Moritz 1948 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | St. Moritz, Switzerland |
 | **Dates** | 30 January 1948 to 8 February 1948 |
 | **Opened by** | President Enrico Celio |

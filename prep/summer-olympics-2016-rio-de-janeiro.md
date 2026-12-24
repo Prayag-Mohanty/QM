@@ -14,6 +14,7 @@ summary: "Rio de Janeiro 2016: facts at a glance, the big stories, little-known 
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXXI Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2016_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Rio de Janeiro 2016 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Rio de Janeiro, Brazil |
 | **Dates** | 5 August 2016 to 21 August 2016 |
 | **Opened by** | Acting president Michel Temer |
@@ -24,7 +25,7 @@ summary: "Rio de Janeiro 2016: facts at a glance, the big stories, little-known 
 | **Athletes** | 11,180 (6,146 men, 5,034 women) |
 | **Events** | 306 in 28 sports (42 disciplines) |
 | **Top of the medal table** | 1. United States (46 gold, 37 silver, 38 bronze); 2. Great Britain (27 gold, 23 silver, 17 bronze); 3. China (26 gold, 18 silver, 26 bronze) |
-| **Mascot** | **Vinicius**, a mix of Brazilian animals named after poet **Vinicius de Moraes** ("The Girl from Ipanema"); the Paralympic mascot **Tom** was named after **Tom Jobim**. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Vinicius_and_Tom.svg?width=250" data-alt="" alt="Rio de Janeiro 2016 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Vinicius**, a mix of Brazilian animals named after poet **Vinicius de Moraes** ("The Girl from Ipanema"); the Paralympic mascot **Tom** was named after **Tom Jobim**. |
 
 ## The big stories
 

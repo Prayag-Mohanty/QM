@@ -14,6 +14,7 @@ summary: "Milan–Cortina 2026: facts at a glance, the big stories, little-known
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXV Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2026_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Milan–Cortina 2026 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Milan and Cortina d'Ampezzo, Italy |
 | **Dates** | 6 February 2026 to 22 February 2026 |
 | **Opened by** | President Sergio Mattarella |
@@ -24,7 +25,7 @@ summary: "Milan–Cortina 2026: facts at a glance, the big stories, little-known
 | **Athletes** | 2,884 (1,535 men, 1,349 women) |
 | **Events** | 116 in 8 sports (16 disciplines) |
 | **Top of the medal table** | 1. Norway (18 gold, 12 silver, 11 bronze); 2. United States (12 gold, 12 silver, 9 bronze); 3. Netherlands (10 gold, 7 silver, 3 bronze) |
-| **Mascot** | **Tina** (Olympic) and **Milo** (Paralympic), stoat siblings designed by pupils of a school in **Taverna**, Calabria. Milo was born without a paw and uses his tail. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tina_and_Milo.jpg?width=250" data-alt="" alt="Milan–Cortina 2026 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Tina** (Olympic) and **Milo** (Paralympic), stoat siblings designed by pupils of a school in **Taverna**, Calabria. Milo was born without a paw and uses his tail. |
 
 ## The big stories
 

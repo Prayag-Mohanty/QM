@@ -14,6 +14,7 @@ summary: "Tokyo 2020: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXXII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2020_Summer_Olympics_logo_new.svg?width=250" data-alt="" alt="Tokyo 2020 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Tokyo, Japan |
 | **Dates** | 23 July 2021 to 8 August 2021 |
 | **Opened by** | Emperor Naruhito |
@@ -24,7 +25,7 @@ summary: "Tokyo 2020: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 11,319 (5,910 men, 5,409 women) |
 | **Events** | 339 in 33 sports (51 disciplines) |
 | **Top of the medal table** | 1. United States (39 gold, 41 silver, 33 bronze); 2. China (38 gold, 32 silver, 19 bronze); 3. Japan (27 gold, 14 silver, 17 bronze) |
-| **Mascot** | **Miraitowa**, a blue-checked robot (from *mirai*, future, and *towa*, eternity), chosen by schoolchildren's votes; the Paralympic mascot was **Someity**. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tokyo_2020_mascots.svg?width=250" data-alt="" alt="Tokyo 2020 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Miraitowa**, a blue-checked robot (from *mirai*, future, and *towa*, eternity), chosen by schoolchildren's votes; the Paralympic mascot was **Someity**. |
 
 ## The big stories
 

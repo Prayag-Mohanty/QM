@@ -14,6 +14,7 @@ summary: "Los Angeles 1984: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXIII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1984_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Los Angeles 1984 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Los Angeles, United States |
 | **Dates** | 28 July 1984 to 12 August 1984 |
 | **Opened by** | President Ronald Reagan |
@@ -24,7 +25,7 @@ summary: "Los Angeles 1984: facts at a glance, the big stories, little-known tri
 | **Athletes** | 6,800 (5,231 men, 1,569 women) |
 | **Events** | 221 in 21 sports (29 disciplines) |
 | **Top of the medal table** | 1. United States (83 gold, 61 silver, 30 bronze); 2. Romania (20 gold, 16 silver, 17 bronze); 3. West Germany (17 gold, 19 silver, 23 bronze) |
-| **Mascot** | **Sam the Olympic Eagle**, a bald eagle in a stars-and-stripes hat, designed by Disney artist **Bob Moore**. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/SamOlyEagle1.png?width=250" data-alt="" alt="Los Angeles 1984 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Sam the Olympic Eagle**, a bald eagle in a stars-and-stripes hat, designed by Disney artist **Bob Moore**. |
 
 ## The big stories
 

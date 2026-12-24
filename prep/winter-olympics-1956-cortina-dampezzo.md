@@ -14,6 +14,7 @@ summary: "Cortina d'Ampezzo 1956: facts at a glance, the big stories, little-kno
 | Item | Detail |
 | --- | --- |
 | **Official name** | VII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1956_Winter_Olympics_logo.png?width=250" data-alt="" alt="Cortina d'Ampezzo 1956 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Cortina d'Ampezzo, Italy |
 | **Dates** | 26 January 1956 to 5 February 1956 |
 | **Opened by** | President Giovanni Gronchi |

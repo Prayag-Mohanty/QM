@@ -24,7 +24,7 @@ summary: "Los Angeles 1932: facts at a glance, the big stories, little-known tri
 | **Athletes** | 1,332 (1,206 men, 126 women) |
 | **Events** | 117 in 14 sports (20 disciplines) |
 | **Top of the medal table** | 1. United States (44 gold, 36 silver, 30 bronze); 2. Italy (12 gold, 12 silver, 12 bronze); 3. France (11 gold, 5 silver, 4 bronze) |
-| **Mascot** | None official. **Smoky**, a real dog living in the Olympic Village, is often called the first (unofficial) mascot: the only live animal mascot. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Smoky_1932_Olympic_Village_Mascot.webp?width=250" data-alt="" alt="Los Angeles 1932 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">None official. **Smoky**, a real dog living in the Olympic Village, is often called the first (unofficial) mascot: the only live animal mascot. |
 
 ## The big stories
 

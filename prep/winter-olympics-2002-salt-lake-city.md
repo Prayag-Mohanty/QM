@@ -14,6 +14,7 @@ summary: "Salt Lake City 2002: facts at a glance, the big stories, little-known 
 | Item | Detail |
 | --- | --- |
 | **Official name** | XIX Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2002_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Salt Lake City 2002 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Salt Lake City, United States |
 | **Dates** | 8 February 2002 to 24 February 2002 |
 | **Opened by** | President George W. Bush |
@@ -24,7 +25,7 @@ summary: "Salt Lake City 2002: facts at a glance, the big stories, little-known 
 | **Athletes** | 2,409 (1,523 men, 886 women) |
 | **Events** | 78 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (13 gold, 5 silver, 7 bronze); 2. Germany (12 gold, 16 silver, 8 bronze); 3. United States (10 gold, 13 silver, 11 bronze) |
-| **Mascot** | **Powder** (snowshoe hare), **Copper** (coyote) and **Coal** (black bear), based on Native American legends. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Salt_Lake_2002_Olympic_Mascots.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/2002_Winter_Olympics_mascots.jpg?width=250" alt="Salt Lake City 2002 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Powder** (snowshoe hare), **Copper** (coyote) and **Coal** (black bear), based on Native American legends. |
 
 ## The big stories
 

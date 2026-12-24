@@ -14,6 +14,7 @@ summary: "Innsbruck 1964: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | IX Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1964_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Innsbruck 1964 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Innsbruck, Austria |
 | **Dates** | 29 January 1964 to 9 February 1964 |
 | **Opened by** | President Adolf Schärf |

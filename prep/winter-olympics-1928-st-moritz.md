@@ -14,6 +14,7 @@ summary: "St. Moritz 1928: facts at a glance, the big stories, little-known triv
 | Item | Detail |
 | --- | --- |
 | **Official name** | II Olympic Winter Games |
+| **Poster** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1928_Winter_Olympics_poster.jpg?width=250" data-alt="" alt="St. Moritz 1928 poster" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | St. Moritz, Switzerland |
 | **Dates** | 11 February 1928 to 19 February 1928 |
 | **Opened by** | President Edmund Schulthess |

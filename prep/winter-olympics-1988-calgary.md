@@ -14,6 +14,7 @@ summary: "Calgary 1988: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | XV Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1988_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Calgary 1988 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Calgary, Alberta, Canada |
 | **Dates** | 13 February 1988 to 28 February 1988 |
 | **Opened by** | Governor General Jeanne Sauvé |
@@ -24,7 +25,7 @@ summary: "Calgary 1988: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 1,426 (1,111 men, 315 women) |
 | **Events** | 46 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (11 gold, 9 silver, 9 bronze); 2. East Germany (9 gold, 10 silver, 6 bronze); 3. Switzerland (5 gold, 5 silver, 5 bronze) |
-| **Mascot** | **Hidy and Howdy**, two polar bears in cowboy hats, reflecting Western Canadian hospitality. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Hidy_and_Howdy.png?width=250" data-alt="" alt="Calgary 1988 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Hidy and Howdy**, two polar bears in cowboy hats, reflecting Western Canadian hospitality. |
 
 ## The big stories
 

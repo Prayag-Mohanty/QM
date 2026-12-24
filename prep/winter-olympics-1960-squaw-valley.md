@@ -14,6 +14,7 @@ summary: "Squaw Valley 1960: facts at a glance, the big stories, little-known tr
 | Item | Detail |
 | --- | --- |
 | **Official name** | VIII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1960_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Squaw Valley 1960 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Squaw Valley, United States |
 | **Dates** | 18 February 1960 to 28 February 1960 |
 | **Opened by** | Vice President Richard Nixon |

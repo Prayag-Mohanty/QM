@@ -14,6 +14,7 @@ summary: "Sochi 2014: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Sochi_2014_%28Emblem%29.svg?width=250" data-alt="" alt="Sochi 2014 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Sochi, Russia |
 | **Dates** | 7 February 2014 to 23 February 2014 |
 | **Opened by** | President Vladimir Putin |
@@ -24,7 +25,7 @@ summary: "Sochi 2014: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 2,865 (1,762 men, 1,103 women) |
 | **Events** | 98 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (11 gold, 6 silver, 10 bronze); 2. Russia (10 gold, 10 silver, 9 bronze); 3. Canada (10 gold, 10 silver, 5 bronze) |
-| **Mascot** | Three animals chosen in a TV vote: the **Leopard**, the **Hare** (*Zaika*) and the **Polar Bear** (*Bely Mishka*). Putin was said to favour the leopard. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Stamps_of_Russia_2012_No_1559-61_Mascots_2014_Winter_Olympics.jpg?width=250" data-alt="" alt="Sochi 2014 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">Three animals chosen in a TV vote: the **Leopard**, the **Hare** (*Zaika*) and the **Polar Bear** (*Bely Mishka*). Putin was said to favour the leopard. |
 
 ## The big stories
 

@@ -14,6 +14,7 @@ summary: "French Alps 2030: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXVI Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2030_Winter_Olympics_logo_%28English%29.svg?width=250" data-alt="" alt="French Alps 2030 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | French Alps (Auvergne-Rhône-Alpes and Provence-Alpes-Côte d'Azur), France |
 | **Dates** | 1 February 2030 to 17 February 2030 |
 | **Events planned** | 126 in 8 sports (17 disciplines) |

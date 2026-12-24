@@ -14,6 +14,7 @@ summary: "Athens 2004: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXVIII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2004_Summer_Olympics_logo_%282%29.svg?width=250" data-alt="" alt="Athens 2004 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Athens, Greece |
 | **Dates** | 13 August 2004 to 29 August 2004 |
 | **Opened by** | President Konstantinos Stephanopoulos |
@@ -24,7 +25,7 @@ summary: "Athens 2004: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,557 (6,257 men, 4,300 women) |
 | **Events** | 301 in 28 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (36 gold, 39 silver, 26 bronze); 2. China (32 gold, 17 silver, 14 bronze); 3. Russia (28 gold, 26 silver, 36 bronze) |
-| **Mascot** | **Athena** and **Phevos**, a sister and brother based on ancient Greek clay dolls (*daidala*). |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Athena_and_Phevos.svg?width=250" data-alt="" alt="Athens 2004 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Athena** and **Phevos**, a sister and brother based on ancient Greek clay dolls (*daidala*). |
 
 ## The big stories
 

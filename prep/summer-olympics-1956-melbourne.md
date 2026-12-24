@@ -14,6 +14,7 @@ summary: "Melbourne 1956: facts at a glance, the big stories, little-known trivi
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XVI Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1956_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Melbourne 1956 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Melbourne, Australia; Stockholm, Sweden |
 | **Dates** | 22 November 1956 to 8 December 1956 |
 | **Opened by** | Philip, Duke of Edinburgh |

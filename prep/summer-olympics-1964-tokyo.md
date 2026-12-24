@@ -14,6 +14,7 @@ summary: "Tokyo 1964: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XVIII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tokyo_1964_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Tokyo 1964 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Tokyo, Japan |
 | **Dates** | 10 October 1964 to 24 October 1964 |
 | **Opened by** | Emperor Showa |
@@ -23,7 +24,7 @@ summary: "Tokyo 1964: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 5,137 (4,457 men, 680 women) |
 | **Events** | 163 in 19 sports (25 disciplines) |
 | **Top of the medal table** | 1. United States (36 gold, 26 silver, 28 bronze); 2. Soviet Union (30 gold, 31 silver, 35 bronze); 3. Japan (16 gold, 5 silver, 8 bronze) |
-| **Mascot** | None official; **Kapa**, a *kappa* water spirit of Japanese folklore, was used unofficially. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tokyo_1964_Olympics_Kappa_pin.png?width=250" data-alt="" alt="Tokyo 1964 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">None official; **Kapa**, a *kappa* water spirit of Japanese folklore, was used unofficially. |
 
 ## The big stories
 

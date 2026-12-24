@@ -14,6 +14,7 @@ summary: "Nagano 1998: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | XVIII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1998_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Nagano 1998 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Nagano, Japan |
 | **Dates** | 7 February 1998 to 22 February 1998 |
 | **Opened by** | Emperor Akihito |
@@ -24,7 +25,7 @@ summary: "Nagano 1998: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 2,180 (1,393 men, 787 women) |
 | **Events** | 68 in 7 sports (14 disciplines) |
 | **Top of the medal table** | 1. Germany (12 gold, 9 silver, 8 bronze); 2. Norway (10 gold, 10 silver, 5 bronze); 3. Russia (9 gold, 6 silver, 3 bronze) |
-| **Mascot** | The **Snowlets**: four owls, **Sukki**, **Nokki**, **Lekki** and **Tsukki**; the name blends "snow", "let's" and "owlets". |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Sukki%2C_Nokki%2C_Lekki_and_Tsukki.png?width=250" data-alt="" alt="Nagano 1998 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">The **Snowlets**: four owls, **Sukki**, **Nokki**, **Lekki** and **Tsukki**; the name blends "snow", "let's" and "owlets". |
 
 ## The big stories
 

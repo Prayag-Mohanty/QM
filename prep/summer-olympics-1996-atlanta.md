@@ -14,6 +14,7 @@ summary: "Atlanta 1996: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXVI Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1996_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Atlanta 1996 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Atlanta, United States |
 | **Dates** | 19 July 1996 to 4 August 1996 |
 | **Opened by** | President Bill Clinton |
@@ -24,7 +25,7 @@ summary: "Atlanta 1996: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 10,318 (6,806 men, 3,512 women) |
 | **Events** | 271 in 26 sports (37 disciplines) |
 | **Top of the medal table** | 1. United States (44 gold, 32 silver, 25 bronze); 2. Russia (26 gold, 21 silver, 16 bronze); 3. Germany (20 gold, 18 silver, 27 bronze) |
-| **Mascot** | **Izzy** (first called **Whatizit**), the first computer-generated mascot, widely mocked. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Izzy_%28Atlanta_1996%29.png?width=250" data-alt="" alt="Atlanta 1996 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Izzy** (first called **Whatizit**), the first computer-generated mascot, widely mocked. |
 
 ## The big stories
 

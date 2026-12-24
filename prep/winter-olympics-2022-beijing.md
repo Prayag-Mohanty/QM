@@ -14,6 +14,7 @@ summary: "Beijing 2022: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXIV Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2022_Winter_Olympics_official_logo-en.svg?width=250" data-alt="" alt="Beijing 2022 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Beijing, China |
 | **Dates** | 4 February 2022 to 20 February 2022 |
 | **Opened by** | Chinese leader Xi Jinping |
@@ -24,7 +25,7 @@ summary: "Beijing 2022: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 2,880 |
 | **Events** | 109 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (16 gold, 8 silver, 13 bronze); 2. Germany (12 gold, 10 silver, 5 bronze); 3. United States (9 gold, 9 silver, 7 bronze) |
-| **Mascot** | **Bing Dwen Dwen**, a panda in an ice shell, which sold out across China; the Paralympic mascot was **Shuey Rhon Rhon**, a lantern. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Bing_Dwen_Dwen_and_Shuey_Rhon_Rhon.png?width=250" data-alt="" alt="Beijing 2022 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Bing Dwen Dwen**, a panda in an ice shell, which sold out across China; the Paralympic mascot was **Shuey Rhon Rhon**, a lantern. |
 
 ## The big stories
 

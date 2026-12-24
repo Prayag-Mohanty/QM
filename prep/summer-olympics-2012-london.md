@@ -14,6 +14,7 @@ summary: "London 2012: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXX Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2012_Summer_Olympics_logo.svg?width=250" data-alt="" alt="London 2012 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | London, United Kingdom |
 | **Dates** | 27 July 2012 to 12 August 2012 |
 | **Opened by** | Queen Elizabeth II |
@@ -24,7 +25,7 @@ summary: "London 2012: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,518 (5,863 men, 4,655 women) |
 | **Events** | 302 in 26 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (48 gold, 26 silver, 32 bronze); 2. China (39 gold, 31 silver, 22 bronze); 3. Great Britain (29 gold, 18 silver, 18 bronze) |
-| **Mascot** | **Wenlock**, a one-eyed drop of steel named after **Much Wenlock**, whose Olympian Games inspired Coubertin; the Paralympic mascot was **Mandeville**, after Stoke Mandeville. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Wenlock_and_Mandeville.svg?width=250" data-alt="" alt="London 2012 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Wenlock**, a one-eyed drop of steel named after **Much Wenlock**, whose Olympian Games inspired Coubertin; the Paralympic mascot was **Mandeville**, after Stoke Mandeville. |
 
 ## The big stories
 

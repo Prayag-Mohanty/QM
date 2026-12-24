@@ -14,6 +14,7 @@ summary: "Grenoble 1968: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | X Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1968_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Grenoble 1968 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Grenoble, France |
 | **Dates** | 6 February 1968 to 18 February 1968 |
 | **Opened by** | President Charles de Gaulle |
@@ -23,7 +24,7 @@ summary: "Grenoble 1968: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 1,163 (952 men, 211 women) |
 | **Events** | 35 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. Norway (6 gold, 6 silver, 2 bronze); 2. Soviet Union (5 gold, 5 silver, 3 bronze); 3. France (4 gold, 3 silver, 2 bronze) |
-| **Mascot** | **Schuss**, a skier on one ski, unofficial: often called the first Olympic mascot of any kind. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Schuss.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Schuss_%28mascot%29.png?width=250" alt="Grenoble 1968 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Schuss**, a skier on one ski, unofficial: often called the first Olympic mascot of any kind. |
 
 ## The big stories
 

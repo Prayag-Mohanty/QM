@@ -14,6 +14,7 @@ summary: "PyeongChang 2018: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | XXIII Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Pyeongchang_2018_Logo.svg?width=250" data-alt="" alt="PyeongChang 2018 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Pyeongchang, South Korea |
 | **Dates** | 9 February 2018 to 25 February 2018 |
 | **Opened by** | President Moon Jae-in |
@@ -24,7 +25,7 @@ summary: "PyeongChang 2018: facts at a glance, the big stories, little-known tri
 | **Athletes** | 2,899 (1,657 men and 1,242 women) |
 | **Events** | 102 in 7 sports (15 disciplines) |
 | **Top of the medal table** | 1. Norway (14 gold, 14 silver, 11 bronze); 2. Germany (14 gold, 10 silver, 7 bronze); 3. Canada (11 gold, 8 silver, 10 bronze) |
-| **Mascot** | **Soohorang**, a white tiger; the Paralympic mascot was **Bandabi**, an Asiatic black bear. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Soohorang_and_Bandabi.svg?width=250" data-alt="" alt="PyeongChang 2018 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Soohorang**, a white tiger; the Paralympic mascot was **Bandabi**, an Asiatic black bear. |
 
 ## The big stories
 

@@ -14,6 +14,7 @@ summary: "Moscow 1980: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1980_Summer_Olympics.svg?width=250" data-alt="" alt="Moscow 1980 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Moscow, Soviet Union |
 | **Dates** | 19 July 1980 to 3 August 1980 |
 | **Opened by** | General Secretary Leonid Brezhnev |
@@ -23,7 +24,7 @@ summary: "Moscow 1980: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 5,256 (4,137 men, 1,119 women) |
 | **Events** | 203 in 21 sports (27 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (80 gold, 69 silver, 46 bronze); 2. East Germany (47 gold, 37 silver, 42 bronze); 3. Bulgaria (8 gold, 16 silver, 17 bronze) |
-| **Mascot** | **Misha**, a bear cub drawn by **Viktor Chizhikov**; a card stunt made him cry at the closing ceremony. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Misha_%28mascot%29.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Misha.svg?width=250 https://en.wikipedia.org/wiki/Special:FilePath/1980_USSR_stamp_Olympic_mascot.jpg?width=250" alt="Moscow 1980 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Misha**, a bear cub drawn by **Viktor Chizhikov**; a card stunt made him cry at the closing ceremony. |
 
 ## The big stories
 

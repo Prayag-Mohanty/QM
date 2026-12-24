@@ -14,6 +14,7 @@ summary: "Seoul 1988: facts at a glance, the big stories, little-known trivia an
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXIV Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1988_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Seoul 1988 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Seoul, South Korea |
 | **Dates** | 17 September 1988 to 2 October 1988 |
 | **Opened by** | President Roh Tae-woo |
@@ -24,7 +25,7 @@ summary: "Seoul 1988: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 8,453 (6,250 men, 2,203 women) |
 | **Events** | 237 in 23 sports (31 disciplines) |
 | **Top of the medal table** | 1. Soviet Union (55 gold, 31 silver, 46 bronze); 2. East Germany (37 gold, 35 silver, 30 bronze); 3. United States (36 gold, 31 silver, 27 bronze) |
-| **Mascot** | **Hodori**, a tiger cub (with a female partner, **Hosuni**). |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Hodori.png?width=250" data-alt="" alt="Seoul 1988 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Hodori**, a tiger cub (with a female partner, **Hosuni**). |
 
 ## The big stories
 

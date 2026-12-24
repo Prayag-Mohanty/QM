@@ -14,6 +14,7 @@ summary: "Beijing 2008: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXIX Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2008_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Beijing 2008 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Beijing, China |
 | **Dates** | 8 August 2008 to 24 August 2008 |
 | **Opened by** | President Hu Jintao |
@@ -24,7 +25,7 @@ summary: "Beijing 2008: facts at a glance, the big stories, little-known trivia 
 | **Athletes** | 10,899 (6,290 men, 4,609 women) |
 | **Events** | 302 in 28 sports (42 disciplines) |
 | **Top of the medal table** | 1. China (48 gold, 22 silver, 30 bronze); 2. United States (36 gold, 39 silver, 37 bronze); 3. Russia (24 gold, 13 silver, 23 bronze) |
-| **Mascot** | The five **Fuwa**: **Beibei** (fish), **Jingjing** (panda), **Huanhuan** (Olympic flame), **Yingying** (Tibetan antelope) and **Nini** (swallow). Together their names make *Beijing huanying ni*, "Beijing welcomes you". |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Fuwa.svg?width=250" data-alt="" alt="Beijing 2008 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">The five **Fuwa**: **Beibei** (fish), **Jingjing** (panda), **Huanhuan** (Olympic flame), **Yingying** (Tibetan antelope) and **Nini** (swallow). Together their names make *Beijing huanying ni*, "Beijing welcomes you". |
 
 ## The big stories
 

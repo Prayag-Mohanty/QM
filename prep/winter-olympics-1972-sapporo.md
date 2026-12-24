@@ -14,6 +14,7 @@ summary: "Sapporo 1972: facts at a glance, the big stories, little-known trivia 
 | Item | Detail |
 | --- | --- |
 | **Official name** | XI Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1972_Winter_Olympics.svg?width=250" data-alt="" alt="Sapporo 1972 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Sapporo, Japan |
 | **Dates** | 3 February 1972 to 13 February 1972 |
 | **Opened by** | Emperor Showa |

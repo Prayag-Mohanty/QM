@@ -14,6 +14,7 @@ summary: "Brisbane 2032: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXXV Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2032_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Brisbane 2032 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Brisbane, Australia |
 | **Dates** | 23 July 2032 to 8 August 2032 |
 | **Main stadium** | Brisbane Stadium |

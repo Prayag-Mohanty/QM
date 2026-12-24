@@ -14,6 +14,7 @@ summary: "Garmisch-Partenkirchen 1936: facts at a glance, the big stories, littl
 | Item | Detail |
 | --- | --- |
 | **Official name** | IV Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1936_Winter_Olympics.svg?width=250" data-alt="" alt="Garmisch-Partenkirchen 1936 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Garmisch-Partenkirchen, Germany |
 | **Dates** | 6 February 1936 to 16 February 1936 |
 | **Opened by** | Chancellor Adolf Hitler |

@@ -14,6 +14,7 @@ summary: "Chamonix 1924: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | I Olympic Winter Games |
+| **Poster** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1924WOlympicPoster.jpg?width=250" data-alt="" alt="Chamonix 1924 poster" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Chamonix, France |
 | **Dates** | 25 January 1924 to 5 February 1924 |
 | **Opened by** | Gaston Vidal |

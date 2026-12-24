@@ -14,6 +14,7 @@ summary: "Sydney 2000: facts at a glance, the big stories, little-known trivia a
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XXVII Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/2000_Summer_Olympics_logo.svg?width=250" data-alt="" alt="Sydney 2000 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Sydney, Australia |
 | **Dates** | 15 September 2000 to 1 October 2000 |
 | **Opened by** | Governor-General Sir William Deane |
@@ -24,7 +25,7 @@ summary: "Sydney 2000: facts at a glance, the big stories, little-known trivia a
 | **Athletes** | 10,647 (6,579 men, 4,068 women) |
 | **Events** | 300 in 28 sports (40 disciplines) |
 | **Top of the medal table** | 1. United States (37 gold, 24 silver, 32 bronze); 2. Russia (32 gold, 28 silver, 29 bronze); 3. China (28 gold, 16 silver, 14 bronze) |
-| **Mascot** | **Syd** (platypus), **Olly** (kookaburra) and **Millie** (echidna): Sydney, Olympic and millennium. The unofficial "**Fatso the Fat-Arsed Wombat**" upstaged them. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Syd%2C_Olly_and_Millie.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Olly%2C_Syd_and_Millie.png?width=250" alt="Sydney 2000 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Syd** (platypus), **Olly** (kookaburra) and **Millie** (echidna): Sydney, Olympic and millennium. The unofficial "**Fatso the Fat-Arsed Wombat**" upstaged them. |
 
 ## The big stories
 

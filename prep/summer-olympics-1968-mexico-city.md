@@ -14,6 +14,7 @@ summary: "Mexico City 1968: facts at a glance, the big stories, little-known tri
 | Item | Detail |
 | --- | --- |
 | **Official name** | Games of the XIX Olympiad |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1968_Mexico_emblem.svg?width=250" data-alt="" alt="Mexico City 1968 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Mexico City, Mexico |
 | **Dates** | 12 October 1968 to 27 October 1968 |
 | **Opened by** | President Gustavo Díaz Ordaz |

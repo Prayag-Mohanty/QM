@@ -14,6 +14,7 @@ summary: "Sarajevo 1984: facts at a glance, the big stories, little-known trivia
 | Item | Detail |
 | --- | --- |
 | **Official name** | XIV Olympic Winter Games |
+| **Emblem** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/1984_Winter_Olympics_logo.svg?width=250" data-alt="" alt="Sarajevo 1984 emblem" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}"> |
 | **Host** | Sarajevo, Yugoslavia |
 | **Dates** | 8 February 1984 to 19 February 1984 |
 | **Opened by** | President of the Presidency Mika Špiljak |
@@ -23,7 +24,7 @@ summary: "Sarajevo 1984: facts at a glance, the big stories, little-known trivia
 | **Athletes** | 1,273 (999 men, 274 women) |
 | **Events** | 39 in 6 sports (10 disciplines) |
 | **Top of the medal table** | 1. East Germany (9 gold, 9 silver, 6 bronze); 2. Soviet Union (6 gold, 10 silver, 9 bronze); 3. United States (4 gold, 4 silver, 0 bronze) |
-| **Mascot** | **Vučko**, a little wolf, chosen in a newspaper readers' vote. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Vu%C4%8Dko.svg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Vucko.svg?width=250 https://en.wikipedia.org/wiki/Special:FilePath/Vu%C4%8Dko.png?width=250" alt="Sarajevo 1984 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">**Vučko**, a little wolf, chosen in a newspaper readers' vote. |
 
 ## The big stories
 
