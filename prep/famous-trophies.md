@@ -1,10 +1,10 @@
 ---
-title: "Famous Trophies and Their Origins"
+title: "Famous Trophies and Awards: Their Origins"
 category: Sports
 group: Sports and leagues
 order: 11
 updated: 2026-12-25
-summary: "The world's famous sports trophies and the stories behind them: who they're named after, who made them, which were stolen, melted or kept for good, and India's own cups and bilateral series trophies."
+summary: "The world's famous sports trophies and the stories behind them: who they're named after, who made them, which were stolen, melted or kept for good, India's own cups and bilateral series trophies, plus famous awards in sport, film, literature, science and India."
 ---
 
 ## Football
@@ -102,6 +102,72 @@ summary: "The world's famous sports trophies and the stories behind them: who th
 - **Beighton Cup** (Kolkata, **1895**): generally called the **oldest hockey tournament in the world**. **Aga Khan Cup** (Bombay, 1896) is the second oldest.
 - **Major Dhyan Chand Khel Ratna**: India's highest sports award. It was the **Rajiv Gandhi Khel Ratna** until **2021**; its first winner was **Viswanathan Anand** (1991–92).
 - **Arjuna Award** (1961): a bronze statuette of **Arjuna**. The **Dronacharya Award** (1985) is for **coaches**. Critics point out that Drona demanded **Ekalavya**'s thumb.
+
+## Sports awards
+
+- **Wisden Cricketers of the Year** (since **1889**): chosen by the editor of ***Wisden Cricketers' Almanack***, "the bible of cricket", first published in **1864** by bowler **John Wisden**. Usually five a year, and a player can normally be chosen **only once** in his or her career. Since **2004** Wisden has also named a **Leading Cricketer in the World**.
+- **ICC Awards** (since 2004):
+    - The **Sir Garfield Sobers Trophy** is for the Cricketer of the Year; **Rahul Dravid** won the first.
+    - The **Rachael Heyhoe Flint Trophy** is the women's equivalent, named after the England captain who campaigned for the first **Women's World Cup** (1973), two years before the men's.
+- **Polly Umrigar Award**: the BCCI's award for India's best international cricketer, after the former Test captain.
+- **Football's individual awards**:
+    - **Golden Ball** and **Golden Boot** at the World Cup.
+    - **The Best FIFA** awards (since 2016).
+    - The **Puskás Award** (2009) for the goal of the year, after Hungary's **Ferenc Puskás**; **Cristiano Ronaldo** won the first.
+    - ***France Football*** added awards around the Ballon d'Or: the **Kopa Trophy** for young players (2018, after **Raymond Kopa**; first winner **Mbappé**), the **Yashin Trophy** for goalkeepers (2019, after **Lev Yashin**, the only keeper to win the Ballon d'Or; first winner **Alisson**) and the **Gerd Müller Trophy** for goalscorers (2021, first winner **Lewandowski**).
+    - The women's **Ballon d'Or Féminin** began in **2018** with **Ada Hegerberg**.
+- **Laureus World Sports Awards** (since 2000): sport's "**Oscars**". The statuette was made by **Cartier**. **Tiger Woods** was the first Sportsman of the Year; **Sachin Tendulkar**'s 2011 World Cup lap of honour on his teammates' shoulders won the **Laureus Sporting Moment 2000–2020** award.
+- **BBC Sports Personality of the Year** (since **1954**): the first winner was **Chris Chataway**, who earlier that year had helped pace **Roger Bannister** to the first four-minute mile.
+- **Heisman Trophy** (US college football, since **1935**): the bronze **stiff-arm** pose was modelled by player **Ed Smith**. It is named after coach **John Heisman**, who in 1916 won a game **222–0**.
+- **Cy Young Award** (baseball's best pitcher, since **1956**): **Cy Young** won **511 games**, a record that will never be broken.
+- **NBA awards named after legends**:
+    - MVP: the **Michael Jordan Trophy** (from 2023).
+    - Finals MVP: the **Bill Russell** award (from 2009).
+    - Defensive Player of the Year: the **Hakeem Olajuwon** trophy.
+- **Ice hockey**: the **Hart Trophy** (MVP, 1924), given by **Dr David Hart**, father of Montreal coach Cecil Hart. The **Conn Smythe Trophy** goes to the play-offs MVP, after the Maple Leafs' founder.
+
+## Famous awards beyond sport
+
+- **Nobel Prizes** (first given in **1901**)
+    - Set up by the will (**1895**) of **Alfred Nobel**, the Swedish chemist who invented **dynamite**.
+    - The usual story: in **1888**, when his brother **Ludvig** died, a French paper mistook him for Alfred and ran his obituary under the headline "**The merchant of death is dead**", which made Nobel think about his legacy.†
+    - The **Peace Prize** is given in **Oslo**, not Stockholm, because Norway and Sweden were united when Nobel wrote his will. The **Economics** prize was added in **1968** by Sweden's central bank and is not one of Nobel's own five.
+    - **Rabindranath Tagore** (Literature, **1913**) was the first non-European laureate. His medal was **stolen** from Visva-Bharati in **2004**. More is on the [Nobel Prize in Literature](../nobel-prize-in-literature/) page.
+- **Academy Awards / Oscars** (first given in **1929**)
+    - The statuette, a knight holding a sword and standing on a film reel, was designed by MGM art director **Cedric Gibbons** and sculpted by **George Stanley**. Mexican actor **Emilio Fernández** is said to have posed for it.†
+    - The nickname is often credited to Academy librarian **Margaret Herrick**, who said it looked like her **Uncle Oscar**.†
+    - During **World War II** the statuettes were made of painted **plaster**, because of metal shortages.
+    - **Bhanu Athaiya** became the **first Indian** winner (costume design, *Gandhi*, **1983**). More is on the [Oscars](../oscars/) page.
+- **Grammy Awards** (1959): named after the **gramophone**, which the trophy shows. **Emmy Awards** (1949): from "**Immy**", engineers' slang for the **image orthicon** camera tube; the statuette is a winged woman holding an **atom**. **Tony Awards** (1947): after actress and producer **Antoinette "Tony" Perry**.
+- **BAFTA**: the **theatrical mask** trophy was designed by American sculptor **Mitzi Cunliffe** (1955).
+- **Film festival prizes**:
+    - **Golden Lion**: **Venice**, the oldest film festival (**1932**), named after the lion of **St Mark**.
+    - **Palme d'Or**: **Cannes** (since 1955), the **palm** from the city's coat of arms.
+    - **Golden Bear**: **Berlin**, from the **bear** on the city's flag.
+- **Pulitzer Prizes** (**1917**): set up by the will of newspaper publisher **Joseph Pulitzer**, run by **Columbia University**. More is on the [Pulitzer Prize for Fiction](../pulitzer-prize-for-fiction/) page.
+- **Booker Prize** (**1969**): first sponsored by **Booker McConnell**, a food and shipping company with roots in the Caribbean sugar trade. More is on the [Booker Prizes](../booker-prizes/) page.
+- **Fields Medal** (**1936**): after Canadian mathematician **John Charles Fields**. It is given every **four years** to mathematicians **under 40**, and **Archimedes** is on the medal. **Grigori Perelman** turned it down (2006).
+- **Abel Prize** (2003): Norway's prize for mathematics, after **Niels Henrik Abel**. **Turing Award** (1966): computing's "Nobel", after **Alan Turing**.
+- **Pritzker Prize** (1979): architecture's top prize, funded by the **Pritzker** family (Hyatt hotels). **B.V. Doshi** became the first Indian winner (**2018**).
+- **Ramon Magsaysay Award** (1957): "**Asia's Nobel**", after the Philippine president who died in a plane crash. **Vinoba Bhave** was the first Indian winner (1958).
+- **Kalinga Prize** (1952): UNESCO's prize for **popularising science**, set up with a gift from Odisha's **Biju Patnaik**, and named after the ancient kingdom of **Kalinga**.
+- **Victoria Cross** (1856): Britain's highest award for gallantry, "**For Valour**". The legend says every VC is cast from **Russian cannon** captured at **Sevastopol** in the Crimean War; tests suggest the guns may be **Chinese**.†
+
+## Indian awards
+
+- **Bharat Ratna** (**1954**): the highest civilian award, shaped like a **peepal leaf**.
+    - The first three recipients were **C. Rajagopalachari**, **S. Radhakrishnan** and **C.V. Raman**.
+    - **Sachin Tendulkar** (2014) was the first sportsperson and the youngest recipient.
+    - It has been given to two people who weren't Indian citizens: **Khan Abdul Ghaffar Khan** (1987) and **Nelson Mandela** (1990).
+- **Padma awards** (1954): **Padma Vibhushan**, **Padma Bhushan** and **Padma Shri**. *Padma* means **lotus**.
+- **Param Vir Chakra** (**1950**): the highest award for gallantry in war.
+    - It was designed by **Savitri Khanolkar**, born **Eve Yvonne Maday de Maros** in **Switzerland**, who married an Indian army officer and took Indian citizenship.
+    - The design shows four copies of **Indra's vajra**, the thunderbolt made from the bones of the sage **Dadhichi**, who gave his life for it.
+    - The first recipient was **Major Somnath Sharma** (Kashmir, **1947**), whose brother's wife was **Khanolkar's daughter**.
+    - The **Ashoka Chakra** is its peacetime equivalent.
+- **Dadasaheb Phalke Award** (1969): Indian cinema's highest honour, after the maker of ***Raja Harishchandra*** (1913). **Devika Rani** was its first winner.
+- **Jnanpith Award** (1965): its first winner was the Malayalam poet **G. Sankara Kurup**, for ***Odakkuzhal*** (The Bamboo Flute). The winner gets a bronze **Vagdevi** (Saraswati). More is on the [Jnanpith and Indian literary awards](../jnanpith-and-indian-literary-awards/) page.
+- **Gandhi Peace Prize** (1995), for the 125th anniversary of Gandhi's birth. **Julius Nyerere** won the first.
 
 *† Popular or disputed story; sources differ.*
 
