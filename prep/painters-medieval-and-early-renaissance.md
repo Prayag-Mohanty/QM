@@ -7,11 +7,17 @@ updated: 2026-12-25
 summary: "Giotto, Duccio, Cimabue, Simone Martini, Masaccio, Fra Angelico, Uccello, Piero della Francesca, Botticelli, Mantegna, Van Eyck, Van der Weyden and Bosch: the paintings, the stories and the deep cuts."
 ---
 
+<script>
+function artNext(img){var a=img.dataset.alt?img.dataset.alt.split(' '):[];if(a.length){img.src=a.shift();img.dataset.alt=a.join(' ');return;}
+var t=img.dataset.wiki,f=img.closest('figure');if(t&&!img.dataset.tried){img.dataset.tried='1';fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'))).then(function(r){return r.json();}).then(function(j){var s=(j.thumbnail&&j.thumbnail.source)||(j.originalimage&&j.originalimage.source);if(s){img.src=s;}else if(f){f.remove();}}).catch(function(){if(f)f.remove();});return;}
+if(f)f.remove();}
+</script>
+
 Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commons; a picture that cannot be found is hidden.
 
 ## Cimabue (c. 1240–1302)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Cimabue_-_Maest%C3%A0_du_Louvre.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Cimabue_016.jpg?width=480" alt="Cimabue, Maestà (c. 1280), Louvre" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Cimabue, <em>Maestà</em> (c. 1280), Louvre</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Cimabue_-_Maest%C3%A0_du_Louvre.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Cimabue_016.jpg?width=480" data-wiki="Santa Trinita Maestà" alt="Cimabue, Maestà" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Cimabue, <em>Maestà</em></figcaption></figure>
 
 - Dante made him a symbol of passing fame in the *Purgatorio*: Cimabue thought he held the field in painting, "and now Giotto has the cry".
 - His great **Crucifix** in **Santa Croce**, Florence, was ruined in the **Arno flood** of **4 November 1966**, when it hung in water for hours and lost most of its paint. It became the symbol of the flood.
@@ -20,7 +26,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Giotto (c. 1267–1337)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Giotto_di_Bondone_-_No._36_Scenes_from_the_Life_of_Christ_-_20._Lamentation_%28The_Mourning_of_Christ%29_-_WGA09216.jpg?width=480" alt="Giotto, Lamentation, Scrovegni Chapel, Padua (c. 1305)" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Giotto, <em>Lamentation</em>, Scrovegni Chapel, Padua (c. 1305)</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Giotto_di_Bondone_-_No._36_Scenes_from_the_Life_of_Christ_-_20._Lamentation_%28The_Mourning_of_Christ%29_-_WGA09216.jpg?width=480" data-wiki="Lamentation (Giotto)" alt="Giotto, Lamentation, Scrovegni Chapel, Padua (c. 1305)" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Giotto, <em>Lamentation</em>, Scrovegni Chapel, Padua (c. 1305)</figcaption></figure>
 
 - **Giotto's O**: asked by a papal envoy for a sample of his work, he is said to have drawn a perfect **circle** freehand. "Rounder than Giotto's O" became an Italian saying.
 - The **Scrovegni Chapel** in Padua was paid for by **Enrico Scrovegni**, whose father **Reginaldo**, a moneylender, is one of the usurers **Dante** placed in Hell. The chapel was partly an act of atonement.
@@ -31,7 +37,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Duccio (c. 1255–1319)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Duccio_maesta1.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Duccio_di_Buoninsegna_-_Maest%C3%A0_%28front%29_-_WGA06694.jpg?width=480" alt="Duccio, Maestà (1308–11), Siena" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Duccio, <em>Maestà</em> (1308–11), Siena</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Duccio_maesta1.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Duccio_di_Buoninsegna_-_Maest%C3%A0_%28front%29_-_WGA06694.jpg?width=480" data-wiki="Maestà (Duccio)" alt="Duccio, Maestà (1308–11), Siena" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Duccio, <em>Maestà</em> (1308–11), Siena</figcaption></figure>
 
 - On **9 June 1311** his ***Maestà*** was carried from his workshop to **Siena Cathedral** in a procession with bells, trumpets and the whole city behind it.
 - In **1771** the double-sided altarpiece was **sawn apart**. Its small panels are now scattered among museums in London, Washington, New York, Madrid and elsewhere.
@@ -40,7 +46,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Simone Martini (c. 1284–1344)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Simone_Martini_-_The_Annunciation_and_Two_Saints_-_WGA21438.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Simone_Martini_045.jpg?width=480" alt="Simone Martini, Annunciation (1333), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Simone Martini, <em>Annunciation</em> (1333), Uffizi</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Simone_Martini_-_The_Annunciation_and_Two_Saints_-_WGA21438.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Simone_Martini_045.jpg?width=480" data-wiki="Annunciation with St. Margaret and St. Ansanus" alt="Simone Martini, Annunciation (1333), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Simone Martini, <em>Annunciation</em> (1333), Uffizi</figcaption></figure>
 
 - In his *Annunciation*, the angel's greeting, ***Ave gratia plena***, runs in **raised gold letters** from his mouth to the Virgin, like a speech bubble.
 - He painted it with his brother-in-law **Lippo Memmi**.
@@ -49,7 +55,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Masaccio (1401–1428)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Masaccio%2C_trinit%C3%A0.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Masaccio_-_Holy_Trinity_-_WGA14199.jpg?width=480" alt="Masaccio, Holy Trinity (c. 1427), Santa Maria Novella" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Masaccio, <em>Holy Trinity</em> (c. 1427), Santa Maria Novella</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Masaccio%2C_trinit%C3%A0.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Masaccio_-_Holy_Trinity_-_WGA14199.jpg?width=480" data-wiki="Holy Trinity (Masaccio)" alt="Masaccio, Holy Trinity (c. 1427), Santa Maria Novella" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Masaccio, <em>Holy Trinity</em> (c. 1427), Santa Maria Novella</figcaption></figure>
 
 - His nickname means roughly "**Clumsy Tom**" or "Sloppy Tom", because he cared little for his clothes or money.
 - He died at about **26** in Rome, and rumours said he had been **poisoned**.
@@ -60,7 +66,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Fra Angelico (c. 1395–1455)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/La_Anunciaci%C3%B3n%2C_by_Fra_Angelico%2C_from_Prado_in_Google_Earth.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Fra_Angelico_-_The_Annunciation_-_WGA00433.jpg?width=480" alt="Fra Angelico, The Annunciation (c. 1426), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Fra Angelico, <em>The Annunciation</em> (c. 1426), Prado</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/La_Anunciaci%C3%B3n%2C_by_Fra_Angelico%2C_from_Prado_in_Google_Earth.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Fra_Angelico_-_The_Annunciation_-_WGA00433.jpg?width=480" data-wiki="The Annunciation (Fra Angelico, Madrid)" alt="Fra Angelico, The Annunciation (c. 1426), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Fra Angelico, <em>The Annunciation</em> (c. 1426), Prado</figcaption></figure>
 
 - Born **Guido di Pietro**, he was a **Dominican friar**. He was called *Beato Angelico* for centuries, and **Pope John Paul II** made it official, **beatifying** him in **1982**; he is the patron of artists.
 - In the convent of **San Marco** in Florence he painted a fresco in **each friar's cell**, for meditation.
@@ -69,7 +75,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Paolo Uccello (1397–1475)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Uccello_Battle_of_San_Romano_London.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Paolo_Uccello_040.jpg?width=480" alt="Uccello, The Battle of San Romano (c. 1438–40), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Uccello, <em>The Battle of San Romano</em> (c. 1438–40), National Gallery, London</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Uccello_Battle_of_San_Romano_London.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Paolo_Uccello_040.jpg?width=480" data-wiki="The Battle of San Romano" alt="Uccello, The Battle of San Romano (c. 1438–40), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Uccello, <em>The Battle of San Romano</em> (c. 1438–40), National Gallery, London</figcaption></figure>
 
 - His nickname means "**bird**", because he loved painting birds.
 - Vasari tells how his wife called him to bed while he sat up working, and he replied: "Oh, what a sweet thing this **perspective** is!"
@@ -79,7 +85,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Piero della Francesca (c. 1415–1492)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Piero_della_Francesca_042.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Piero_-_The_Flagellation.jpg?width=480" alt="Piero della Francesca, The Flagellation (c. 1460), Urbino" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Piero della Francesca, <em>The Flagellation</em> (c. 1460), Urbino</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Piero_della_Francesca_042.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Piero_-_The_Flagellation.jpg?width=480" data-wiki="Flagellation of Christ (Piero della Francesca)" alt="Piero della Francesca, The Flagellation (c. 1460), Urbino" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Piero della Francesca, <em>The Flagellation</em> (c. 1460), Urbino</figcaption></figure>
 
 - He was also a **mathematician** and wrote books on **perspective** and geometry.
 - **Aldous Huxley** called his ***Resurrection*** in **Sansepolcro** "the greatest picture in the world". In **1944** a British artillery officer, **Tony Clarke**, who remembered the essay, held his fire on the town and saved it.
@@ -89,7 +95,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Sandro Botticelli (c. 1445–1510)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg?width=480" alt="Botticelli, The Birth of Venus (c. 1485), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Botticelli, <em>The Birth of Venus</em> (c. 1485), Uffizi</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg?width=480" data-wiki="The Birth of Venus" alt="Botticelli, The Birth of Venus (c. 1485), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Botticelli, <em>The Birth of Venus</em> (c. 1485), Uffizi</figcaption></figure>
 
 - "Botticelli" means "**little barrel**", a nickname first given to his brother.
 - The face of Venus is traditionally said to be **Simonetta Vespucci**, the famous beauty of Florence, who died at 22. Botticelli asked to be buried at her feet in the church of **Ognissanti**, and he was.\*
@@ -100,7 +106,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Andrea Mantegna (1431–1506)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Andrea_Mantegna_034.jpg?width=480" alt="Mantegna, The Lamentation over the Dead Christ (c. 1480), Brera, Milan" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Mantegna, <em>The Lamentation over the Dead Christ</em> (c. 1480), Brera, Milan</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Andrea_Mantegna_-_The_Lamentation_over_the_Dead_Christ_-_WGA13981.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Andrea_Mantegna_034.jpg?width=480" data-wiki="Lamentation of Christ (Mantegna)" alt="Mantegna, The Lamentation over the Dead Christ (c. 1480), Brera, Milan" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Mantegna, <em>The Lamentation over the Dead Christ</em> (c. 1480), Brera, Milan</figcaption></figure>
 
 - He married **Nicolosia Bellini**, sister of **Giovanni Bellini**, making the two great painters brothers-in-law.
 - In the ***Camera degli Sposi*** in Mantua, the ceiling has a painted round opening to the sky, with cherubs and a **pot of plants** balanced on the edge, as if about to fall.
@@ -110,7 +116,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Jan van Eyck (c. 1390–1441)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Jan_van_Eyck_-_The_Arnolfini_Portrait_-_WGA07584.jpg?width=480" alt="Van Eyck, The Arnolfini Portrait (1434), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Van Eyck, <em>The Arnolfini Portrait</em> (1434), National Gallery, London</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Jan_van_Eyck_-_The_Arnolfini_Portrait_-_WGA07584.jpg?width=480" data-wiki="Arnolfini Portrait" alt="Van Eyck, The Arnolfini Portrait (1434), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Van Eyck, <em>The Arnolfini Portrait</em> (1434), National Gallery, London</figcaption></figure>
 
 - His motto, ***Als ich can*** ("As I can"), puns on his own name.
 - In the ***Arnolfini Portrait*** he signed the wall above the mirror "**Johannes de eyck fuit hic 1434**": "Jan van Eyck was here". The round mirror shows **two more people** in the doorway, one probably the painter.
@@ -122,7 +128,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Rogier van der Weyden (c. 1400–1464)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Rogier_van_der_Weyden_-_The_Descent_from_the_Cross_-_WGA25617.jpg?width=480" alt="Van der Weyden, The Descent from the Cross (c. 1435), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Van der Weyden, <em>The Descent from the Cross</em> (c. 1435), Prado</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Rogier_van_der_Weyden_-_The_Descent_from_the_Cross_-_WGA25617.jpg?width=480" data-wiki="The Descent from the Cross (van der Weyden)" alt="Van der Weyden, The Descent from the Cross (c. 1435), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Van der Weyden, <em>The Descent from the Cross</em> (c. 1435), Prado</figcaption></figure>
 
 - In the *Descent from the Cross*, the fainting **Virgin**'s body repeats the curve of Christ's, showing that she shares his suffering.
 - It was painted for the **crossbowmen's guild** of Leuven, and tiny **crossbows** hang in the corners of the frame.
@@ -131,7 +137,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Hieronymus Bosch (c. 1450–1516)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Garden_of_earthly_delights.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_Google_Art_Project.jpg?width=480" alt="Bosch, The Garden of Earthly Delights (c. 1490–1510), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.closest('figure').remove()}"><figcaption>Bosch, <em>The Garden of Earthly Delights</em> (c. 1490–1510), Prado</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Garden_of_earthly_delights.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_Google_Art_Project.jpg?width=480" data-wiki="The Garden of Earthly Delights" alt="Bosch, The Garden of Earthly Delights (c. 1490–1510), Prado" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Bosch, <em>The Garden of Earthly Delights</em> (c. 1490–1510), Prado</figcaption></figure>
 
 - His real name was **Jheronimus van Aken**; he named himself after his town, **'s-Hertogenbosch**.
 - In the hell panel of ***The Garden of Earthly Delights***, a line of **music** is painted on a sinner's bottom. In **2014** a student transcribed and recorded it: the "**butt song** from hell".
