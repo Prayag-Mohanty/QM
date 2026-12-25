@@ -16,7 +16,7 @@ if((st==='0'||st==='1')&&img.dataset.q){img.dataset.stage='2';fetch('https://en.
 gone();}
 </script>
 
-Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commons where the work is out of copyright; a picture that cannot be found is hidden. Many 20th-century works are still in copyright, so they are described but not shown.
+Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commons where the work is out of copyright; a picture that cannot be found is hidden. Many 20th-century works are still in copyright, so they are described but not shown. **M. C. Escher**, Diego Rivera, Grant Wood and others are on [More Masters Quizzes Love](../painters-more-masters/).
 
 ## Henri Matisse (1869–1954)
 

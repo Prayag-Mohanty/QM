@@ -21,6 +21,11 @@ The 100 painters who come up most, roughly in order of fame. Each links to an er
 | [Modern](../painters-modern/) | 20 |
 | [Post-war & contemporary](../painters-postwar-and-contemporary/) | 11 |
 
+## More painters
+
+- [More Masters Quizzes Love](../painters-more-masters/): **M. C. Escher**, Hokusai, Hiroshige, Fragonard, Gainsborough, Reynolds, Canaletto, Millais, Sargent, Mary Cassatt, Caillebotte, Henri Rousseau, Böcklin, Repin, Aivazovsky, de Chirico, Grant Wood, Rockwell, Wyeth, Diego Rivera, Lucian Freud, Keith Haring, Yayoi Kusama and Damien Hirst.
+- [Indian Painters and Art Traditions](../indian-painters/): Raja Ravi Varma, the Tagores, Nandalal Bose, Jamini Roy, Amrita Sher-Gil, the Progressive Artists' Group, M. F. Husain, Raza, Tyeb Mehta, Gaitonde, Mughal and Rajput masters, and folk styles from Madhubani to Pattachitra.
+
 ## The 100
 
 | # | Painter | Dates | From | Best known for | Page |
