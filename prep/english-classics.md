@@ -140,6 +140,8 @@ The books that turn up on every "classics" list. Each has a short guide and then
 
 ## The American classics
 
+More on these and the other great American books is on [American Classics and Their Authors](../american-classics/).
+
 - ***The Great Gatsby*** sold only about **20,000** copies in its first year, and Fitzgerald died in 1940 thinking himself a failure. During **World War II**, about **155,000** free copies were given to US soldiers, and it has never looked back.
 - Its famous cover, ***Celestial Eyes***, by **Francis Cugat**, was painted **before** the novel was finished. Fitzgerald told his editor he had "written it into" the book.
 - Fitzgerald was named after a distant relative, **Francis Scott Key**, who wrote the words of the US national anthem.
