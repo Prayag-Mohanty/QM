@@ -43,6 +43,14 @@ summary: "Munich 1972: facts at a glance, the big stories, little-known trivia a
 - Swimmer **Rick DeMont** (USA) was stripped of 400 m freestyle gold over an **asthma** drug he had declared.
 - Soviet gymnast **Olga Korbut**, 17, became a star with daring moves such as the "Korbut flip" on the uneven bars.Uganda's **John Akii-Bua** won the 400 m hurdles in a world record and ran a lap of honour, starting a tradition.
 
+## Deeper cuts
+
+- US sprinters **Eddie Hart** and **Rey Robinson** missed their 100 m quarter-final because their coach had an **old schedule**.
+- American **Dave Wottle**, running in a **golf cap**, came from last to win the 800 m, and forgot to take the cap off on the podium.
+- Soviet **Valeriy Borzov** won the 100 m and 200 m.
+- Australian **Shane Gould**, 15, won three individual swimming golds.
+- **Archery** returned after 52 years and **handball** was played indoors for the first time.
+
 ## India at Munich 1972
 
 - **Hockey bronze**, beating the Netherlands in the third-place match after losing the semi-final to Pakistan.

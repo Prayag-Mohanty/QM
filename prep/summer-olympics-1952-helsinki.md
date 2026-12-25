@@ -40,6 +40,14 @@ summary: "Helsinki 1952: facts at a glance, the big stories, little-known trivia
 - **Bob Mathias** became the first man to win two Olympic **decathlons**.
 - Hungary's football team, the "**Magical Magyars**" of **Ferenc Puskás**, won the gold.
 
+## Deeper cuts
+
+- **Josy Barthel** won the **1500 m** for **Luxembourg**, its only Summer gold. The band did not know the anthem well and played it badly.\*
+- **Horace Ashenfelter**, an **FBI** agent, won the steeplechase; papers joked it was the first time a Soviet had been chased by an FBI man.
+- **Coca-Cola** was sold in Finland for the first time because of the Games.\*
+- Hungary won **16** golds, its best ever; football's Magical Magyars went unbeaten for four years.
+- The Soviet Union competed for the first time and kept its athletes in a separate village near a naval base.
+
 ## India at Helsinki 1952
 
 - **Hockey gold**, beating the Netherlands **6–1** in the final. **Balbir Singh Sr.** scored **5 goals** in the final, still an Olympic record.

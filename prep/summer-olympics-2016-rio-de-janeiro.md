@@ -44,6 +44,14 @@ summary: "Rio de Janeiro 2016: facts at a glance, the big stories, little-known 
 - Tonga's flag bearer **Pita Taufatofua** marched **shirtless** and oiled.
 - **Simone Biles** won four golds.
 
+## Deeper cuts
+
+- **Wayde van Niekerk** broke the 400 m world record (**43.03**) from **lane 8**. His coach, **Ans Botha**, was a 74-year-old great-grandmother.
+- **Brazil** won football gold at the Maracanã, beating **Germany** on penalties two years after the 7–1.
+- **Simone Manuel** became the first African-American woman to win an individual swimming gold.
+- Puerto Rico's **Monica Puig** won tennis gold, the island's first Olympic gold.
+- India won nothing in the first **12 days**; **Sakshi Malik**'s wrestling bronze ended the wait.\*
+
 ## India at Rio de Janeiro 2016
 
 - **P. V. Sindhu** won **silver** in badminton, the first Indian woman to win an Olympic silver. **Sakshi Malik** won **bronze** in 58 kg wrestling, India's first female wrestling medal.

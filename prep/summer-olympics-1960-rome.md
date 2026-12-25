@@ -40,6 +40,14 @@ summary: "Rome 1960: facts at a glance, the big stories, little-known trivia and
 - Muhammad Ali later said he had thrown his gold medal into the **Ohio River** after being refused service in a restaurant; he probably lost it. The IOC gave him a replacement at **Atlanta 1996**.
 - **South Africa** competed for the last time until 1992.
 
+## Deeper cuts
+
+- **Rafer Johnson** (USA) beat his UCLA training partner **C. K. Yang** of Taiwan by 58 points in the decathlon.
+- German **Armin Hary** won the 100 m, the first non-American champion since 1928.
+- Australian **Herb Elliott** won the 1500 m in a world record by about **2.8 seconds**; he never lost a race at 1500 m or a mile.
+- **Pakistan** won its first hockey gold, ending India's run.
+- The first Games to be shown on TV across Europe live, through **Eurovision**.\*
+
 ## India at Rome 1960
 
 - **Hockey silver**: India lost the final **0–1** to **Pakistan**, ending a winning run that began in **1928**.

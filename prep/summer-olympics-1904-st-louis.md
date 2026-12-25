@@ -41,6 +41,14 @@ summary: "St. Louis 1904: facts at a glance, the big stories, little-known trivi
 - The fair also held the shameful "**Anthropology Days**", in which indigenous people from the exhibits were made to compete in athletic events.
 - **Boxing** and **freestyle wrestling** made their debut. Coubertin did not attend.
 
+## Deeper cuts
+
+- Marathon winner **Thomas Hicks** was kept going by his trainers with doses of **strychnine**, egg whites and brandy, and had to be held up at the finish.
+- Canadian golfer **George Lyon** won the golf and is said to have walked to collect his trophy on his **hands**.\*
+- The **plunge for distance**, a dive in which the swimmer glides without moving for 60 seconds, was held only in 1904.
+- **Frank Kugler** won medals in **wrestling**, **weightlifting** and **tug of war**, the only person to win medals in three sports at one Games.
+- A team of **Mohawk** players from Canada won bronze in **lacrosse**.
+
 ## India at St. Louis 1904
 
 - India did not take part.

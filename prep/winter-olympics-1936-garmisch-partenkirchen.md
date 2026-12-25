@@ -38,6 +38,11 @@ summary: "Garmisch-Partenkirchen 1936: facts at a glance, the big stories, littl
 - Antisemitic signs were taken down for the Games. Germany recalled **Rudi Ball**, a Jewish ice hockey player, to its team.
 - Norwegian speed skater **Ivar Ballangrud** won three golds.
 
+## Deeper cuts
+
+- German **Christl Cranz** won the first women's alpine gold.
+- Norwegian ski jumper **Birger Ruud** won the jumping and was fastest in the alpine combined **downhill**.\*
+
 ## India at Garmisch-Partenkirchen 1936
 
 - India did not take part.

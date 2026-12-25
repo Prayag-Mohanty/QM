@@ -44,6 +44,14 @@ summary: "Berlin 1936: facts at a glance, the big stories, little-known trivia a
 - **Canoeing** and field **handball** made their debuts.
 - The **Olympic Bell**, cast for the Games, still stands near the stadium.
 
+## Deeper cuts
+
+- American diver **Marjorie Gestring** won springboard gold aged **13**, still the youngest female individual Olympic champion.
+- Swimmer **Eleanor Holm**, the backstroke champion, was thrown off the US team for drinking **champagne** on the ship to Germany.
+- US sprinter **Helen Stephens** beat Stella Walsh in the 100 m and was then made to take a **sex test**, which she passed.
+- **Glenn Morris** won the decathlon, then played **Tarzan** in Hollywood, like Johnny Weissmuller.
+- **Basketball**, **canoeing** and field **handball** were all new, and **polo** was played for the last time.
+
 ## India at Berlin 1936
 
 - **Hockey gold**, the third in a row, beating Germany **8–1** in the final on **15 August 1936**. **Dhyan Chand** captained the team and was the flag bearer.

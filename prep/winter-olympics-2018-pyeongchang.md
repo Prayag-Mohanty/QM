@@ -43,6 +43,11 @@ summary: "PyeongChang 2018: facts at a glance, the big stories, little-known tri
 - **Big air** snowboarding and **mass-start** speed skating made their debut.
 - The mascot was **Soohorang**, a white tiger.
 
+## Deeper cuts
+
+- American snowboarder **Chloe Kim**, 17, tweeted about wanting **churros** between runs, then won gold.
+- **Yuzuru Hanyu** won again, the first man in 66 years to defend the title.
+
 ## India at PyeongChang 2018
 
 - Two athletes: luger **Shiva Keshavan**, at his **sixth** and last Games and the flag bearer, and cross-country skier **Jagdish Singh**.

@@ -39,6 +39,11 @@ summary: "Sapporo 1972: facts at a glance, the big stories, little-known trivia 
 - The cauldron was lit by a 16-year-old schoolboy, **Hideki Takada**.
 - Sapporo had been awarded the **1940** Winter Games, which Japan gave up during its war with China.
 
+## Deeper cuts
+
+- Soviet skier **Galina Kulakova** won all three women's cross-country events.
+- Dutch skater **Ard Schenk** won three golds.
+
 ## India at Sapporo 1972
 
 - India did not take part.

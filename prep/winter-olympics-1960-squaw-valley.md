@@ -39,6 +39,10 @@ summary: "Squaw Valley 1960: facts at a glance, the big stories, little-known tr
 - American **Carol Heiss** won figure skating gold and took the athletes' oath.
 - The resort was renamed **Palisades Tahoe** in 2021, because "squaw" is a slur.
 
+## Deeper cuts
+
+- **Walt Disney** chose the opening ceremony's thousands of pigeons, balloons and a huge choir.
+
 ## India at Squaw Valley 1960
 
 - India did not take part.

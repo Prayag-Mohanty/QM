@@ -40,6 +40,14 @@ summary: "Paris 1900: facts at a glance, the big stories, little-known trivia an
 - Many winners got **cups or works of art** instead of medals. The medals that were made were **rectangular** plaques.
 - The marathon wound through the streets of Paris, and runners accused the French winner **Michel Théato** of taking short cuts. He was later found to be from **Luxembourg**.
 
+## Deeper cuts
+
+- **Constantin Henriquez**, a Haitian-born player in France's **rugby** team, was the first **Black** Olympic champion.
+- **George Orton** won the steeplechase, the first gold for an athlete from **Canada** (he ran for a US university).
+- In the long jump, **Meyer Prinstein** led after qualifying but would not jump in the Sunday final; **Alvin Kraenzlein** did, and beat him by 1 cm. Prinstein is said to have punched him.\*
+- **Fire-fighting**, **kite flying** and **ballooning** were among the extra contests at the fair, some later counted as Olympic events and some not.
+- The **croquet** tournament is said to have had a **single paying spectator**, an Englishman who came from Nice.\*
+
 ## India at Paris 1900
 
 - **Norman Pritchard**, born in **Calcutta**, won **silver** in the **200 m** and the **200 m hurdles**. The IOC lists both medals under India, making him the first Asian-born Olympic medallist. He later acted in Hollywood silent films under the name **Norman Trevor**.

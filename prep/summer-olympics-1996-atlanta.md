@@ -43,6 +43,14 @@ summary: "Atlanta 1996: facts at a glance, the big stories, little-known trivia 
 - Women's **football**, **softball**, **beach volleyball** and **mountain biking** made their debut.
 - Turkish weightlifter **Naim Süleymanoğlu**, "Pocket Hercules", won his **third** straight gold.
 
+## Deeper cuts
+
+- **Muhammad Ali** was given a **replacement gold medal** for the one from 1960, during a basketball game.
+- **Donovan Bailey** won the 100 m in a world record **9.84**.
+- **Josia Thugwane** won the marathon, the first Black South African Olympic champion.
+- Windsurfer **Lee Lai-shan** won **Hong Kong**'s only gold until 2021.
+- American **Amy Van Dyken** won four golds.
+
 ## India at Atlanta 1996
 
 - **Leander Paes** won **bronze** in men's singles **tennis**, beating Brazil's **Fernando Meligeni**. It was India's first **individual medal** since **K. D. Jadhav** in 1952, a gap of 44 years.

@@ -43,6 +43,11 @@ summary: "Beijing 2022: facts at a glance, the big stories, little-known trivia 
 - The panda mascot **Bing Dwen Dwen** sold out across China, with people queueing in the cold for toys.
 - Women's **monobob** made its debut.
 
+## Deeper cuts
+
+- **Nathan Chen** won the men's figure skating with a record short programme.
+- **Mikaela Shiffrin** did not finish three of her races, the biggest shock of the Games.
+
 ## India at Beijing 2022
 
 - **Arif Khan**, an alpine skier from **Gulmarg**, Kashmir, was India's only athlete and flag bearer. He was the first Indian to qualify for two events at one Winter Games.

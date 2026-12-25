@@ -25,7 +25,7 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 | **Athletes** | 10,714 |
 | **Events** | 329 in 32 sports (48 disciplines) |
 | **Top of the medal table** | 1. United States (40 gold, 44 silver, 42 bronze); 2. China (40 gold, 27 silver, 24 bronze); 3. Japan (20 gold, 12 silver, 13 bronze) |
-| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Phryge_olympique_Brest_2024_%28cropped%29.jpg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Phryge_Paralympique_%C3%89preuve_Marathon_Jeux_Paralympiques_2024_All%C3%A9e_Circulaire_Parc_Georges_Valbon_-_La_Courneuve_%28FR93%29_-_2024-09-08_-_1.jpg?width=250" alt="Paris 2024 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">The **Phryges**, two red **Phrygian caps**, symbols of the French Revolution; the Paralympic Phryge has a prosthetic leg. The plush toys were mostly made in China, which caused a row. |
+| **Mascot** | <img class="oly-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Mauro_Iglesias_-_Qualified_for_Paris_2024.jpg?width=250" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Phryge_Paralympique_%C3%89preuve_Marathon_Jeux_Paralympiques_2024_All%C3%A9e_Circulaire_Parc_Georges_Valbon_-_La_Courneuve_%28FR93%29_-_2024-09-08_-_1.jpg?width=250" alt="Paris 2024 mascot" loading="lazy" referrerpolicy="no-referrer" onerror="var a=this.dataset.alt?this.dataset.alt.split(' '):[];if(a.length){this.src=a.shift();this.dataset.alt=a.join(' ')}else{this.remove()}">The **Phryges**, two red **Phrygian caps**, symbols of the French Revolution; the Paralympic Phryge has a prosthetic leg. The plush toys were mostly made in China, which caused a row. |
 
 ## The big stories
 
@@ -49,6 +49,14 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 - **Saint Lucia** (Julien Alfred) and **Dominica** (Thea LaFond) won their first medals, both gold; **Botswana** won its first gold (Letsile Tebogo, 200 m).
 - **Léon Marchand** won four swimming golds at home.
 - Pakistan's **Arshad Nadeem** threw an Olympic record **92.97 m** to win the javelin, Pakistan's first individual gold.
+
+## Deeper cuts
+
+- **Lady Gaga** sang a cabaret number by the Seine, and **Zinedine Zidane** carried the torch in a filmed relay through Paris.
+- **Simone Biles** and **Jordan Chiles** **bowed** to Brazil's **Rebeca Andrade** on the floor podium.
+- **Mondo Duplantis** broke the pole vault world record (6.25 m) at the Stade de France.
+- A **Marathon Pour Tous** let about **20,000** members of the public run the Olympic marathon course on the same night.
+- India's **men's hockey** team won bronze two Games running for the first time since **1968–1972**.
 
 ## India at Paris 2024
 

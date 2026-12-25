@@ -43,6 +43,15 @@ summary: "Athens 1896: facts at a glance, the big stories, little-known trivia a
 - **Thomas Burke** (USA) won the 100 m in 12.0 seconds, crouching at the start when most rivals stood.
 - The **Olympic Hymn** was written for these Games by **Spyridon Samaras** (music) and **Kostis Palamas** (words). It became the official anthem of the Olympic movement in **1958**.
 
+## Deeper cuts
+
+- Winners got a **silver** medal and an **olive branch**; runners-up got a **copper** medal and a laurel branch. Third place got nothing. Gold, silver and bronze came only in 1904.
+- Scotland's **Launceston Elliot** won the one-hand lift and became Britain's first Olympic champion; Dane **Viggo Jensen** won the two-hand lift, Denmark's first.
+- American brothers **John and Sumner Paine** won two of the pistol events. They were so far ahead in one that they sat out the other to be polite.\*
+- Only two riders finished the **12-hour cycling race** on the velodrome; Austrian **Adolf Schmal** won.
+- The stadium's long, narrow shape gave the track **hairpin bends**, so runners had to slow right down on the turns.
+- Legend says Spyridon Louis stopped for a **glass of wine** at Chalandri during the marathon.\*
+
 ## India at Athens 1896
 
 - India did not take part.

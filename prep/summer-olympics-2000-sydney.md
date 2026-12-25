@@ -44,6 +44,14 @@ summary: "Sydney 2000: facts at a glance, the big stories, little-known trivia a
 - **Cameroon** won the men's **football**.
 - IOC president **Juan Antonio Samaranch** called them "the best Olympic Games ever".
 
+## Deeper cuts
+
+- American wrestler **Rulon Gardner**, a farm boy, beat **Aleksandr Karelin**, who had not lost in **13 years**.
+- **Haile Gebrselassie** beat **Paul Tergat** in the 10,000 m by **0.09 seconds**.
+- In the women's gymnastics all-around, the **vault** was set **5 cm too low**, and several gymnasts crashed before it was fixed.
+- Romanian **Andreea Răducan** lost all-around gold for a banned substance in a **cold pill** given by the team doctor.
+- **Vince Carter** jumped over 2.18 m French centre **Frédéric Weis** to dunk: "**le dunk de la mort**".
+
 ## India at Sydney 2000
 
 - **Karnam Malleswari** won **bronze** in women's **69 kg weightlifting**, India's **first woman Olympic medallist** and its only medal of the Games.

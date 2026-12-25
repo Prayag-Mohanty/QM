@@ -44,6 +44,14 @@ summary: "Beijing 2008: facts at a glance, the big stories, little-known trivia 
 - **Mongolia** won its first gold, and **Afghanistan** its first medal (**Rohullah Nikpai**, taekwondo bronze).
 - **BMX** and the **10 km open-water swim** made their debut; **baseball** and **softball** were held for the last time until 2020.
 
+## Deeper cuts
+
+- American **Dara Torres** won three silvers at **41**, her fifth Games.
+- South African **Natalie du Toit**, who had lost a leg, swam the **10 km open water**.
+- **Jason Lezak** came from behind on the last leg of the 4 × 100 m freestyle relay to keep Phelps on course for eight golds.
+- Cuban taekwondo fighter **Ángel Matos** **kicked the referee** and was banned for life.
+- About **11,000** athletes and a reported cost of more than **$40 billion** made it the most expensive Summer Games.\*
+
 ## India at Beijing 2008
 
 - **Abhinav Bindra** won the **10 m air rifle**, India's **first individual Olympic gold**. His last shot was a 10.8.

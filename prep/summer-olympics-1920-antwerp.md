@@ -40,6 +40,14 @@ summary: "Antwerp 1920: facts at a glance, the big stories, little-known trivia 
 - American diver **Aileen Riggin** won springboard gold at **14**.
 - French tennis star **Suzanne Lenglen** won two golds, dropping only four games in the singles.
 
+## Deeper cuts
+
+- Paavo Nurmi lost his first Olympic final, the **5000 m**, to Frenchman **Joseph Guillemot**, whose lungs had been damaged by **mustard gas** in the war.
+- Italian fencer **Nedo Nadi** won **five golds** at one Games.
+- Briton **Philip Noel-Baker** won silver in the 1500 m; in **1959** he won the **Nobel Peace Prize**, the only Olympic medallist to win a Nobel.
+- The figure skating and ice hockey were held in **April**, so Antwerp had Winter events before there was a Winter Olympics.
+- India's flag bearer was sprinter **Purma Banerjee**.\*
+
 ## India at Antwerp 1920
 
 - India sent its **first Olympic team**: four athletes and two wrestlers, partly funded by **Sir Dorabji Tata**, who later became the first president of the **Indian Olympic Association** (1927). No medals were won.

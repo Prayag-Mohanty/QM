@@ -41,6 +41,11 @@ summary: "Sarajevo 1984: facts at a glance, the big stories, little-known trivia
 - **Katarina Witt** won the first of two golds.
 - The mascot was **Vučko**, a wolf.
 
+## Deeper cuts
+
+- During the Bosnian war, the **bobsleigh track** on Mount Trebević was used as an artillery position.
+- The opening ceremony's flame was lit by figure skater **Sanda Dubravčić**.
+
 ## India at Sarajevo 1984
 
 - India did not take part.

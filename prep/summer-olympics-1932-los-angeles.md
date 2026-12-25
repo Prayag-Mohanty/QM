@@ -42,6 +42,14 @@ summary: "Los Angeles 1932: facts at a glance, the big stories, little-known tri
 - Only **three teams** played hockey: India, Japan and the USA. India beat the USA **24–1**, still the biggest win in Olympic hockey.
 - Since 1932 almost every Summer Games has lasted about **16 days**.
 
+## Deeper cuts
+
+- Polish sprinter **Stanisława Walasiewicz** (Stella Walsh) won the 100 m. After she was killed in a robbery in **1980**, an autopsy found she had **intersex** characteristics.
+- Japan's men won **five of the six** swimming events.
+- Los Angeles renamed **Tenth Street** as **Olympic Boulevard** for the Games.
+- Brazil paid for its team's voyage by sending the ship with **coffee** to sell along the way; only athletes whose landing fee could be paid were allowed off in LA.\*
+- The **Coliseum**, the main stadium, will host the Olympics a third time in **2028**.
+
 ## India at Los Angeles 1932
 
 - **Hockey gold**, India's second. The team travelled by ship for weeks to reach California.

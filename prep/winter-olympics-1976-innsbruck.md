@@ -39,6 +39,11 @@ summary: "Innsbruck 1976: facts at a glance, the big stories, little-known trivi
 - American **Dorothy Hamill** won figure skating, and her short "wedge" haircut became a fashion craze.
 - The mascot was **Schneemandl**, a snowman in a Tyrolean hat.
 
+## Deeper cuts
+
+- Briton **John Curry** won figure skating with a ballet-like style.
+- Soviet pair **Irina Rodnina** won her second pairs gold, now with **Alexander Zaitsev**.
+
 ## India at Innsbruck 1976
 
 - India did not take part.

@@ -41,6 +41,10 @@ summary: "Grenoble 1968: facts at a glance, the big stories, little-known trivia
 - East and West Germany competed as **separate teams** for the first time.
 - The Games were spread over many venues, some an hour from Grenoble.
 
+## Deeper cuts
+
+- French figure skater **Alain Calmat** lit the cauldron.
+
 ## India at Grenoble 1968
 
 - **Jeremy Bujakowski** competed again and was India's flag bearer.

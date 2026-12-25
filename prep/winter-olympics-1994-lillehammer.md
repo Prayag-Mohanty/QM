@@ -42,6 +42,11 @@ summary: "Lillehammer 1994: facts at a glance, the big stories, little-known tri
 - American speed skater **Dan Jansen**, after years of falls and heartbreak, won the 1000 m in his last Olympic race.
 - The mascots were **Haakon** and **Kristin**, two children named after medieval Norwegian royals.
 
+## Deeper cuts
+
+- Ukraine's **Oksana Baiul**, 16, won figure skating ahead of **Nancy Kerrigan** in a split decision.
+- Lillehammer had fewer than **25,000** people, one of the smallest Olympic hosts.\*
+
 ## India at Lillehammer 1994
 
 - India did not take part.

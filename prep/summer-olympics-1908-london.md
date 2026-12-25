@@ -42,6 +42,14 @@ summary: "London 1908: facts at a glance, the big stories, little-known trivia a
 - Swede **Oscar Swahn** won shooting gold aged 60; in 1920 he won silver at 72, still the **oldest Olympic medallist**.
 - The story that American flag-bearer **Ralph Rose** refused to dip the flag to King Edward VII, and that teammate Martin Sheridan said "this flag dips to no earthly king", is a popular legend; the quote is probably invented.
 
+## Deeper cuts
+
+- The **swimming pool** was dug in the **infield** of the White City athletics track.
+- **Madge Syers** won the first women's **figure skating** title; she had already entered the 1902 World Championships against men, because there was no rule against it.
+- Archer **Queenie Newall** won gold at **53**, still the oldest female Olympic champion.
+- **John Taylor** ran in the winning **medley relay**, the first gold for an **African American**. He died of typhoid five months later.
+- Shooting included **running deer**, at a moving target shaped like a deer; it was held at several Games up to 1956.
+
 ## India at London 1908
 
 - India did not take part.

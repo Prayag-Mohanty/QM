@@ -40,6 +40,10 @@ summary: "Oslo 1952: facts at a glance, the big stories, little-known trivia and
 - West Germany's heavy bobsleigh teams won both events, and **weight limits** were brought in for bobsleigh afterwards.
 - The Games were opened by **Princess Ragnhild**, the king's granddaughter, the first time a woman opened an Olympics.
 
+## Deeper cuts
+
+- **Dick Button** landed the first **triple** jump in competition, a triple loop.
+
 ## India at Oslo 1952
 
 - India did not take part.

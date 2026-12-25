@@ -42,6 +42,11 @@ summary: "Sochi 2014: facts at a glance, the big stories, little-known trivia an
 - The cauldron was lit by Soviet greats **Irina Rodnina** (figure skating) and **Vladislav Tretiak** (ice hockey).
 - The mascots were a **polar bear**, a **hare** and a **leopard**.
 
+## Deeper cuts
+
+- Japan's **Yuzuru Hanyu** won figure skating, the first Asian man to do so.
+- **Darya Domracheva** won three biathlon golds for **Belarus**.
+
 ## India at Sochi 2014
 
 - The Indian Olympic Association had been **suspended** by the IOC, so India's three athletes, **Shiva Keshavan**, **Himanshu Thakur** and **Nadeem Iqbal**, marched under the **Olympic flag**.

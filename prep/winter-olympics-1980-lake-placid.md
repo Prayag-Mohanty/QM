@@ -40,6 +40,11 @@ summary: "Lake Placid 1980: facts at a glance, the big stories, little-known tri
 - Swede **Ingemar Stenmark** won both technical alpine events.
 - The mascot was **Roni**, a raccoon.
 
+## Deeper cuts
+
+- US hockey coach **Herb Brooks** picked a team of college players; his speech before the Soviet game is the centre of the film ***Miracle*** (2004).
+- A breakdown of the **bus** service left spectators stranded in the cold at the start of the Games.
+
 ## India at Lake Placid 1980
 
 - India did not take part.

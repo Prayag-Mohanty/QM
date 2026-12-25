@@ -43,6 +43,14 @@ summary: "Seoul 1988: facts at a glance, the big stories, little-known trivia an
 - **Anthony Nesty** of **Suriname** won the 100 m butterfly, the first Black swimmer to win Olympic gold. East German **Kristin Otto** won six swimming golds.
 - **Florence Griffith-Joyner**'s 100 m (10.49, set at the US trials) and 200 m (21.34, set in Seoul) world records still stand.
 
+## Deeper cuts
+
+- East German **Christa Luding-Rothenburger** won cycling silver in Seoul seven months after winning speed-skating gold in Calgary: the only athlete with Winter and Summer medals in the **same year**.
+- American swimmer **Matt Biondi** won **five golds**.
+- After a South Korean boxer lost, Korean officials and coaches **attacked** New Zealand referee **Keith Walker** in the ring.
+- The Games song "**Hand in Hand**" was sung by the group **Koreana** and topped charts in several countries.
+- **Table tennis** made its debut; China and South Korea shared the golds.
+
 ## India at Seoul 1988
 
 - No medals; the hockey team finished **sixth**.

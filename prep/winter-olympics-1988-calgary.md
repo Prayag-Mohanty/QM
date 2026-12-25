@@ -43,6 +43,11 @@ summary: "Calgary 1988: facts at a glance, the big stories, little-known trivia 
 - After Calgary, the ski jumping rules were changed to require minimum standards, sometimes called the "**Eddie the Eagle rule**".
 - The mascots were **Hidy and Howdy**, two polar bears.
 
+## Deeper cuts
+
+- The Jamaican bobsleigh team inspired the film ***Cool Runnings*** (1993), and Eddie Edwards the film ***Eddie the Eagle*** (2016).
+- American speed skater **Dan Jansen** fell in the 500 m hours after learning his **sister** had died.
+
 ## India at Calgary 1988
 
 - India sent **three** athletes; **Kishor Rahtna Rai** was the flag bearer.
