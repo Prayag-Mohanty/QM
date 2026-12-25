@@ -25,6 +25,7 @@ A literature round tests a few things again and again: **who wrote it under what
 | [Shakespeare](../shakespeare/) | His life, the plays, who said which line, and Shakespeare in India. |
 | [Indian Literature](../indian-literature/) | Epics and classics, Tagore, Indian English writers, the great writers of each language, detectives and comics. |
 | [Stories Behind the Classics](../stories-behind-the-classics/) | How books began, real people behind characters, bans, records and myths. |
+| [English Classics and Their Authors](../english-classics/) | Austen, the Brontës, Dickens, Eliot, Hardy, Shelley, Stoker, Wilde, Wells, Huxley, Orwell, Fitzgerald, Twain and more: trivia for each. |
 
 ## The latest winners
 
