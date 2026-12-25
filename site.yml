@@ -98,6 +98,7 @@ prep_categories:
     blurb: "Music, entertainment, literature and the arts."
     groups:
       - Literature
+      - Art
   - name: India
     blurb: "Indian history, geography, culture and current affairs."
     groups:
