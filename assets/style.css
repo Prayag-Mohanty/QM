@@ -619,6 +619,8 @@ body.embed .stage { flex: 1; width: 100%; max-height: calc(100vh - 55px); }
 /* Small, equal-size photos (prep pages): every picture is cropped to the same 4:3 frame. */
 .prep-prose p > img.place-thumb { width: 209px; height: 157px; max-width: 100%; object-fit: cover; object-position: center 30%; margin: 4px 8px 4px 0; vertical-align: top; display: inline-block; }
 .prep-prose td img.place-thumb { width: 209px; height: 157px; max-width: none; border-radius: 8px; object-fit: cover; object-position: center 30%; margin: 2px 0 8px; display: block; }
+.prep-prose td img.team-logo { width: 44px; height: 44px; max-width: none; object-fit: contain; display: inline-block; vertical-align: middle; margin: 0 6px 6px 0; box-sizing: border-box; padding: 3px; border-radius: 6px; background: #fff; }
+.prep-prose td img.team-logo + strong { display: block; }
 /* Flags and emblems (prep pages): every flag the same height, every emblem the same box. */
 .prep-prose img.flag-thumb { height: 48px; width: auto; max-width: 124px; border: 1px solid var(--line); border-radius: 3px; object-fit: contain; display: block; background: transparent; }
 .prep-prose img.emblem-thumb { height: 64px; width: auto; max-width: 80px; border-radius: 0; object-fit: contain; display: block; background: transparent; margin-bottom: 4px; }
