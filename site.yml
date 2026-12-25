@@ -93,6 +93,7 @@ prep_categories:
       - Olympics overview
       - Summer Olympics
       - Winter Olympics
+      - Sports and leagues
   - name: MELA
     blurb: "Music, entertainment, literature and the arts."
     groups:
