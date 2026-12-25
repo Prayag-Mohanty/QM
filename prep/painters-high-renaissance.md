@@ -12,7 +12,7 @@ function artNext(img){var f=img.closest('figure');function gone(){if(f)f.remove(
 var a=img.dataset.alt?img.dataset.alt.split(' '):[];if(a.length){img.src=a.shift();img.dataset.alt=a.join(' ');return;}
 var st=img.dataset.stage||'0';
 if(st==='0'&&img.dataset.wiki){img.dataset.stage='1';fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(img.dataset.wiki.replace(/ /g,'_'))).then(function(r){return r.json();}).then(function(j){var s=j&&j.thumbnail&&j.thumbnail.source;if(s){img.src=s;}else{artNext(img);}}).catch(function(){artNext(img);});return;}
-if((st==='0'||st==='1')&&img.dataset.q){img.dataset.stage='2';fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=480&gsrsearch='+encodeURIComponent(img.dataset.q)).then(function(r){return r.json();}).then(function(j){var p=j&&j.query&&j.query.pages,s=null;if(p){for(var k in p){if(p[k].thumbnail){s=p[k].thumbnail.source;}}}if(s){img.src=s;}else{gone();}}).catch(gone);return;}
+if((st==='0'||st==='1')&&img.dataset.q){img.dataset.stage='2';fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=500&gsrsearch='+encodeURIComponent(img.dataset.q)).then(function(r){return r.json();}).then(function(j){var p=j&&j.query&&j.query.pages,s=null;if(p){for(var k in p){if(p[k].thumbnail){s=p[k].thumbnail.source;}}}if(s){img.src=s;}else{gone();}}).catch(gone);return;}
 gone();}
 </script>
 
@@ -20,7 +20,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Leonardo da Vinci (1452–1519)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Mona_Lisa.jpg?width=480" data-wiki="Mona Lisa" data-q="Mona Lisa Leonardo painting" alt="Leonardo, Mona Lisa (c. 1503–19), Louvre" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>Mona Lisa</em> (c. 1503–19), Louvre</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Mona_Lisa.jpg?width=500" data-wiki="Mona Lisa" data-q="Mona Lisa Leonardo painting" alt="Leonardo, Mona Lisa (c. 1503–19), Louvre" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>Mona Lisa</em> (c. 1503–19), Louvre</figcaption></figure>
 
 **The Mona Lisa**
 
@@ -33,7 +33,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 - It was valued at **$100 million** for insurance before a US tour in **1962–63**, a Guinness record.
 - It has been attacked with acid and a rock (both 1956), a teacup (2009), a **cake** (2022) and **soup** (2024), and sits behind bulletproof glass.
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg?width=480" data-wiki="The Last Supper (Leonardo)" data-q="The Last Supper Leonardo painting" alt="Leonardo, The Last Supper (1495–98), Santa Maria delle Grazie, Milan" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>The Last Supper</em> (1495–98), Santa Maria delle Grazie, Milan</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg?width=500" data-wiki="The Last Supper (Leonardo)" data-q="The Last Supper Leonardo painting" alt="Leonardo, The Last Supper (1495–98), Santa Maria delle Grazie, Milan" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>The Last Supper</em> (1495–98), Santa Maria delle Grazie, Milan</figcaption></figure>
 
 **The Last Supper**
 
@@ -43,7 +43,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 - A restoration took **21 years** (1978–1999). Visitors get about **15 minutes** in small groups.\*
 - It shows the moment after Jesus says one of them will betray him. Vasari says Leonardo threatened to use the nagging **prior** of the monastery as the model for **Judas**.
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Lady_with_an_Ermine_-_Google_Art_Project.jpg?width=480" data-wiki="Lady with an Ermine" data-q="Lady with an Ermine Leonardo painting" alt="Leonardo, Lady with an Ermine (c. 1489–91), Kraków" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>Lady with an Ermine</em> (c. 1489–91), Kraków</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Lady_with_an_Ermine_-_Google_Art_Project.jpg?width=500" data-wiki="Lady with an Ermine" data-q="Lady with an Ermine Leonardo painting" alt="Leonardo, Lady with an Ermine (c. 1489–91), Kraków" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Leonardo, <em>Lady with an Ermine</em> (c. 1489–91), Kraków</figcaption></figure>
 
 **More Leonardo**
 
@@ -56,7 +56,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Michelangelo (1475–1564)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam.jpg?width=480" data-wiki="The Creation of Adam" data-q="The Creation of Adam Michelangelo painting" alt="Michelangelo, The Creation of Adam (c. 1512), Sistine Chapel" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Michelangelo, <em>The Creation of Adam</em> (c. 1512), Sistine Chapel</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam.jpg?width=500" data-wiki="The Creation of Adam" data-q="The Creation of Adam Michelangelo painting" alt="Michelangelo, The Creation of Adam (c. 1512), Sistine Chapel" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Michelangelo, <em>The Creation of Adam</em> (c. 1512), Sistine Chapel</figcaption></figure>
 
 - He thought of himself as a **sculptor** and tried to get out of painting the **Sistine ceiling** (1508–12).
 - He painted it **standing** on a scaffold he designed, head bent back, **not lying down**. He wrote a comic poem about his neck, his beard pointing to the sky and paint dripping on his face.
@@ -70,7 +70,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Raphael (1483–1520)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Raffael_058.jpg?width=480" data-wiki="The School of Athens" data-q="The School of Athens Raphael painting" alt="Raphael, The School of Athens (1509–11), Vatican" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Raphael, <em>The School of Athens</em> (1509–11), Vatican</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Raffael_058.jpg?width=500" data-wiki="The School of Athens" data-q="The School of Athens Raphael painting" alt="Raphael, The School of Athens (1509–11), Vatican" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Raphael, <em>The School of Athens</em> (1509–11), Vatican</figcaption></figure>
 
 - In ***The School of Athens***, **Plato** is thought to have Leonardo's face, the brooding **Heraclitus** in front, added late, Michelangelo's, and **Euclid** the architect **Bramante**'s. Raphael put **himself** near the right edge, looking out at us.
 - The two bored **cherubs** at the bottom of the ***Sistine Madonna*** are some of the most reproduced figures in art, on stamps, mugs and wrapping paper. The **Soviet army** took the painting in **1945** and returned it to Dresden in **1955**.
@@ -81,7 +81,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Titian (c. 1490–1576)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Titian_-_Venus_of_Urbino_-_Google_Art_Project.jpg?width=480" data-wiki="Venus of Urbino" data-q="Venus of Urbino Titian painting" alt="Titian, Venus of Urbino (1538), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Titian, <em>Venus of Urbino</em> (1538), Uffizi</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Titian_-_Venus_of_Urbino_-_Google_Art_Project.jpg?width=500" data-wiki="Venus of Urbino" data-q="Venus of Urbino Titian painting" alt="Titian, Venus of Urbino (1538), Uffizi" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Titian, <em>Venus of Urbino</em> (1538), Uffizi</figcaption></figure>
 
 - **Mark Twain**, visiting the Uffizi, called the *Venus of Urbino* the "foulest, the vilest, the obscenest picture the world possesses". **Manet** based ***Olympia*** on it.
 - A story goes that Emperor **Charles V** stooped to pick up Titian's dropped **brush**, an unheard-of honour.
@@ -92,7 +92,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Giorgione (c. 1477–1510)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Giorgione_019.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Giorgione_-_La_tempesta.jpg?width=480" data-wiki="The Tempest (Giorgione)" data-q="The Tempest Giorgione painting" alt="Giorgione, The Tempest (c. 1508), Accademia, Venice" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Giorgione, <em>The Tempest</em> (c. 1508), Accademia, Venice</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Giorgione_019.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Giorgione_-_La_tempesta.jpg?width=500" data-wiki="The Tempest (Giorgione)" data-q="The Tempest Giorgione painting" alt="Giorgione, The Tempest (c. 1508), Accademia, Venice" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Giorgione, <em>The Tempest</em> (c. 1508), Accademia, Venice</figcaption></figure>
 
 - Only about **six** paintings are agreed to be his. He died of **plague** at about 32.
 - ***The Tempest*** has no agreed subject. **X-rays** show that the young man on the left was painted over a **bathing woman**.
@@ -101,7 +101,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Tintoretto (1518–1594)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Tintoretto_-_The_Last_Supper.jpg?width=480" data-wiki="The Last Supper (Tintoretto)" data-q="The Last Supper Tintoretto painting" alt="Tintoretto, The Last Supper (1592–94), San Giorgio Maggiore" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Tintoretto, <em>The Last Supper</em> (1592–94), San Giorgio Maggiore</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Tintoretto_-_The_Last_Supper.jpg?width=500" data-wiki="The Last Supper (Tintoretto)" data-q="The Last Supper Tintoretto painting" alt="Tintoretto, The Last Supper (1592–94), San Giorgio Maggiore" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Tintoretto, <em>The Last Supper</em> (1592–94), San Giorgio Maggiore</figcaption></figure>
 
 - "Tintoretto" means "**little dyer**": his father was a cloth dyer.
 - Competing for a commission at the **Scuola di San Rocco**, he did not bring a sketch like the others; he had **secretly installed** a finished painting in the ceiling.
@@ -112,7 +112,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Paolo Veronese (1528–1588)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Wedding_at_Cana%2C_by_Paolo_Veronese%2C_from_C2RMF_retouched.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Paolo_Veronese_008.jpg?width=480" data-wiki="The Wedding at Cana" data-q="The Wedding at Cana Veronese painting" alt="Veronese, The Wedding at Cana (1563), Louvre" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Veronese, <em>The Wedding at Cana</em> (1563), Louvre</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/The_Wedding_at_Cana%2C_by_Paolo_Veronese%2C_from_C2RMF_retouched.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Paolo_Veronese_008.jpg?width=500" data-wiki="The Wedding at Cana" data-q="The Wedding at Cana Veronese painting" alt="Veronese, The Wedding at Cana (1563), Louvre" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Veronese, <em>The Wedding at Cana</em> (1563), Louvre</figcaption></figure>
 
 - ***The Wedding at Cana***, about **6.8 m by 9.9 m**, is the **largest painting in the Louvre**, and it hangs **facing the Mona Lisa**.
 - **Napoleon**'s troops cut it in **half** to take it from Venice to Paris in **1797**.
@@ -121,7 +121,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Albrecht Dürer (1471–1528)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Selbstportr%C3%A4t_im_Pelzrock.jpg?width=480" data-wiki="Self-Portrait (Dürer, Munich)" data-q="Self-Portrait Dürer painting" alt="Dürer, Self-Portrait (1500), Alte Pinakothek, Munich" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Dürer, <em>Self-Portrait</em> (1500), Alte Pinakothek, Munich</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Selbstportr%C3%A4t_im_Pelzrock.jpg?width=500" data-wiki="Self-Portrait (Dürer, Munich)" data-q="Self-Portrait Dürer painting" alt="Dürer, Self-Portrait (1500), Alte Pinakothek, Munich" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Dürer, <em>Self-Portrait</em> (1500), Alte Pinakothek, Munich</figcaption></figure>
 
 - In his **1500** self-portrait he faces us head-on, a pose then kept for **Christ**.
 - His "**AD**" monogram was a trademark. He took the engraver **Marcantonio Raimondi** to court in Venice for copying his prints, an early **copyright** case.
@@ -132,7 +132,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Hans Holbein the Younger (c. 1497–1543)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Hans_Holbein_the_Younger_-_The_Ambassadors_-_WGA11526.jpg?width=480" data-wiki="The Ambassadors (Holbein)" data-q="The Ambassadors Holbein painting" alt="Holbein, The Ambassadors (1533), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Holbein, <em>The Ambassadors</em> (1533), National Gallery, London</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Hans_Holbein_the_Younger_-_The_Ambassadors_-_WGA11526.jpg?width=500" data-wiki="The Ambassadors (Holbein)" data-q="The Ambassadors Holbein painting" alt="Holbein, The Ambassadors (1533), National Gallery, London" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Holbein, <em>The Ambassadors</em> (1533), National Gallery, London</figcaption></figure>
 
 - The smear across the floor of ***The Ambassadors*** is a stretched **skull**. It snaps into shape only when seen from the side, close to the wall: a trick called **anamorphosis**.
 - There is a tiny **crucifix** half hidden behind the curtain at top left, and a **lute** with a broken string.
@@ -143,7 +143,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Pieter Bruegel the Elder (c. 1525–1569)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_WGA3409.jpg?width=480" data-wiki="The Hunters in the Snow" data-q="The Hunters in the Snow Bruegel painting" alt="Bruegel, The Hunters in the Snow (1565), Vienna" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Bruegel, <em>The Hunters in the Snow</em> (1565), Vienna</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_WGA3409.jpg?width=500" data-wiki="The Hunters in the Snow" data-q="The Hunters in the Snow Bruegel painting" alt="Bruegel, The Hunters in the Snow (1565), Vienna" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Bruegel, <em>The Hunters in the Snow</em> (1565), Vienna</figcaption></figure>
 
 - ***The Hunters in the Snow*** appears in **Andrei Tarkovsky**'s film ***Solaris*** (1972).
 - ***Netherlandish Proverbs*** shows about **100** proverbs at once, from "banging your head against a brick wall" to "big fish eat little fish".
@@ -154,7 +154,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## Giuseppe Arcimboldo (1526–1593)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.tiff?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Arcimboldo_Vertumnus.jpg?width=480" data-wiki="Vertumnus (painting)" data-q="Vertumnus Arcimboldo painting" alt="Arcimboldo, Vertumnus (c. 1591), Skokloster Castle" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Arcimboldo, <em>Vertumnus</em> (c. 1591), Skokloster Castle</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.tiff?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/Arcimboldo_Vertumnus.jpg?width=500" data-wiki="Vertumnus (painting)" data-q="Vertumnus Arcimboldo painting" alt="Arcimboldo, Vertumnus (c. 1591), Skokloster Castle" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>Arcimboldo, <em>Vertumnus</em> (c. 1591), Skokloster Castle</figcaption></figure>
 
 - ***Vertumnus*** is a portrait of Emperor **Rudolf II** as the Roman god of the seasons, made of fruit, vegetables and flowers. Rudolf loved it.
 - **Swedish** troops took it when they sacked **Prague** in **1648**; it is still in **Skokloster Castle**, Sweden.
@@ -163,7 +163,7 @@ Part of [Great Painters](../great-painters/). Pictures load from Wikimedia Commo
 
 ## El Greco (1541–1614)
 
-<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG?width=480" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/El_Greco_-_El_Entierro_del_Conde_de_Orgaz.JPG?width=480" data-wiki="The Burial of the Count of Orgaz" data-q="The Burial of the Count of Orgaz El Greco painting" alt="El Greco, The Burial of the Count of Orgaz (1586–88), Toledo" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>El Greco, <em>The Burial of the Count of Orgaz</em> (1586–88), Toledo</figcaption></figure>
+<figure class="art-fig"><img class="art-img" src="https://en.wikipedia.org/wiki/Special:FilePath/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG?width=500" data-alt="https://en.wikipedia.org/wiki/Special:FilePath/El_Greco_-_El_Entierro_del_Conde_de_Orgaz.JPG?width=500" data-wiki="The Burial of the Count of Orgaz" data-q="The Burial of the Count of Orgaz El Greco painting" alt="El Greco, The Burial of the Count of Orgaz (1586–88), Toledo" loading="lazy" referrerpolicy="no-referrer" onerror="artNext(this)"><figcaption>El Greco, <em>The Burial of the Count of Orgaz</em> (1586–88), Toledo</figcaption></figure>
 
 - He was **Domenikos Theotokopoulos**, from **Crete**, and signed his paintings in **Greek** letters. "El Greco" means "the Greek".
 - In ***The Burial of the Count of Orgaz***, the boy pointing in front is his son **Jorge Manuel**; the handkerchief in his pocket bears the boy's birth year, **1578**.
