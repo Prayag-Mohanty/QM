@@ -35,7 +35,13 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 
 ## Little-known facts
 
-- Each medal held a hexagon of original **iron** from the **Eiffel Tower**. Many were later replaced after athletes complained they had **deteriorated**.
+- Each medal held an **18 g hexagon** of original **iron** from the **Eiffel Tower**, held by six claws shaped like the tower's rivets. The hexagon is France's nickname, *l'Hexagone*. Medals were designed by the jeweller **Chaumet** and struck by the **Monnaie de Paris**. Many were later replaced after athletes complained they had **deteriorated**.
+- The Olympic medals' reverse kept the traditional **Nike** and **Acropolis** but added the **Eiffel Tower** for the first time. The Paralympic medals show the view looking up from **under the tower**.
+- The cauldron was the first Olympic cauldron with **no flame**: **40 LED** projectors and **200 high-pressure mist nozzles**, built with **EDF**. The **7 m** ring hung under a **30 m** balloon that rose about **60 m** each night. It honoured the first **manned gas-balloon flight**, from the **Tuileries** in **1783**.
+- Designer **Mathieu Lehanneur** made the torch, the relay cauldron and the main cauldron as one set, matching France's motto: the **torch** for *Égalité*, the **relay cauldron** for *Fraternité* and the **Tuileries cauldron** for *Liberté*.
+- The torch is **symmetrical** top to bottom and side to side, for equality, and the Olympics and Paralympics used the **same torch design** for the first time.\*
+- The last runners before the cauldron included **Charles Coste**, the oldest living French Olympic champion, aged **100**.
+- The balloon cauldron was brought back for the summers after the Games, starting in **June 2025**, with a plan to fly it each summer until **2028**.\*
 - The **surfing** was held at **Teahupo'o** in **Tahiti**, about **15,700 km** from Paris: the farthest an Olympic event has ever been from the host city.
 - After a **€1.4 billion** clean-up, the **triathlon** and marathon swimming took place in the **Seine**; Mayor **Anne Hidalgo** swam in it beforehand to prove it was safe.
 - Turkish shooter **Yusuf Dikeç** won silver wearing ordinary glasses, with one hand in his pocket, and went viral.
@@ -51,6 +57,7 @@ summary: "Paris 2024: facts at a glance, the big stories, little-known trivia an
 - **Vinesh Phogat** was disqualified on the morning of the 50 kg wrestling final for being **100 g overweight**; her appeal to the Court of Arbitration for Sport failed.
 - India had **six fourth-place** finishes, including **Lakshya Sen** (badminton) and **Mirabai Chanu** (weightlifting).
 - Goalkeeper **P. R. Sreejesh** retired after a second straight hockey bronze.
+- The torches were made from steel by **ArcelorMittal**, the company run by India-born **Lakshmi Mittal**, an official partner of the Games.\*
 
 ## Sources
 
