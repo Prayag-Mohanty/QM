@@ -43,6 +43,14 @@ summary: "Tokyo 2020: facts at a glance, the big stories, little-known trivia an
 - The opening ceremony included performers acting out all **50 sports pictograms**, a nod to the pictograms first created for Tokyo 1964.
 - The mascot **Miraitowa** was chosen by votes from **schoolchildren** across Japan.
 
+## Deeper cuts
+
+- Dutch runner **Sifan Hassan** won medals in the **1500 m**, **5000 m** and **10,000 m**, two of them gold.
+- **Karsten Warholm** ran the 400 m hurdles in **45.94**, the first under 46 seconds.
+- Japan's **Momiji Nishiya** won skateboarding gold at **13**.
+- Diver **Tom Daley** was photographed **knitting** in the stands between events.
+- India's women's **hockey** team finished **fourth**, beating Australia on the way, and **Aditi Ashok** was fourth in golf.
+
 ## India at Tokyo 2020
 
 - **Seven medals**, India's best ever: **Neeraj Chopra** won the **javelin** with **87.58 m** on **7 August 2021**, India's first athletics gold. The Athletics Federation of India now marks 7 August as **National Javelin Day**.

@@ -37,6 +37,11 @@ summary: "Innsbruck 1964: facts at a glance, the big stories, little-known trivi
 - Italian bobsledder **Eugenio Monti** lent a bolt from his own sled to British rivals **Tony Nash** and **Robin Dixon**, who won gold. He received the first **Pierre de Coubertin medal** for sportsmanship.
 - The cauldron was lit by Austrian skier **Josl Rieder**.
 
+## Deeper cuts
+
+- Soviet skater **Lidia Skoblikova** became the first to win **six** Winter golds over two Games.
+- Nash and Dixon's two-man bobsleigh win was Britain's only Winter gold between **1952** and **1976**.
+
 ## India at Innsbruck 1964
 
 - **Jeremy Bujakowski**, an alpine skier, was India's **first Winter Olympian** and its only athlete.

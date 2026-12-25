@@ -44,6 +44,14 @@ summary: "London 2012: facts at a glance, the big stories, little-known trivia a
 - According to their back story, the mascots **Wenlock** and **Mandeville** were made from the last drops of steel used to build the stadium. Wenlock is named after **Much Wenlock**, whose Olympian Games inspired Coubertin.
 - **Kirani James** won **Grenada**'s first Olympic medal, a 400 m gold. **David Rudisha** won the 800 m in a world record of 1:40.91.
 
+## Deeper cuts
+
+- Chinese swimmer **Ye Shiwen**, 16, swam the last 50 m of the 400 m IM faster than **Ryan Lochte** in the men's race.
+- At the women's football at Hampden Park, **North Korea**'s players were introduced with the **South Korean** flag and walked off for an hour.
+- **Felix Sánchez** won the 400 m hurdles again, eight years after 2004, with a photo of his late grandmother in his shoe.
+- **Yogeshwar Dutt**'s wrestling bronze was later raised to **silver** after the silver medallist, who had died in a car crash, was found to have doped.\*
+- **Mary Kom** won boxing bronze in the first women's Olympic boxing.
+
 ## India at London 2012
 
 - **Six medals**, then India's best: silvers for **Vijay Kumar** (25 m rapid-fire pistol) and **Sushil Kumar** (wrestling); bronzes for **Gagan Narang** (10 m air rifle), **Saina Nehwal** (badminton), **Mary Kom** (flyweight boxing) and **Yogeshwar Dutt** (wrestling).

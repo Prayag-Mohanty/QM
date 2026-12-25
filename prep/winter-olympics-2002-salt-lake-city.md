@@ -43,6 +43,11 @@ summary: "Salt Lake City 2002: facts at a glance, the big stories, little-known 
 - **Ole Einar Bjørndalen** won all four men's biathlon events.
 - The mascots were **Powder** (a snowshoe hare), **Copper** (a coyote) and **Coal** (a black bear).
 
+## Deeper cuts
+
+- **Apolo Ohno** won short-track gold after the South Korean leader was disqualified.
+- The first Winter Games after the 2001 attacks had the heaviest security of any Olympics to that date.
+
 ## India at Salt Lake City 2002
 
 - **Shiva Keshavan** (luge) was India's only athlete again.

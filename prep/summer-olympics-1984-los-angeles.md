@@ -44,6 +44,14 @@ summary: "Los Angeles 1984: facts at a glance, the big stories, little-known tri
 - **Mary Decker** fell after tangling with barefoot runner **Zola Budd**, a South African running for Britain, in the 3000 m.
 - **Synchronised swimming** and **rhythmic gymnastics** made their debut.
 
+## Deeper cuts
+
+- **Mary Lou Retton** won the all-around after a **perfect 10** on her last vault.
+- **Carl Lewis** was **booed** for passing his last four long jumps once he was sure of gold.
+- Briton **Daley Thompson** won the decathlon again and **whistled** through the anthem.
+- **Edwin Moses** took the athletes' oath.
+- India's hockey team finished **fifth**.
+
 ## India at Los Angeles 1984
 
 - **P. T. Usha** finished **fourth** in the **400 m hurdles**, missing bronze by **1/100 of a second**. She was the first Indian woman to reach an Olympic track final.

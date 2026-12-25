@@ -43,6 +43,14 @@ summary: "Mexico City 1968: facts at a glance, the big stories, little-known tri
 - **Enriqueta Basilio**, a hurdler, became the first woman to light the cauldron.
 - The op-art **logo**, by **Lance Wyman**, became a classic of graphic design. A synthetic **Tartan** track was used for the first time at an Olympics.
 
+## Deeper cuts
+
+- **Jim Hines** ran **9.95** in the 100 m, the first sub-10 time on electronic timing; it stood for 15 years.
+- **Wyomia Tyus** became the first person to win the 100 m twice.
+- Kenya's **Kip Keino** won the 1500 m despite a **gallbladder** infection; stuck in traffic, he is said to have jogged to the stadium.\*
+- **George Foreman** waved a small US flag after winning heavyweight gold.
+- **Lee Evans** set a 400 m world record (43.86) that lasted 20 years.
+
 ## India at Mexico City 1968
 
 - **Hockey bronze**. For the first time, India did not reach the Olympic hockey final.

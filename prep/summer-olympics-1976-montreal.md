@@ -44,6 +44,14 @@ summary: "Montreal 1976: facts at a glance, the big stories, little-known trivia
 - The stadium's inclined **tower** was finished only in **1987**, eleven years later.
 - Women's **basketball**, **handball** and **rowing** made their debut.
 
+## Deeper cuts
+
+- Cuba's **Alberto Juantorena** won the **400 m** and **800 m**, the only man to do the double at an Olympics.
+- Japanese gymnast **Shun Fujimoto** landed his rings routine on a **broken kneecap** to help Japan win team gold.
+- **Edwin Moses** won the 400 m hurdles; he would then win **122 races in a row**.
+- US boxers **Sugar Ray Leonard** and the brothers **Michael** and **Leon Spinks** all won gold.
+- East German women won **11 of the 13** swimming events. American **Shirley Babashoff** said they were doping and was called "**Surly Shirley**"; files opened after 1990 showed she was right.
+
 ## India at Montreal 1976
 
 - India's **hockey** team finished **seventh**, the first Games since 1928 without a hockey medal. It was the first Olympics on **artificial turf**, which hurt India's ball-skill game.

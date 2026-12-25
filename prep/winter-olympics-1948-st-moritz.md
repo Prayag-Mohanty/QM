@@ -37,6 +37,12 @@ summary: "St. Moritz 1948: facts at a glance, the big stories, little-known triv
 - France's **Henri Oreiller** won the first Olympic **downhill**.
 - The ice hockey was won by Canada's **RCAF Flyers**, an air force team.
 
+## Deeper cuts
+
+- **Gretchen Fraser** won the slalom, the first American skiing gold.
+- Switzerland's **Hans Gerschwiler** took silver behind Dick Button in figure skating.
+- Two US hockey teams arrived; the one that played was later struck from the results.
+
 ## India at St. Moritz 1948
 
 - India did not take part.

@@ -40,6 +40,14 @@ summary: "Melbourne 1956: facts at a glance, the big stories, little-known trivi
 - Many Hungarian athletes **defected** after the Games rather than go home.
 - Soviet runner **Vladimir Kuts** won the 5000 m and 10,000 m.
 
+## Deeper cuts
+
+- Australian swimmer **Murray Rose**, 17, won three golds on a **vegan** diet; the press called him the "**seaweed streak**".
+- Hungarian boxer **László Papp** won his **third** straight gold, the first boxer to do so.
+- Briton **Chris Brasher** won the steeplechase after being first **disqualified** and then reinstated; he later founded the London Marathon.
+- The equestrian events in **Stockholm**, in June, were held five months before the rest of the Games.
+- **Milkha Singh** ran at these Games but went out in the heats; he said meeting champion **Charles Jenkins** inspired him.\*
+
 ## India at Melbourne 1956
 
 - **Hockey gold**, the **sixth in a row**, beating **Pakistan 1–0** in the final. Captain **Balbir Singh Sr.** played with a **fractured finger**.

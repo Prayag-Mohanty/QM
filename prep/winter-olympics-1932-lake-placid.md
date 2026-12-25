@@ -38,6 +38,12 @@ summary: "Lake Placid 1932: facts at a glance, the big stories, little-known tri
 - **Sled-dog racing** was a demonstration sport.
 - **Billy Fiske** won his second bobsleigh gold.
 
+## Deeper cuts
+
+- **Sonja Henie** won her second figure-skating gold.
+- Lack of snow meant snow had to be trucked in from **Canada**.\*
+- Speed skating was raced in packs, which the Americans were used to.
+
 ## India at Lake Placid 1932
 
 - India did not take part.

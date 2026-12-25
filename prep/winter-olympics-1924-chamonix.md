@@ -39,6 +39,12 @@ summary: "Chamonix 1924: facts at a glance, the big stories, little-known trivia
 - **Military patrol**, a forerunner of **biathlon**, was held.
 - The **Prix olympique d'alpinisme**, a gold medal for mountaineering, went to the British **1922 Everest expedition**, including Sherpa and Gurkha climbers from British India.
 
+## Deeper cuts
+
+- Finland's **Clas Thunberg** won **three** speed-skating golds.
+- Only **16 nations** took part, and Canada's hockey team scored 110 goals in five games.
+- The British curling team's medals were confirmed as Olympic only in **2006**, after research by a Scottish newspaper.
+
 ## India at Chamonix 1924
 
 - India did not take part.

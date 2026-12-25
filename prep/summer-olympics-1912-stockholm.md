@@ -43,6 +43,14 @@ summary: "Stockholm 1912: facts at a glance, the big stories, little-known trivi
 - **Finland** and **Bohemia** competed as their own teams although they were parts of the Russian and Austro-Hungarian empires. Women's **swimming and diving** made their debut.
 - **Japan** took part for the first time, with just two athletes.
 
+## Deeper cuts
+
+- Jim Thorpe's shoes were **stolen** on the day of a decathlon event; he competed in two odd shoes found in a rubbish bin, one too big.\*
+- **Hannes Kolehmainen** won three golds and was the original "**Flying Finn**", eight years before Nurmi.
+- Oscar Swahn and his son **Alfred** won gold together in the **running deer** team shooting.
+- Shizo Kanakuri was invited back to Stockholm in **1967** to finish his marathon: his time was **54 years, 8 months, 6 days** and a few hours.
+- Duke **Kahanamoku**, later the father of modern surfing, won the 100 m freestyle.
+
 ## India at Stockholm 1912
 
 - India did not take part.

@@ -42,6 +42,11 @@ summary: "Vancouver 2010: facts at a glance, the big stories, little-known trivi
 - Britain's **Amy Williams** won skeleton gold on a sled she called "**Arthur**".
 - The mascots drew on **First Nations** legends: **Quatchi** (a sasquatch) and **Miga** (part orca, part Kermode "spirit" bear).
 
+## Deeper cuts
+
+- South Korea's **Kim Yuna** won figure skating with a record score.
+- Canadian skater **Joannie Rochette** won bronze days after her **mother** died in Vancouver.
+
 ## India at Vancouver 2010
 
 - Three athletes: luger **Shiva Keshavan** (the flag bearer) and skiers **Jamyang Namgial** and **Tashi Lundup**.

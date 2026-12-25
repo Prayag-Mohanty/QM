@@ -43,6 +43,11 @@ summary: "Albertville 1992: facts at a glance, the big stories, little-known tri
 - **Croatia** and **Slovenia** competed for the first time as independent countries.
 - The mascot was **Magique**, a star-shaped imp.
 
+## Deeper cuts
+
+- **Midori Ito** of Japan landed the first **triple axel** by a woman at an Olympics.
+- **Bonnie Blair** won the 500 m again.
+
 ## India at Albertville 1992
 
 - Alpine skiers **Lal Chuni** and **Nanak Chand** competed.

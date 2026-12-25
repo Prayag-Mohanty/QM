@@ -44,6 +44,14 @@ summary: "Barcelona 1992: facts at a glance, the big stories, little-known trivi
 - **Badminton**, **baseball** and women's **judo** became full medal sports.
 - Mascot **Cobi**, a Catalan sheepdog drawn in a cubist style by **Javier Mariscal**.
 
+## Deeper cuts
+
+- Ethiopia's **Derartu Tulu** won the 10,000 m, the first Black African woman Olympic champion. She ran a lap of honour with white South African **Elana Meyer**.
+- Briton **Linford Christie** won the 100 m at **32**, the oldest winner of the event.
+- **Kevin Young** ran the first 400 m hurdles under 47 seconds (46.78).
+- Indonesia's **Susi Susanti** and **Alan Budikusuma**, an engaged couple, won the first badminton golds.
+- **South Africa** returned after 32 years.
+
 ## India at Barcelona 1992
 
 - No medals. India's hockey team finished **seventh**.

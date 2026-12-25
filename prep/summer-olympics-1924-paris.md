@@ -43,6 +43,14 @@ summary: "Paris 1924: facts at a glance, the big stories, little-known trivia an
 - Irish painter **Jack B. Yeats**, brother of the poet, won a **silver** in the art competitions, the Irish Free State's first Olympic medal.
 - This was Coubertin's last Games as IOC president.
 
+## Deeper cuts
+
+- Harold Abrahams was coached by **Sam Mussabini**, a professional coach of Arab and French descent; the Amateur Athletic Association would not let him into the stadium.\*
+- The swimming was held in the **Piscine des Tourelles**, the first 50 m Olympic pool with **lane ropes**.\*
+- **Duke Kahanamoku** took silver behind Johnny Weissmuller in the 100 m freestyle, and his brother **Sam** took bronze.
+- American **Helen Wills** won two tennis golds; tennis then left the Olympics for 64 years.
+- The Games were the first with **live radio** commentary.\*
+
 ## India at Paris 1924
 
 - India sent **13 athletes in two sports** (athletics and tennis). No medals were won.

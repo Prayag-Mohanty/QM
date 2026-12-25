@@ -39,6 +39,12 @@ summary: "St. Moritz 1928: facts at a glance, the big stories, little-known triv
 - **Germany** returned to the Olympics for the first time since World War I.
 - **Argentina**, **Japan** and **Mexico** made their Winter debut.
 
+## Deeper cuts
+
+- Sweden's **Gillis Grafström** won his **third** straight figure-skating title.
+- **Clas Thunberg** won two more speed-skating golds aged **34**.
+- St. Moritz hosted again in **1948**, the first place to host the Winter Games twice.
+
 ## India at St. Moritz 1928
 
 - India did not take part.

@@ -41,6 +41,13 @@ summary: "Amsterdam 1928: facts at a glance, the big stories, little-known trivi
 - The women's **800 m** was dropped for **32 years** after reports that the runners had collapsed in exhaustion. The reports were exaggerated: winner **Lina Radke** set a world record.
 - Queen **Wilhelmina** did not attend the opening; her husband **Prince Hendrik** opened the Games instead.
 
+## Deeper cuts
+
+- American **Betty Robinson** won the first women's Olympic 100 m aged **16**. Three years later she was badly hurt in a plane crash and was at first thought dead; she came back to win relay gold in 1936.
+- Polish discus thrower **Halina Konopacka** won the first women's athletics gold.
+- The **400 m track** used here became the standard length for later Games.
+- Dutch customs are said to have broken Dhyan Chand's **hockey stick** to check it for a magnet. The story is popular but has no firm source.\*
+
 ## India at Amsterdam 1928
 
 - **Hockey gold**, beating the Netherlands **3–0** in the final. India did not concede a goal in the whole tournament.

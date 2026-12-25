@@ -42,6 +42,14 @@ summary: "Moscow 1980: facts at a glance, the big stories, little-known trivia a
 - Basketball star **Sergei Belov** lit the cauldron.
 - The USA held an alternative meet for boycotting nations, the "**Liberty Bell Classic**", in Philadelphia.
 
+## Deeper cuts
+
+- Ethiopia's **Miruts Yifter**, "**Yifter the Shifter**", won the 5000 m and 10,000 m.
+- Britain's rivals swapped events: **Steve Ovett** won Coe's best event, the 800 m, and **Sebastian Coe** won the 1500 m.
+- Polish pole vaulter **Władysław Kozakiewicz** set a world record and made a rude arm gesture at the booing Soviet crowd.
+- Britain's **Allan Wells** won the 100 m.
+- **Mohammed Shahid** was in India's gold-medal hockey team; he became one of India's greatest dribblers.
+
 ## India at Moscow 1980
 
 - **Hockey gold**, India's **eighth** and most recent, beating **Spain 4–3** in the final. With many top teams boycotting, only six teams played. **Vasudevan Baskaran** was the captain and **Mohammed Shahid** a star forward.

@@ -39,6 +39,11 @@ summary: "Cortina d'Ampezzo 1956: facts at a glance, the big stories, little-kno
 - Italian bobsledder **Eugenio Monti** won two silvers; he won his first golds at 40, in 1968.
 - Cortina had been chosen for the cancelled **1944** Games, and returned as co-host in **2026**.
 
+## Deeper cuts
+
+- The Soviet Union won **ice hockey** gold at its first Winter Games.
+- **Toni Sailer** won his three alpine events by huge margins, including 6.2 seconds in the giant slalom.
+
 ## India at Cortina d'Ampezzo 1956
 
 - India did not take part.

@@ -42,6 +42,11 @@ summary: "Nagano 1998: facts at a glance, the big stories, little-known trivia a
 - Figure skater **Midori Ito** lit the cauldron.
 - The four owl mascots were the **Snowlets**: Sukki, Nokki, Lekki and Tsukki.
 
+## Deeper cuts
+
+- Japan's **Kazuyoshi Funaki** won ski-jumping gold at home, and Japan won the team event.
+- **Dominik Hašek** in goal led the Czech Republic to the first Olympic hockey gold with NHL players.
+
 ## India at Nagano 1998
 
 - **Shiva Keshavan**, a 16-year-old **luger** from Manali, was India's only athlete: the first of his **six** Games.

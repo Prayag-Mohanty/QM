@@ -42,6 +42,14 @@ summary: "London 1948: facts at a glance, the big stories, little-known trivia a
 - Food **rationing** was still in force; athletes were given the same extra rations as dockers and miners.**Emil Zátopek** won his first gold, in the 10,000 m.
 - The **art competitions** were held for the last time.
 
+## Deeper cuts
+
+- **Germany** and **Japan** were not invited, and the **USSR**, not yet in the IOC, did not take part.
+- The swimming was held in the **Empire Pool**, Wembley, the first **indoor** Olympic pool.\*
+- **Victoria Manalo Draves**, a Filipino-American diver, won two golds, the first Asian-American Olympic champion.
+- **Balbir Singh Sr.** scored **six goals** against Argentina in his first Olympic match.
+- **Emil Zátopek** won the 10,000 m by nearly a lap.
+
 ## India at London 1948
 
 - **Hockey gold**, India's first as an independent nation, beating **Great Britain 4–0** at Wembley on **12 August 1948**. It inspired the 2018 Hindi film ***Gold***. **Balbir Singh Sr.** scored twice in the final.

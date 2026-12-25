@@ -42,6 +42,11 @@ summary: "Turin 2006: facts at a glance, the big stories, little-known trivia an
 - Canadian **Clara Hughes**, who had won cycling medals at the 1996 Summer Games, won speed-skating gold.
 - The mascots were **Neve** (a snowball) and **Gliz** (an ice cube).
 
+## Deeper cuts
+
+- Italian **Enrico Fabris** won Italy's first speed-skating golds.\*
+- The figure-skating gold went to Japan's **Shizuka Arakawa**, Asia's first women's champion.
+
 ## India at Turin 2006
 
 - India sent **four athletes**: two alpine skiers, a cross-country skier and luger **Shiva Keshavan**, who finished 25th. Skier **Neha Ahuja** carried the flag.

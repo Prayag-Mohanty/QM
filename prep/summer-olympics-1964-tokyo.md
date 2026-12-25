@@ -41,6 +41,14 @@ summary: "Tokyo 1964: facts at a glance, the big stories, little-known trivia an
 - American **Bob Hayes** won the 100 m in 10.0 s on a **cinder** track, running in borrowed spikes.
 - **Indonesia** and **North Korea** withdrew after the IOC banned athletes who had taken part in Indonesia's rival **GANEFO** games.
 
+## Deeper cuts
+
+- **Billy Mills**, an **Oglala Lakota** marine, won the 10,000 m; he is still the only American to win it.
+- New Zealander **Peter Snell** won the 800 m and 1500 m.
+- Soviet gymnast **Larisa Latynina** took her career total to **18** Olympic medals, a record that stood until **Michael Phelps** in 2012.
+- **Joe Frazier** won heavyweight boxing gold with a **broken thumb**.
+- The **Shinkansen** opened just in time for the Games, nine days before the opening.
+
 ## India at Tokyo 1964
 
 - **Hockey gold**, beating **Pakistan 1–0** in the final with a goal by **Mohinder Lal**.

@@ -44,6 +44,14 @@ summary: "Athens 2004: facts at a glance, the big stories, little-known trivia a
 - The torch relay went round the **whole world** for the first time.
 - The cauldron was lit by windsurfer **Nikolaos Kaklamanakis**.
 
+## Deeper cuts
+
+- **Iraq**'s football team reached the **semi-finals**, a year after the war began.
+- **Kelly Holmes** won the 800 m and 1500 m for Britain, aged 34.
+- **Paul Hamm** won the all-around although a **scoring error** had cost South Korean **Yang Tae-young** a tenth of a point.
+- **Chile** won its first ever golds, in tennis doubles (**Massú** and **González**); Massú also won the singles.
+- **Leander Paes** and **Mahesh Bhupathi** finished **fourth** in the tennis doubles.
+
 ## India at Athens 2004
 
 - **Rajyavardhan Singh Rathore**, an army officer, won **silver** in **double trap shooting**: India's first individual silver and its only medal. He later became India's sports minister.
