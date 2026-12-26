@@ -1209,10 +1209,14 @@ def build(site: dict) -> list[Quiz]:
     write("askaban/index.html", "askaban.html", updates=updates, articles=articles, canonical=page_url("askaban/"))
     write("prep/index.html", "prep.html", canonical=page_url("prep/"))
     for cat in prep_categories:
-        for i, d in enumerate(cat["docs"]):
+        for d in cat["docs"]:
+            # Previous/next stay inside the page's own group (e.g. state to state),
+            # in the same order the Quiz Prep index lists them.
+            sib = [x for x in cat["docs"] if x.group == d.group]
+            i = sib.index(d)
             write(f"prep/{d.slug}/index.html", "prep_doc.html", d=d, cat=cat,
-                  prev=cat["docs"][i - 1] if i else None,
-                  next=cat["docs"][i + 1] if i + 1 < len(cat["docs"]) else None,
+                  prev=sib[i - 1] if i else None,
+                  next=sib[i + 1] if i + 1 < len(sib) else None,
                   canonical=page_url(f"prep/{d.slug}/"))
     # Quiz Prep pages that were merged into another page (site.yml -> prep_moved).
     for old_slug, new_slug in (site.get("prep_moved") or {}).items():

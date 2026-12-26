@@ -644,6 +644,10 @@ body.embed .stage { flex: 1; width: 100%; max-height: calc(100vh - 55px); }
   .table-wrap:has(img.flag-thumb) td:nth-child(3), .table-wrap:has(img.flag-thumb) td:nth-child(5) { min-width: 220px; }
 }
 .prep-note { margin-top: 2.5em; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; }
+.prep-topnav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 10px 0 0; font-size: .92rem; font-weight: 600; }
+.prep-topnav a { text-decoration: none; }
+.prep-topnav a:hover { text-decoration: underline; }
+.prep-topnav span { color: var(--muted, #888); }
 .prep-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 18px; }
 .prep-pager .btn { white-space: normal; text-align: left; line-height: 1.3; }
 @media (max-width: 900px) {

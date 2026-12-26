@@ -18,6 +18,13 @@
     <h1>{{ d.title }}</h1>
     {% if d.summary %}<p class="lede">{{ d.summary }}</p>{% endif %}
     <p class="prep-card-meta">{{ cat.name }}{% if d.group %} · {{ d.group }}{% endif %} · {{ d.minutes }} min read{% if d.updated %} · updated {{ d.updated|pretty_date }}{% endif %}</p>
+    {% if prev or next %}
+    <nav class="prep-topnav" aria-label="Previous and next in {{ d.group or cat.name }}">
+      {% if prev %}<a href="{{ site.base }}prep/{{ prev.slug }}/" rel="prev">← {{ prev.title.split(':')[0] }}</a>{% endif %}
+      {% if prev and next %}<span aria-hidden="true">·</span>{% endif %}
+      {% if next %}<a href="{{ site.base }}prep/{{ next.slug }}/" rel="next">{{ next.title.split(':')[0] }} →</a>{% endif %}
+    </nav>
+    {% endif %}
   </header>
 
   <div class="prep-doc-layout">
@@ -34,7 +41,7 @@
     <div class="prose prep-prose">
       {{ d.html|safe }}
       <p class="prep-note muted">Facts marked * come from general knowledge rather than a checked source, and figures are as of the update date. Spotted a mistake? <a href="{{ site.base }}about/#contact">Tell me</a>.</p>
-      <nav class="prep-pager" aria-label="More in {{ cat.name }}">
+      <nav class="prep-pager" aria-label="More in {{ d.group or cat.name }}">
         {% if prev %}<a class="btn" href="{{ site.base }}prep/{{ prev.slug }}/">← {{ prev.title }}</a>{% endif %}
         {% if next %}<a class="btn" href="{{ site.base }}prep/{{ next.slug }}/">{{ next.title }} →</a>{% endif %}
       </nav>
