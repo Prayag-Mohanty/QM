@@ -26,6 +26,53 @@ summary: "International and regional airlines: where their names come from, litt
 - **Kenya Airways**: "**The Pride of Africa**". **EgyptAir**: its logo is **Horus**, the falcon-headed god.
 - **EVA Air** (Taiwan): **EVA** is from its parent company, **Evergreen** shipping. Don't confuse **China Airlines** (Taiwan) with **Air China** (mainland China).
 
+## Logos and what they mean
+
+| Airline | What the logo shows and means |
+| --- | --- |
+| ![Lufthansa logo](images/airline-lufthansa.png){: .air-logo }**Lufthansa** | A **crane** flying inside a circle. It was drawn by **Otto Firle** in **1918** for an earlier German airline; Lufthansa took it on when it was founded (1926). Cranes fly long distances in disciplined formations. |
+| **Qantas** | The "**Flying Kangaroo**", first painted on its planes in **1944**, taken from the kangaroo on Australia's old one-penny coin. It lost its wings in 1984 and was slimmed down in 2016. |
+| ![KLM logo](images/airline-klm.png){: .air-logo }**KLM** | A **crown** above the letters, for *Koninklijke*, "**Royal**", the title granted by **Queen Wilhelmina** in 1919. |
+| ![Air India logo](images/airline-air-india.png){: .air-logo }**Air India** | Since **2023**, "**The Vista**": a gold **window frame**, inspired by the arched ***jharokha*** windows of Indian palaces, a "window to the world". The earlier logo (2007) put a red **flying swan** together with the **Konark Sun Temple wheel**. |
+| ![Emirates logo](images/airline-emirates.png){: .air-logo }**Emirates** | The airline's name in flowing **Arabic calligraphy**. The **UAE flag** runs up every tail. |
+| **Qatar Airways** | The **Arabian oryx**, Qatar's national animal. |
+| **Saudia** | A **palm tree** and two **crossed swords**, taken from Saudi Arabia's national emblem. |
+| **Gulf Air** | A golden **falcon**, the bird of the Gulf's traditional sport of falconry. |
+| **Singapore Airlines** | A stylised golden **bird** in flight (1972), known simply as "the bird". |
+| ![Thai Airways logo](images/airline-thai.png){: .air-logo }**Thai Airways** | A shape in **purple, gold and magenta**, the colours of Thai **orchids** and temples. |
+| **Garuda Indonesia** | **Garuda**, the bird that carries **Vishnu**, which also appears on Indonesia's coat of arms (*Garuda Pancasila*). |
+| **Malaysia Airlines** | The ***wau bulan***, a crescent-moon **kite** from the state of **Kelantan**. |
+| **Cathay Pacific** | The "**brushwing**" (1994), a calligraphy brush stroke shaped like a bird's **wing**. |
+| **Japan Airlines** | The ***tsurumaru***, a red **crane** with its wings spread in a circle, like the rising sun. JAL dropped it in 2002 and **brought it back** in **2011** after going bankrupt, as a sign of revival. |
+| ![Korean Air logo](images/airline-korean.png){: .air-logo }**Korean Air** | The ***taegeuk***, the red-and-blue yin-yang from South Korea's flag, with a white band that suggests a spinning **propeller**. |
+| **China Airlines** (Taiwan) | A **plum blossom**, the national flower of the Republic of China (Taiwan). |
+| **Air China** | A red **phoenix**. Its curving lines are also said to form the letters "**VIP**".† |
+| **Aeroflot** | The Soviet **winged hammer and sickle**, nicknamed "**the chicken**" (*kuritsa*). |
+| ![Turkish Airlines logo](images/airline-turkish.png){: .air-logo }**Turkish Airlines** | A **wild goose** in a red circle. Wild geese fly very long distances. |
+| **EgyptAir** | **Horus**, the falcon-headed sky god of ancient Egypt. |
+| **Aer Lingus** | A green **shamrock**, Ireland's symbol. |
+| ![Air France logo](images/airline-air-france.png){: .air-logo }**Air France** | Today's logo is the name with a red **flash**. Its emblem since **1933**, still painted on its planes, is the ***hippocampe ailé***, a **winged seahorse** taken over from the airline **Air Orient**. Staff call it "***la crevette***" (the shrimp). |
+| **British Airways** | The "**Speedmarque**" (1997), a red-and-blue **ribbon**, a simpler version of the older "**Speedwing**". |
+| ![Virgin Atlantic logo](images/airline-virgin-atlantic.png){: .air-logo }**Virgin Atlantic** | Virgin's red **handwritten** logo. The story goes that it was **sketched on a napkin**.† |
+| ![Delta Air Lines logo](images/airline-delta.png){: .air-logo }**Delta Air Lines** | The "**widget**" (1959): a red triangle shaped like the Greek letter **delta (Δ)**, which also looks like a **swept-wing jet**. |
+| **United Airlines** | A blue **globe**, kept from **Continental** after the 2010 merger. United's famous earlier logo was the "**tulip**" U by designer **Saul Bass** (1974). |
+| **American Airlines** | For decades, an **eagle** between two red-and-blue A's, designed by **Massimo Vignelli** (1967). It was replaced in 2013 by the "**Flight Symbol**", which combines an eagle, a star and an A. |
+| ![Pan Am logo](images/airline-pan-am.png){: .air-logo }**Pan Am** | The blue **globe** with meridian lines (1955), one of the 20th century's best-known logos. |
+| ![Southwest Airlines logo](images/airline-southwest.png){: .air-logo }**Southwest Airlines** | A **heart** (2014), for the airline that calls itself the "**LUV**" airline. |
+| ![Alaska Airlines logo](images/airline-alaska.png){: .air-logo }**Alaska Airlines** | The logo is a sweeping wordmark. Its tails carry the smiling face of an **Inuit** man, based on **Chester Seveck**, an Inupiaq reindeer herder. |
+| **Hawaiian Airlines** | **Pualani**, "**flower of the sky**": a Hawaiian woman with a hibiscus in her hair. |
+| ![Air New Zealand logo](images/airline-air-new-zealand.png){: .air-logo }**Air New Zealand** | The ***koru***, the unfurling frond of the **silver fern**, a Māori symbol of new life. |
+| **Fiji Airways** | A pattern from ***masi***, the traditional bark (tapa) cloth of Fiji. |
+| **Aeroméxico** | The head of an Aztec **eagle warrior** (*Caballero Águila*). |
+| **Ryanair** | A golden **harp**, Ireland's national symbol. |
+| **Biman Bangladesh** | A white ***balaka*** (stork) in a red circle, on a green background, the colours of Bangladesh's flag. |
+| **SriLankan Airlines** | A stylised **peacock**, a bird common in Sri Lankan art. |
+| ![Druk Air logo](images/airline-druk.png){: .air-logo }**Druk Air** | The logo writes the airline's name in **Dzongkha** script. Its symbol is the ***druk***, the **Thunder Dragon** that gives Bhutan its own name, *Druk Yul*. |
+| ![Swiss logo](images/airline-swiss.png){: .air-logo }**Swiss** | The white **Swiss cross** on a red tail. |
+| **Austrian Airlines** | A red-white-red **chevron**, the colours of the Austrian flag. |
+| ![Alitalia logo](images/airline-alitalia.png){: .air-logo }**Alitalia** | A green, white and red **"A"**, Italy's colours. |
+| ![Akasa Air logo](images/airline-akasa.png){: .air-logo }**Akasa Air** | The name means "**sky**" in Sanskrit; its orange "A" is meant to suggest a rising sun and lift.† |
+
 ## India's airline story
 
 - **The first flight (1932)**: on **15 October 1932**, **J.R.D. Tata**, the holder of **India's first pilot's licence** (No. 1, 1929), flew a **de Havilland Puss Moth** carrying mail from **Karachi** to **Bombay** via Ahmedabad. **Tata Airlines** later became **Air India** (1946).
@@ -112,6 +159,10 @@ summary: "International and regional airlines: where their names come from, litt
 - **Flag carrier**: a country's national airline. The **USA** has never had an official one, though **Pan Am** played the role abroad for decades.
 
 *† Popular or disputed claim; sources differ.*
+
+## Logo credits
+
+Logos are shown only where Wikimedia Commons hosts a public-domain or freely licensed version; they remain trademarks of their airlines. Logos used on Wikipedia only under fair use (for example Qantas, IndiGo, Singapore Airlines, Qatar Airways, Cathay Pacific, JAL and British Airways) are not shown. Files: [Lufthansa](https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg) (Public domain); [KLM](https://commons.wikimedia.org/wiki/File:KLM_logo.svg) (Public domain); [Air India](https://commons.wikimedia.org/wiki/File:Air_India_2023.svg) (Public domain); [Emirates](https://commons.wikimedia.org/wiki/File:Emirates_Logo.svg) (Public domain); [Thai Airways](https://commons.wikimedia.org/wiki/File:Thai_Airways_logo.svg) (Public domain); [Korean Air](https://commons.wikimedia.org/wiki/File:Korean_Air_2025.svg) (Public domain); [Turkish Airlines](https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019_compact.svg) (Public domain); [Air France](https://commons.wikimedia.org/wiki/File:Air_France_Logo.svg) (Public domain); [Virgin Atlantic](https://commons.wikimedia.org/wiki/File:Virgin_Atlantic_logo_2018.svg) (Public domain); [Delta Air Lines](https://commons.wikimedia.org/wiki/File:Delta_logo.svg) (Public domain); [Pan Am](https://commons.wikimedia.org/wiki/File:Pan_Am_Logo.svg) (Public domain); [Southwest Airlines](https://commons.wikimedia.org/wiki/File:Southwest_Airlines_logo_2014.svg) (Public domain); [Alaska Airlines](https://commons.wikimedia.org/wiki/File:Alaska_Airlines_logo_with_tagline.svg) (Public domain); [Air New Zealand](https://commons.wikimedia.org/wiki/File:Air_New_Zealand_logo.svg) (Public domain); [Druk Air](https://commons.wikimedia.org/wiki/File:Druk_air-dz.svg) (CC BY-SA 4.0); [Swiss](https://commons.wikimedia.org/wiki/File:Swiss_International_Air_Lines_Logo_2011.svg) (Public domain); [Alitalia](https://commons.wikimedia.org/wiki/File:Alitalia_logo.svg) (Public domain); [Akasa Air](https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg) (Public domain).
 
 ## Sources
 
