@@ -3,7 +3,7 @@ title: "Sudan: Country Trivia"
 category: World
 group: Africa
 order: 46
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Sudan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Sudan for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 51,767,437 (2025), ranked 30th |
 | **Calling code** | +249 |
 | **Internet domain** | .sd |
+
+## How it got its name
+
+From the Arabic ***Bilād as-Sūdān***, "**land of the black people**", once used for the whole band of Africa south of the Sahara.
 
 ## Deep cuts and records
 

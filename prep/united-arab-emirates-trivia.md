@@ -3,7 +3,7 @@ title: "United Arab Emirates: Country Trivia"
 category: World
 group: Asia
 order: 46
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "United Arab Emirates for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "United Arab Emirates for quizzers: deep-cut facts, landmarks, history,
 | **Population** | 11,027,129 (2024) |
 | **Calling code** | +971 |
 | **Internet domain** | .ae |
+
+## How it got its name
+
+A union of seven **emirates**, each ruled by an **emir**: Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain and Fujairah in **1971**, then **Ras al-Khaimah** in **1972**. Before that they were the **Trucial States**, after their 19th-century truces with Britain.
 
 ## Deep cuts and records
 

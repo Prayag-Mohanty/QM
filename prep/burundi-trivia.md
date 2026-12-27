@@ -3,7 +3,7 @@ title: "Burundi: Country Trivia"
 category: World
 group: Africa
 order: 6
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Burundi for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Burundi for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 14,151,540 (2024), ranked 78th |
 | **Calling code** | +257 |
 | **Internet domain** | .bi |
+
+## How it got its name
+
+From the **Rundi** people (Kirundi speakers), "land of the Rundi". Under Belgium it was part of **Ruanda-Urundi**.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Tanzania: Country Trivia"
 category: World
 group: Africa
 order: 48
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Tanzania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Tanzania for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 67,462,121 (2024), ranked 22nd |
 | **Calling code** | +255 |
 | **Internet domain** | .tz |
+
+## How it got its name
+
+A blend of **Tanganyika** and **Zanzibar**, which united in **1964**, + *-ia*. The name was chosen in a public competition.
 
 ## Deep cuts and records
 

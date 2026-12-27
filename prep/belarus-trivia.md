@@ -3,7 +3,7 @@ title: "Belarus: Country Trivia"
 category: World
 group: Europe
 order: 4
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Belarus for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Belarus for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 9,109,280 (2025), ranked 98th |
 | **Calling code** | +375 |
 | **Internet domain** | .by |
+
+## How it got its name
+
+"**White Rus'**". Why "white" is debated: it may have meant "**western**", or "**free**" of Mongol rule.† In English it used to be **Byelorussia**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

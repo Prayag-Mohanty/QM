@@ -3,7 +3,7 @@ title: "Taiwan: Country Trivia"
 category: World
 group: Asia
 order: 41
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Taiwan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Taiwan for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 23,299,132, ranked 59th |
 | **Calling code** | +886 |
 | **Internet domain** | .tw |
+
+## How it got its name
+
+From ***Tayouan***, the name of a sandbar and a Siraya (indigenous) settlement near Tainan.† Portuguese sailors called it ***Ilha Formosa***, "**beautiful island**".
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

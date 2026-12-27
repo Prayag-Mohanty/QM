@@ -3,7 +3,7 @@ title: "Jamaica: Country Trivia"
 category: World
 group: North America
 order: 15
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Jamaica for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Jamaica for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 2,824,913 (2024) |
 | **Calling code** | +1 |
 | **Internet domain** | .jm |
+
+## How it got its name
+
+From the **Taíno** ***Xaymaca***, "**land of wood and water**" or "land of springs".
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Barbados: Country Trivia"
 category: World
 group: North America
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Barbados for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Barbados for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 281,998 (2023), ranked 174th |
 | **Calling code** | +1 |
 | **Internet domain** | .bb |
+
+## How it got its name
+
+Portuguese sailors called it ***os Barbados***, "**the bearded ones**", after the island's **bearded fig trees**, whose aerial roots hang like beards.
 
 ## Deep cuts and records
 

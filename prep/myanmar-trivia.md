@@ -3,7 +3,7 @@ title: "Myanmar: Country Trivia"
 category: World
 group: Asia
 order: 28
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Myanmar for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Myanmar for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 51,316,756 (2024), ranked 29th |
 | **Calling code** | +95 |
 | **Internet domain** | .mm |
+
+## How it got its name
+
+Both **Myanmar** and **Burma** come from the name of the majority **Bamar** (Burman) people: *Myanmar* is the formal, literary form and *Bama* the spoken one. The military government changed the English name in **1989**.
 
 ## Deep cuts and records
 

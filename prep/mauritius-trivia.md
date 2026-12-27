@@ -3,7 +3,7 @@ title: "Mauritius: Country Trivia"
 category: World
 group: Africa
 order: 32
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mauritius for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Mauritius for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 1,235,260 (2022) |
 | **Calling code** | +230 |
 | **Internet domain** | .mu |
+
+## How it got its name
+
+Named by the Dutch in **1598** after **Prince Maurice of Nassau** (*Maurits*). It was later the French ***Île de France***.
 
 ## Deep cuts and records
 

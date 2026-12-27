@@ -3,7 +3,7 @@ title: "Poland: Country Trivia"
 category: World
 group: Europe
 order: 32
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Poland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Poland for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 37,212,000, ranked 41st |
 | **Calling code** | +48 |
 | **Internet domain** | .pl |
+
+## How it got its name
+
+From the **Polans** (*Polanie*), a West Slavic tribe. *Pole* means "**field**": "**people of the open fields**".
 
 ## Deep cuts and records
 

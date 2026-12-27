@@ -3,7 +3,7 @@ title: "Tonga: Country Trivia"
 category: World
 group: Oceania
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Tonga for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Tonga for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 100,179 (2021), ranked 183rd |
 | **Calling code** | +676 |
 | **Internet domain** | .to |
+
+## How it got its name
+
+*Tonga* means "**south**" in many Polynesian languages. **Captain Cook** called them the **Friendly Islands** (1773), unaware that the chiefs had reportedly considered killing him.
 
 ## Deep cuts and records
 

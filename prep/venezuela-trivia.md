@@ -3,7 +3,7 @@ title: "Venezuela: Country Trivia"
 category: World
 group: South America
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Venezuela for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Venezuela for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 31,800,000 (2025), ranked 53rd |
 | **Calling code** | +58 |
 | **Internet domain** | .ve |
+
+## How it got its name
+
+"**Little Venice**": explorers in **1499** (Alonso de Ojeda and **Amerigo Vespucci**) saw indigenous houses **on stilts** over **Lake Maracaibo** that reminded them of **Venice**.
 
 ## Deep cuts and records
 

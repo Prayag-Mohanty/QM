@@ -3,7 +3,7 @@ title: "Hungary: Country Trivia"
 category: World
 group: Europe
 order: 16
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Hungary for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Hungary for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 9,489,000, ranked 96th |
 | **Calling code** | +36 |
 | **Internet domain** | .hu |
+
+## How it got its name
+
+From ***Onogur***, a Turkic name ("ten arrows", that is, ten tribes), via Latin *Ungri*. It is not from the **Huns**, despite the popular belief. Hungarians call it ***Magyarország***, after the **Magyars**.
 
 ## Deep cuts and records
 

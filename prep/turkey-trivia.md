@@ -3,7 +3,7 @@ title: "Turkey: Country Trivia"
 category: World
 group: Asia
 order: 44
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Turkey for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Turkey for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 86,092,168, ranked 18th |
 | **Calling code** | +90 |
 | **Internet domain** | .tr |
+
+## How it got its name
+
+From the **Turks**. Since **2022** the official English name, accepted by the UN, is ***Türkiye***, partly to stop it being confused with the **bird**. The bird itself was named after Turkey (the story is on the [Name Origins of Natural Things](../name-origins-of-natural-things/) page).
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Bangladesh: Country Trivia"
 category: World
 group: Asia
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bangladesh for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Bangladesh for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 179.3 million (2026), ranked 8th |
 | **Calling code** | +880 |
 | **Internet domain** | .bd |
+
+## How it got its name
+
+"**Country of Bengal**": *Bangla* + ***desh*** (country). *Bengal* goes back to the ancient kingdom of **Vanga**. It was **East Pakistan** until 1971.
 
 ## Deep cuts and records
 

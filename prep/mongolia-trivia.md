@@ -3,7 +3,7 @@ title: "Mongolia: Country Trivia"
 category: World
 group: Asia
 order: 27
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mongolia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Mongolia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 3,591,120 (2025), ranked 131st |
 | **Calling code** | +976 |
 | **Internet domain** | .mn |
+
+## How it got its name
+
+"**Land of the Mongols**". The meaning of *Mongol* itself is uncertain.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

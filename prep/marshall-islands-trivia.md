@@ -3,7 +3,7 @@ title: "Marshall Islands: Country Trivia"
 category: World
 group: Oceania
 order: 4
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Marshall Islands for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Marshall Islands for quizzers: deep-cut facts, landmarks, history, cul
 | **Population** | 37,548 (2024), ranked 188th |
 | **Calling code** | +692 |
 | **Internet domain** | .mh |
+
+## How it got its name
+
+Named after British captain **John Marshall**, who sailed through with Thomas Gilbert (the "Gilbert" of Kiribati) in **1788**.
 
 ## Deep cuts and records
 

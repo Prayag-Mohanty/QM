@@ -3,7 +3,7 @@ title: "Senegal: Country Trivia"
 category: World
 group: Africa
 order: 40
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Senegal for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Senegal for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 18,847,519 (2024), ranked 68th |
 | **Calling code** | +221 |
 | **Internet domain** | .sn |
+
+## How it got its name
+
+From the **Senegal River**, perhaps after the **Zenaga** Berbers, or from the Wolof ***sunu gaal***, "**our canoe**".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

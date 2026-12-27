@@ -3,7 +3,7 @@ title: "Montenegro: Country Trivia"
 category: World
 group: Europe
 order: 28
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Montenegro for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Montenegro for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 622,902, ranked 164th |
 | **Calling code** | +382 |
 | **Internet domain** | .me |
+
+## How it got its name
+
+Venetian for "**black mountain**", for the dark forests of **Mount Lovćen**. Montenegrins call it ***Crna Gora***, which means the same.
 
 ## Deep cuts and records
 

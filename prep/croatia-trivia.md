@@ -3,7 +3,7 @@ title: "Croatia: Country Trivia"
 category: World
 group: Europe
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Croatia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Croatia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3,874,993 (2025), ranked 128th |
 | **Calling code** | +385 |
 | **Internet domain** | .hr |
+
+## How it got its name
+
+From the ***Hrvati***, a Slavic people whose name may come from an Iranian language.† **Funda**: Croatian soldiers' neck-scarves were copied in **Paris** in the 1630s, and *Croate* gave French and English the word **cravat**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

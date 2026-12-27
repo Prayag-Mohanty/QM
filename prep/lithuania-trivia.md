@@ -3,7 +3,7 @@ title: "Lithuania: Country Trivia"
 category: World
 group: Europe
 order: 23
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Lithuania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Lithuania for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 2,897,430 (2025), ranked 137th |
 | **Calling code** | +370 |
 | **Internet domain** | .lt |
+
+## How it got its name
+
+First recorded as ***Litua*** in the **Quedlinburg Annals** in **1009**, the first written record of the name. Its origin is debated: a small river, the *Lietava*, is one theory.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

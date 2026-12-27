@@ -3,7 +3,7 @@ title: "Dominica: Country Trivia"
 category: World
 group: North America
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Dominica for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Dominica for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 65,395 (2026), ranked 186th |
 | **Calling code** | +1 |
 | **Internet domain** | .dm |
+
+## How it got its name
+
+**Columbus** sighted it on a **Sunday** (*domingo*), **3 November 1493**, and named it for the day. The Kalinago name is ***Wai'tu kubuli***, "**tall is her body**". Don't confuse it with the Dominican Republic.
 
 ## Deep cuts and records
 

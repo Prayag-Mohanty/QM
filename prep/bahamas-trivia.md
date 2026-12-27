@@ -3,7 +3,7 @@ title: "Bahamas: Country Trivia"
 category: World
 group: North America
 order: 2
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bahamas for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Bahamas for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 398,165 (2022), ranked 171st |
 | **Calling code** | +1 |
 | **Internet domain** | .bs |
+
+## How it got its name
+
+Probably from Spanish ***baja mar***, "**shallow sea**", for the shallow banks around the islands. Some trace it to a **Lucayan** (Taíno) name for Grand Bahama.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

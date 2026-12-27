@@ -3,7 +3,7 @@ title: "Belgium: Country Trivia"
 category: World
 group: Europe
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Belgium for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Belgium for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 11,867,634 (2026), ranked 82nd |
 | **Calling code** | +32 |
 | **Internet domain** | .be |
+
+## How it got its name
+
+From the ***Belgae***, the tribes of northern Gaul whom **Julius Caesar** called "the **bravest of all the Gauls**". The name was revived for the new kingdom in **1830**.
 
 ## Deep cuts and records
 

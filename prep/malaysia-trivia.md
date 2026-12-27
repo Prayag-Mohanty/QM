@@ -3,7 +3,7 @@ title: "Malaysia: Country Trivia"
 category: World
 group: Asia
 order: 25
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Malaysia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Malaysia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 34,374,300 (2026), ranked 43rd |
 | **Calling code** | +60 |
 | **Internet domain** | .my |
+
+## How it got its name
+
+*Malaya* + the Greek-style suffix *-sia* (as in Indonesia, Micronesia), adopted at the federation of **1963**. *Malay* may come from the Tamil ***malai*** ("hill") or Sanskrit ***Malayadvīpa***.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

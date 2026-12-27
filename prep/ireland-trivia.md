@@ -3,7 +3,7 @@ title: "Ireland: Country Trivia"
 category: World
 group: Europe
 order: 18
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ireland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ireland for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 5,525,600, ranked 119th |
 | **Calling code** | +353 |
 | **Internet domain** | .ie |
+
+## How it got its name
+
+From ***Éire***, after **Ériu**, a goddess of Irish myth, + the English "land".
 
 ## Deep cuts and records
 

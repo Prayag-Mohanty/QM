@@ -3,7 +3,7 @@ title: "El Salvador: Country Trivia"
 category: World
 group: North America
 order: 10
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "El Salvador for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "El Salvador for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 6,029,976 (2024), ranked 114th |
 | **Calling code** | +503 |
 | **Internet domain** | .sv |
+
+## How it got its name
+
+"**The Saviour**", that is, Jesus. Conquistador **Pedro de Alvarado** named the province in **1524**, in full "Province of Our Lord Jesus Christ, the Saviour of the World".
 
 ## Deep cuts and records
 

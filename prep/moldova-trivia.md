@@ -3,7 +3,7 @@ title: "Moldova: Country Trivia"
 category: World
 group: Europe
 order: 26
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Moldova for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Moldova for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 2,365,645, ranked 140th |
 | **Calling code** | +373 |
 | **Internet domain** | .md |
+
+## How it got its name
+
+From the **Moldova River**. Legend says Prince **Dragoș** was hunting an aurochs when his dog, **Molda**, drowned in the river.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

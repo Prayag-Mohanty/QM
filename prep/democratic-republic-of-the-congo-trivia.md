@@ -3,7 +3,7 @@ title: "Democratic Republic of the Congo: Country Trivia"
 category: World
 group: Africa
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Democratic Republic of the Congo for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Democratic Republic of the Congo for quizzers: deep-cut facts, landmar
 | **Population** | 116,452,000 (2026), ranked 12th |
 | **Calling code** | +243 |
 | **Internet domain** | .cd |
+
+## How it got its name
+
+From the **Kingdom of Kongo** and its **Bakongo** people, and the **Congo River**. From **1971** to **1997**, under **Mobutu**, it was **Zaire**, a Portuguese form of the Kikongo *nzere*, "**the river that swallows all rivers**".
 
 ## Deep cuts and records
 

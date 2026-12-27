@@ -3,7 +3,7 @@ title: "Ghana: Country Trivia"
 category: World
 group: Africa
 order: 20
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ghana for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ghana for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 35,039,451 (2025), ranked 46th |
 | **Calling code** | +233 |
 | **Internet domain** | .gh |
+
+## How it got its name
+
+Named in **1957** after the ancient **Ghana Empire** (Wagadu), which lay far to the north-west in today's **Mali** and **Mauritania**. *Ghana* was the **king's title**. The British colony was the **Gold Coast**.
 
 ## Deep cuts and records
 

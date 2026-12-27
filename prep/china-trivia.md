@@ -3,7 +3,7 @@ title: "China: Country Trivia"
 category: World
 group: Asia
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "China for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "China for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 1,404,890,000 (2025), ranked 2nd |
 | **Calling code** | +86 |
 | **Internet domain** | .cn |
+
+## How it got its name
+
+Probably from the **Qin** dynasty (pronounced "Chin", 221–206 BC), via Sanskrit ***Cīna*** and Persian. The Chinese call their country ***Zhōngguó***, "**the Middle Kingdom**".
 
 ## Deep cuts and records
 

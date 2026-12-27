@@ -3,7 +3,7 @@ title: "Cameroon: Country Trivia"
 category: World
 group: Africa
 order: 7
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Cameroon for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Cameroon for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 30,987,821 (2025), ranked 51st |
 | **Calling code** | +237 |
 | **Internet domain** | .cm |
+
+## How it got its name
+
+In **1472** Portuguese sailors found the **Wouri** estuary full of **prawns** and named it ***Rio dos Camarões***, "**River of Prawns**". The country is named after the shellfish.
 
 ## Deep cuts and records
 

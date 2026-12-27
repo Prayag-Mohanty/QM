@@ -3,7 +3,7 @@ title: "Estonia: Country Trivia"
 category: World
 group: Europe
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Estonia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Estonia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 1,362,954 (2026), ranked 153rd |
 | **Calling code** | +372 |
 | **Internet domain** | .ee |
+
+## How it got its name
+
+Probably from the ***Aesti***, a people **Tacitus** described in ***Germania*** (98 AD), though they may have been Balts rather than Estonians. Estonians call it ***Eesti***.
 
 ## Deep cuts and records
 

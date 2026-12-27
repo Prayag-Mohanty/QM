@@ -3,7 +3,7 @@ title: "Norway: Country Trivia"
 category: World
 group: Europe
 order: 31
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Norway for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Norway for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 5,633,770, ranked 116th |
 | **Calling code** | +47 |
 | **Internet domain** | .no |
+
+## How it got its name
+
+"**The north way**" (Old Norse ***Norðvegr***), the sea route up the coast. Norwegians call it ***Norge*** or ***Noreg***.
 
 ## Deep cuts and records
 

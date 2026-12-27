@@ -3,7 +3,7 @@ title: "Togo: Country Trivia"
 category: World
 group: Africa
 order: 50
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Togo for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Togo for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 9,583,381 (2024), ranked 101st |
 | **Calling code** | +228 |
 | **Internet domain** | .tg |
+
+## How it got its name
+
+From the Ewe ***to*** (water) + ***go*** (shore): "**land by the water**", after the town of **Togoville** on **Lake Togo**.
 
 ## Deep cuts and records
 

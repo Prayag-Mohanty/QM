@@ -3,7 +3,7 @@ title: "Greece: Country Trivia"
 category: World
 group: Europe
 order: 15
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Greece for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Greece for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 10,372,335 (2025), ranked 90th |
 | **Calling code** | +30 |
 | **Internet domain** | .gr |
+
+## How it got its name
+
+From the Latin ***Graecia***, after the ***Graikoi***, a tribe in Epirus. Greeks call it ***Hellas*** (***Ellada***), after the mythical **Hellen**. Hindi's ***Yunan*** comes from **Ionia**, via Persian.
 
 ## Deep cuts and records
 

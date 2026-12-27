@@ -3,7 +3,7 @@ title: "Armenia: Country Trivia"
 category: World
 group: Asia
 order: 2
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Armenia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Armenia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3,100,100 (2026), ranked 135th |
 | **Calling code** | +374 |
 | **Internet domain** | .am |
+
+## How it got its name
+
+A name used by outsiders, recorded as ***Armina*** in Darius the Great's **Behistun inscription**. Armenians call their country ***Hayastan***, after the legendary forefather **Hayk**.
 
 ## Deep cuts and records
 

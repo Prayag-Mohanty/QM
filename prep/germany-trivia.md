@@ -3,7 +3,7 @@ title: "Germany: Country Trivia"
 category: World
 group: Europe
 order: 14
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Germany for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Germany for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 83,467,117, ranked 19th |
 | **Calling code** | +49 |
 | **Internet domain** | .de |
+
+## How it got its name
+
+From the Latin ***Germania***, used by **Caesar**. Germans call it ***Deutschland*** (*diot*, "people"). Other languages use completely different names: French ***Allemagne***, after the **Alamanni** tribe; Polish ***Niemcy***, from "**the mute ones**" (people who couldn't speak Slavic); and Finnish ***Saksa***, after the **Saxons**.
 
 ## Deep cuts and records
 

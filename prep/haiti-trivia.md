@@ -3,7 +3,7 @@ title: "Haiti: Country Trivia"
 category: World
 group: North America
 order: 13
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Haiti for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Haiti for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 11,906,096 (2025), ranked 83rd |
 | **Calling code** | +509 |
 | **Internet domain** | .ht |
+
+## How it got its name
+
+From the **Taíno** ***Ayiti***, "**mountainous land**". In **1804** it became the first independent **Black republic**, and it took back the Taíno name.
 
 ## Deep cuts and records
 

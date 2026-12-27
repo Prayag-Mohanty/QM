@@ -3,7 +3,7 @@ title: "Iran: Country Trivia"
 category: World
 group: Asia
 order: 15
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Iran for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Iran for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 92,417,681 (2025), ranked 17th |
 | **Calling code** | +98 |
 | **Internet domain** | .ir |
+
+## How it got its name
+
+"**Land of the Aryans**", from Old Persian *ariya*. The West knew it as **Persia**, after the province of **Pārsa** (Fars). In **1935** **Reza Shah** asked foreign governments to use "Iran" instead.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Burkina Faso: Country Trivia"
 category: World
 group: Africa
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Burkina Faso for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Burkina Faso for quizzers: deep-cut facts, landmarks, history, culture
 | **Population** | 22,489,126 (2023), ranked 58th |
 | **Calling code** | +226 |
 | **Internet domain** | .bf |
+
+## How it got its name
+
+"**Land of the upright (honest) people**", a name built from **two languages**: Mooré ***burkina*** (upright, incorruptible) and Dioula ***faso*** (fatherland). **Thomas Sankara** chose it in **1984** to replace **Upper Volta**. Its people are the **Burkinabè**, a suffix from a **third** language, Fula.
 
 ## Deep cuts and records
 

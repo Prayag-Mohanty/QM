@@ -3,7 +3,7 @@ title: "Jordan: Country Trivia"
 category: World
 group: Asia
 order: 19
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Jordan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Jordan for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 11,484,805 (2023), ranked 84th |
 | **Calling code** | +962 |
 | **Internet domain** | .jo |
+
+## How it got its name
+
+Named after the **Jordan River**, from the Hebrew *yarad*, "**to flow down**" or descend. It was **Transjordan** ("across the Jordan") until **1949**.
 
 ## Deep cuts and records
 

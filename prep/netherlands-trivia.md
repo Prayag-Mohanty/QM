@@ -3,7 +3,7 @@ title: "Netherlands: Country Trivia"
 category: World
 group: Europe
 order: 29
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Netherlands for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Netherlands for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 18,130,208 (2026), ranked 70th |
 | **Calling code** | +31 |
 | **Internet domain** | .nl |
+
+## How it got its name
+
+"**The Low Countries**" (*neder* = low). **Holland** is only two of its twelve provinces (North and South Holland). In **2020** the government stopped using "Holland" in its branding.
 
 ## Deep cuts and records
 

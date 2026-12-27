@@ -3,7 +3,7 @@ title: "Mexico: Country Trivia"
 category: World
 group: North America
 order: 16
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mexico for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Mexico for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 130,911,314 (2025), ranked 10th |
 | **Calling code** | +52 |
 | **Internet domain** | .mx |
+
+## How it got its name
+
+From the **Mexica**, the people we call the **Aztecs**, and their city **Mexico-Tenochtitlan**. One reading of the Nahuatl is "**navel of the moon**".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

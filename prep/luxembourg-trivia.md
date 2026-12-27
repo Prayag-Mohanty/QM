@@ -3,7 +3,7 @@ title: "Luxembourg: Country Trivia"
 category: World
 group: Europe
 order: 24
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Luxembourg for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Luxembourg for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 696,268, ranked 163rd |
 | **Calling code** | +352 |
 | **Internet domain** | .lu |
+
+## How it got its name
+
+From ***Lucilinburhuc***, "**little castle**", the fort bought by Count **Siegfried** in **963**.
 
 ## Deep cuts and records
 

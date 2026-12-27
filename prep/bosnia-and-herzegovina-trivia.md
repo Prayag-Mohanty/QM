@@ -3,7 +3,7 @@ title: "Bosnia and Herzegovina: Country Trivia"
 category: World
 group: Europe
 order: 6
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bosnia and Herzegovina for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Bosnia and Herzegovina for quizzers: deep-cut facts, landmarks, histor
 | **Population** | 3,402,000 (2025), ranked 133rd |
 | **Calling code** | +387 |
 | **Internet domain** | .ba |
+
+## How it got its name
+
+**Bosnia** comes from the **River Bosna**. **Herzegovina** comes from the German ***Herzog***, "**duke**": the local lord **Stjepan Vukčić** took the title "Herceg (Duke) of St Sava" in **1448**, and his land became the "duke's land".
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Trinidad and Tobago: Country Trivia"
 category: World
 group: North America
 order: 22
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Trinidad and Tobago for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Trinidad and Tobago for quizzers: deep-cut facts, landmarks, history, 
 | **Population** | 1,512,779 (2025), ranked 154th |
 | **Calling code** | +1 |
 | **Internet domain** | .tt |
+
+## How it got its name
+
+**Columbus** named **Trinidad** after the **Holy Trinity** in **1498**, after seeing **three peaks** from the sea. **Tobago** is said to come from **tobacco**, which grew there, or the island's shape, like a tobacco pipe.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

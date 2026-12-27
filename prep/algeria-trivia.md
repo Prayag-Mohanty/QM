@@ -3,7 +3,7 @@ title: "Algeria: Country Trivia"
 category: World
 group: Africa
 order: 1
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Algeria for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Algeria for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 47,400,000 (2025), ranked 32nd |
 | **Calling code** | +213 |
 | **Internet domain** | .dz |
+
+## How it got its name
+
+Named after its capital, **Algiers**, from the Arabic ***al-Jazā'ir***, "**the islands**": four islets off the coast where the city was founded in the 10th century.
 
 ## Deep cuts and records
 

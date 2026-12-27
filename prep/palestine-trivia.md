@@ -3,7 +3,7 @@ title: "Palestine: Country Trivia"
 category: World
 group: Asia
 order: 33
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Palestine for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Palestine for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 5,483,450 (2023), ranked 121st |
 | **Calling code** | +970, +972 |
 | **Internet domain** | .ps |
+
+## How it got its name
+
+From the **Philistines**, the *Peleset* of Egyptian records. **Herodotus** used the Greek ***Palaistinē***.
 
 ## Deep cuts and records
 

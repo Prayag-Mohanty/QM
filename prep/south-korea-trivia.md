@@ -3,7 +3,7 @@ title: "South Korea: Country Trivia"
 category: World
 group: Asia
 order: 38
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "South Korea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "South Korea for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 51,106,229 (2026), ranked 29th |
 | **Calling code** | +82 |
 | **Internet domain** | .kr |
+
+## How it got its name
+
+*Korea* comes from the **Goryeo** dynasty. South Korea calls itself ***Hanguk*** (or *Daehan Minguk*), after the ancient **Samhan**, the "Three Han" confederacies.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Tunisia: Country Trivia"
 category: World
 group: Africa
 order: 51
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Tunisia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Tunisia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 11,972,169 (2024), ranked 79th |
 | **Calling code** | +216 |
 | **Internet domain** | .tn |
+
+## How it got its name
+
+Named after its capital, **Tunis**, whose origin is debated: a Berber root meaning "**camp**", or the Phoenician goddess **Tanit**.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

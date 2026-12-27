@@ -3,7 +3,7 @@ title: "Ivory Coast: Country Trivia"
 category: World
 group: Africa
 order: 23
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ivory Coast for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ivory Coast for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 33,293,101, ranked 49th |
 | **Calling code** | +225 |
 | **Internet domain** | .ci |
+
+## How it got its name
+
+From the **ivory** trade on its coast. In **1985** the government asked that its name not be translated, so the official name in every language is ***Côte d'Ivoire***.
 
 ## Deep cuts and records
 

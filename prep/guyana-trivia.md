@@ -3,7 +3,7 @@ title: "Guyana: Country Trivia"
 category: World
 group: South America
 order: 7
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Guyana for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Guyana for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 878,674 (2022), ranked 157th |
 | **Calling code** | +592 |
 | **Internet domain** | .gy |
+
+## How it got its name
+
+From an Amerindian word usually explained as "**land of many waters**". It was **British Guiana** until **1966**.
 
 ## Deep cuts and records
 

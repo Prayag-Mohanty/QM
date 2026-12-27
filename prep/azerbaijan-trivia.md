@@ -3,7 +3,7 @@ title: "Azerbaijan: Country Trivia"
 category: World
 group: Asia
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Azerbaijan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Azerbaijan for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 10,353,296 (2022), ranked 90th |
 | **Calling code** | +994 |
 | **Internet domain** | .az |
+
+## How it got its name
+
+From **Atropates**, the Persian governor who ruled the region after Alexander the Great: his land became **Atropatene**. The popular reading "**land of fire**" (Persian *āzar*, fire), linked to its burning gas vents, is folk etymology.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

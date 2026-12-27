@@ -3,7 +3,7 @@ title: "Paraguay: Country Trivia"
 category: World
 group: South America
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Paraguay for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Paraguay for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 6,460,159 (2026), ranked 113th |
 | **Calling code** | +595 |
 | **Internet domain** | .py |
+
+## How it got its name
+
+From the **Paraguay River**. Its Guaraní name is variously translated, for example as "river that comes from the sea" or "river of the Payaguá people".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Brunei: Country Trivia"
 category: World
 group: Asia
 order: 7
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Brunei for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Brunei for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 469,775 (2026), ranked 175th |
 | **Calling code** | +673 |
 | **Internet domain** | .bn |
+
+## How it got its name
+
+Legend says its founder, Awang Alak Betatar, cried "***Baru nah!***" ("**That's it!**") when he found the site.† The island of **Borneo** takes its name from Brunei.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

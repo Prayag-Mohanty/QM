@@ -3,7 +3,7 @@ title: "Suriname: Country Trivia"
 category: World
 group: South America
 order: 10
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Suriname for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Suriname for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 632,638 (2022), ranked 170th |
 | **Calling code** | +597 |
 | **Internet domain** | .sr |
+
+## How it got its name
+
+From the **Surinen**, an indigenous people. It was **Dutch Guiana**. Under the **Treaty of Breda** (**1667**) the Dutch kept Suriname and the English kept **New Amsterdam**, which became **New York**.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Pakistan: Country Trivia"
 category: World
 group: Asia
 order: 32
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Pakistan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Pakistan for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 241,499,431 (2023), ranked 5th |
 | **Calling code** | +92 |
 | **Internet domain** | .pk |
+
+## How it got its name
+
+Coined in **1933** by **Choudhry Rahmat Ali** in the pamphlet ***Now or Never***: **P**unjab, **A**fghania (the North-West Frontier), **K**ashmir, **S**indh and Baluchis**tan**. It also reads as Persian for "**land of the pure**" (*pāk*).
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Indonesia: Country Trivia"
 category: World
 group: Asia
 order: 14
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Indonesia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Indonesia for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 290,125,073 (2026), ranked 4th |
 | **Calling code** | +62 |
 | **Internet domain** | .id |
+
+## How it got its name
+
+From the Greek *Indos* (India) + *nesos* (islands): "**Indian islands**". The word was coined in **1850** by the British writers **James Logan** and **George Windsor Earl**. Under Dutch rule it was the **Dutch East Indies**.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Guinea: Country Trivia"
 category: World
 group: Africa
 order: 21
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Guinea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Guinea for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 17,521,167 (2025), ranked 75th |
 | **Calling code** | +224 |
 | **Internet domain** | .gn |
+
+## How it got its name
+
+The Portuguese used ***Guiné*** for the whole West African coast, perhaps from a Berber word for "**black people**".† The gold from there gave its name to Britain's **guinea coin**. The capital, **Conakry**, is often added to tell it apart.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

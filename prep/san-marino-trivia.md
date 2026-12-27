@@ -3,7 +3,7 @@ title: "San Marino: Country Trivia"
 category: World
 group: Europe
 order: 36
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "San Marino for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "San Marino for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 33,605 (2026), ranked 220th |
 | **Calling code** | +378 |
 | **Internet domain** | .sm |
+
+## How it got its name
+
+Named after **St Marinus**, a stonemason from the island of **Rab** (Croatia), who is said to have founded a community on **Mount Titano** in **301 AD**, making it the world's oldest republic.
 
 ## Deep cuts and records
 

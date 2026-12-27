@@ -3,7 +3,7 @@ title: "Benin: Country Trivia"
 category: World
 group: Africa
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Benin for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Benin for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 15,170,420 (2026), ranked 76th |
 | **Calling code** | +229 |
 | **Internet domain** | .bj |
+
+## How it got its name
+
+Named in **1975** after the **Bight of Benin**, and so after the old **Benin Empire**, which was in today's **Nigeria**, not in Benin. Its earlier name was **Dahomey**, after a kingdom that was in its territory.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "North Korea: Country Trivia"
 category: World
 group: Asia
 order: 30
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "North Korea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "North Korea for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 25,950,000 (2024), ranked 56th |
 | **Calling code** | +850 |
 | **Internet domain** | .kp |
+
+## How it got its name
+
+*Korea* comes from the **Goryeo** dynasty (918–1392). North Korea calls itself ***Chosŏn*** (Joseon), the name of the last dynasty, often translated "**Land of the Morning Calm**".
 
 ## Deep cuts and records
 

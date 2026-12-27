@@ -3,7 +3,7 @@ title: "Somalia: Country Trivia"
 category: World
 group: Africa
 order: 43
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Somalia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Somalia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 20,305,907 (2026), ranked 64th |
 | **Calling code** | +252 |
 | **Internet domain** | .so |
+
+## How it got its name
+
+From the **Somali** people. Folk explanations include a forefather called **Samaale**, or ***so maal***, "**go and milk**", an offer of hospitality to guests.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

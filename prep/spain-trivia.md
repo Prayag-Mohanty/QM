@@ -3,7 +3,7 @@ title: "Spain: Country Trivia"
 category: World
 group: Europe
 order: 40
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Spain for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Spain for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 49,935,642 (2026), ranked 31st |
 | **Calling code** | +34 |
 | **Internet domain** | .es |
+
+## How it got its name
+
+From the Latin ***Hispania***. A popular theory derives it from the Phoenician *i-shpan-im*, "**island (or coast) of hyraxes**": the Phoenicians may have mistaken Spain's **rabbits** for the hyraxes of home.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

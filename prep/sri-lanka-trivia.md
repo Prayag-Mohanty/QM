@@ -3,7 +3,7 @@ title: "Sri Lanka: Country Trivia"
 category: World
 group: Asia
 order: 39
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Sri Lanka for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Sri Lanka for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 21,756,000, ranked 60th |
 | **Calling code** | +94 |
 | **Internet domain** | .lk |
+
+## How it got its name
+
+Sanskrit ***śrī*** ("**resplendent**") + ***Laṅkā*** ("island"). It was **Ceylon** until **1972**. An older Persian and Arabic name, ***Serendib***, gave us **serendipity**, coined by **Horace Walpole** (1754) from the fairy tale *The Three Princes of Serendip*.
 
 ## Deep cuts and records
 

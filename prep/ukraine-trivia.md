@@ -3,7 +3,7 @@ title: "Ukraine: Country Trivia"
 category: World
 group: Europe
 order: 43
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ukraine for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ukraine for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 32,423,000, ranked 46th |
 | **Calling code** | +380 |
 | **Internet domain** | .ua |
+
+## How it got its name
+
+From the Old East Slavic ***ukraina***, which meant "**borderland**" or simply "**land, country**". The meaning is debated, and Ukrainians prefer "country". English speakers dropped "**the**" (the Ukraine) after independence in 1991.
 
 ## Deep cuts and records
 

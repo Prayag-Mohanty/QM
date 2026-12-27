@@ -3,7 +3,7 @@ title: "Seychelles: Country Trivia"
 category: World
 group: Africa
 order: 41
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Seychelles for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Seychelles for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 121,355 (2024), ranked 200th |
 | **Calling code** | +248 |
 | **Internet domain** | .sc |
+
+## How it got its name
+
+Named in **1756** after **Jean Moreau de Séchelles**, Louis XV's minister of finance.
 
 ## Deep cuts and records
 

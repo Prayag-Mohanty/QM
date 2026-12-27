@@ -3,7 +3,7 @@ title: "South Africa: Country Trivia"
 category: World
 group: Africa
 order: 44
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "South Africa for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "South Africa for quizzers: deep-cut facts, landmarks, history, culture
 | **Population** | 63,015,904 (2024), ranked 23rd |
 | **Calling code** | +27 |
 | **Internet domain** | .za |
+
+## How it got its name
+
+A description: "south of Africa". In isiXhosa it is *uMzantsi Afrika*, which gives the popular nickname ***Mzansi***.
 
 ## Deep cuts and records
 

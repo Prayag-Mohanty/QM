@@ -3,7 +3,7 @@ title: "Guatemala: Country Trivia"
 category: World
 group: North America
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Guatemala for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Guatemala for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 18,636,532 (2025), ranked 70th |
 | **Calling code** | +502 |
 | **Internet domain** | .gt |
+
+## How it got its name
+
+From the Nahuatl ***Cuauhtēmallān***, "**place of many trees**", a name given by the Tlaxcalan allies who marched with the Spanish conquistadors.
 
 ## Deep cuts and records
 

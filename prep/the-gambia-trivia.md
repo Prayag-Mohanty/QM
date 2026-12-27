@@ -3,7 +3,7 @@ title: "The Gambia: Country Trivia"
 category: World
 group: Africa
 order: 49
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "The Gambia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "The Gambia for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 2,422,712 (2024), ranked 142nd |
 | **Calling code** | +220 |
 | **Internet domain** | .gm |
+
+## How it got its name
+
+Named after the **Gambia River**. The "**The**" is part of the official name, and is said to have been kept at independence (**1965**) to avoid confusion with **Zambia**.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

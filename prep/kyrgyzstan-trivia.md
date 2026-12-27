@@ -3,7 +3,7 @@ title: "Kyrgyzstan: Country Trivia"
 category: World
 group: Asia
 order: 22
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kyrgyzstan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Kyrgyzstan for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 7.5&nbsp;million (2026), ranked 107th |
 | **Calling code** | +996 |
 | **Internet domain** | .kg |
+
+## How it got its name
+
+"**Land of the Kyrgyz**", traditionally linked to the Turkic ***kyrk***, "**forty**", for **forty clans**.† The sun on the flag has **40 rays**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Botswana: Country Trivia"
 category: World
 group: Africa
 order: 4
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Botswana for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Botswana for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 2,359,609 (2022), ranked 143rd |
 | **Calling code** | +267 |
 | **Internet domain** | .bw |
+
+## How it got its name
+
+"**Land of the Tswana**" people. Under British rule it was the **Bechuanaland** Protectorate, a form of the same name.
 
 ## Deep cuts and records
 

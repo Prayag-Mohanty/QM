@@ -3,7 +3,7 @@ title: "Laos: Country Trivia"
 category: World
 group: Asia
 order: 23
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Laos for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Laos for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 7,241,800 (2025) |
 | **Calling code** | +856 |
 | **Internet domain** | .la |
+
+## How it got its name
+
+From the **Lao** people. The French added an "s", perhaps to make it plural (Laotians just say *Lao*). The old kingdom was ***Lan Xang***, "**Land of a Million Elephants**".
 
 ## Deep cuts and records
 

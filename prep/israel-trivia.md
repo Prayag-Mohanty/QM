@@ -3,7 +3,7 @@ title: "Israel: Country Trivia"
 category: World
 group: Asia
 order: 17
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Israel for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Israel for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 10,147,200 (2022), ranked 93rd |
 | **Calling code** | +972 |
 | **Internet domain** | .il |
+
+## How it got its name
+
+From the Bible: **Jacob** was renamed *Israel*, usually explained as "**he who struggles with God**", after he wrestled with an angel.
 
 ## Deep cuts and records
 

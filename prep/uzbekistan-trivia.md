@@ -3,7 +3,7 @@ title: "Uzbekistan: Country Trivia"
 category: World
 group: Asia
 order: 47
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Uzbekistan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Uzbekistan for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 39,047,321 (2026) |
 | **Calling code** | +998 |
 | **Internet domain** | .uz |
+
+## How it got its name
+
+"**Land of the Uzbeks**", often linked to **Öz Beg Khan** of the Golden Horde (14th century).†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

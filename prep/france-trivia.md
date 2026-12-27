@@ -3,7 +3,7 @@ title: "France: Country Trivia"
 category: World
 group: Europe
 order: 13
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "France for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "France for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 69,081,996, ranked 21st |
 | **Calling code** | +33 |
 | **Internet domain** | .fr |
+
+## How it got its name
+
+From the **Franks**, the Germanic tribe that took over Roman Gaul (Latin *Francia*). *Frank* came to mean "**free**", hence words like *frank* and *franchise*.
 
 ## Deep cuts and records
 

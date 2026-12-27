@@ -3,7 +3,7 @@ title: "Romania: Country Trivia"
 category: World
 group: Europe
 order: 34
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Romania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Romania for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 19,041,322, ranked 65th |
 | **Calling code** | +40 |
 | **Internet domain** | .ro |
+
+## How it got its name
+
+From the Latin ***Romanus***, "**Roman**": the region was the Roman province of **Dacia**, conquered by **Trajan** (106 AD), and Romanian is a **Romance** language.
 
 ## Deep cuts and records
 

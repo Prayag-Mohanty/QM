@@ -3,7 +3,7 @@ title: "Vietnam: Country Trivia"
 category: World
 group: Asia
 order: 48
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Vietnam for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Vietnam for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 102,300,000 (2025), ranked 16th |
 | **Calling code** | +84 |
 | **Internet domain** | .vn |
+
+## How it got its name
+
+*Việt* (the Viet people) + *Nam* (**south**). In **1804** the Vietnamese emperor **Gia Long** asked China to recognise the name ***Nam Việt***. The Qing court reversed it to ***Việt Nam*** so it wouldn't recall an old rebel kingdom of the same name.
 
 ## Deep cuts and records
 

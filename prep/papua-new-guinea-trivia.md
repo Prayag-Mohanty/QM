@@ -3,7 +3,7 @@ title: "Papua New Guinea: Country Trivia"
 category: World
 group: Oceania
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Papua New Guinea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Papua New Guinea for quizzers: deep-cut facts, landmarks, history, cul
 | **Population** | 11,781,559 (2021), ranked 93rd |
 | **Calling code** | +675 |
 | **Internet domain** | .pg |
+
+## How it got its name
+
+**Papua** may come from the Malay ***papuwah***, "**frizzy-haired**".† **New Guinea** was named by the Spaniard **Yñigo Ortiz de Retez** (**1545**), who thought the people looked like those of **Guinea** in Africa.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

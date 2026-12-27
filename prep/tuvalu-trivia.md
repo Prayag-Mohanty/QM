@@ -3,7 +3,7 @@ title: "Tuvalu: Country Trivia"
 category: World
 group: Oceania
 order: 13
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Tuvalu for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Tuvalu for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 10,643 (2022), ranked 194th |
 | **Calling code** | +688 |
 | **Internet domain** | .tv |
+
+## How it got its name
+
+"**Eight standing together**": the **eight** traditionally inhabited islands. There are **nine** in all. Under Britain they were the **Ellice Islands**.
 
 ## Deep cuts and records
 

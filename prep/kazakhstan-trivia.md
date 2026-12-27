@@ -3,7 +3,7 @@ title: "Kazakhstan: Country Trivia"
 category: World
 group: Asia
 order: 20
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kazakhstan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Kazakhstan for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 20,604,819, ranked 65th |
 | **Calling code** | +7 |
 | **Internet domain** | .kz |
+
+## How it got its name
+
+"**Land of the Kazakhs**". *Qazaq* means a "**free wanderer**", the same root as the word **Cossack**.
 
 ## Deep cuts and records
 

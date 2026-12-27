@@ -3,7 +3,7 @@ title: "Eswatini: Country Trivia"
 category: World
 group: Africa
 order: 17
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Eswatini for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Eswatini for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 1,236,126 (2023), ranked 155th |
 | **Calling code** | +268 |
 | **Internet domain** | .sz |
+
+## How it got its name
+
+"**Land of the Swazi**", named after the 19th-century King **Mswati II**. **King Mswati III** changed the name from **Swaziland** to ***eSwatini*** in **2018**, at the celebration of **50 years of independence**, which was also his own 50th birthday.
 
 ## Deep cuts and records
 

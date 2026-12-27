@@ -3,7 +3,7 @@ title: "India: Country Trivia"
 category: World
 group: Asia
 order: 13
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "India for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "India for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 1.48 billion (2026), ranked 1st |
 | **Calling code** | +91 |
 | **Internet domain** | .in |
+
+## How it got its name
+
+From the **Indus** river: Sanskrit ***Sindhu*** became Persian ***Hindu*** and Greek ***Indos***. ***Bharat*** comes from the legendary king **Bharata**; ***Hindustan*** is Persian, "land of the Indus". The Constitution begins "**India, that is Bharat**".
 
 ## Deep cuts and records
 

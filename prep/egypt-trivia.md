@@ -3,7 +3,7 @@ title: "Egypt: Country Trivia"
 category: World
 group: Africa
 order: 14
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Egypt for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Egypt for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 120,101,175 (2026), ranked 15th |
 | **Calling code** | +20 |
 | **Internet domain** | .eg |
+
+## How it got its name
+
+From the Greek ***Aigyptos***, from the Egyptian ***Hut-ka-Ptah***, "**house of the soul of Ptah**", a temple at **Memphis**. Arabic speakers call it ***Misr***; the ancient Egyptians called it ***Kemet***, "**the black land**", for the dark Nile soil.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Fiji: Country Trivia"
 category: World
 group: Oceania
 order: 2
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Fiji for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Fiji for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 936,000 (2023), ranked 162st |
 | **Calling code** | +679 |
 | **Internet domain** | .fj |
+
+## How it got its name
+
+The **Tongan** pronunciation of ***Viti***, the Fijians' own name for the main island. **Captain Cook** recorded it from Tongan guides.
 
 ## Deep cuts and records
 

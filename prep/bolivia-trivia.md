@@ -3,7 +3,7 @@ title: "Bolivia: Country Trivia"
 category: World
 group: South America
 order: 2
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bolivia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Bolivia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 12,749,291 (2026), ranked 79th |
 | **Calling code** | +591 |
 | **Internet domain** | .bo |
+
+## How it got its name
+
+Named after **Simón Bolívar** in **1825**; at first it was the "Republic of Bolívar". A deputy argued: "If from **Romulus**, **Rome**; then from Bolívar, **Bolivia**."
 
 ## Deep cuts and records
 

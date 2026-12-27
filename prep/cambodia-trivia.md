@@ -3,7 +3,7 @@ title: "Cambodia: Country Trivia"
 category: World
 group: Asia
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Cambodia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Cambodia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 17,816,143 (2026), ranked 72nd |
 | **Calling code** | +855 |
 | **Internet domain** | .kh |
+
+## How it got its name
+
+From the Sanskrit ***Kambuja***, "descendants of **Kambu**", a legendary sage. Under the Khmer Rouge it was **Democratic Kampuchea**, the Khmer form of the same name.
 
 ## Deep cuts and records
 

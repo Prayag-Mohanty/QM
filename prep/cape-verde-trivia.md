@@ -3,7 +3,7 @@ title: "Cape Verde: Country Trivia"
 category: World
 group: Africa
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Cape Verde for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Cape Verde for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 491,233 (2021), ranked 172nd |
 | **Calling code** | +238 |
 | **Internet domain** | .cv |
+
+## How it got its name
+
+"**Green Cape**", after ***Cap-Vert*** on the **Senegal** coast (where Dakar stands), the nearest point of the mainland, not the dry islands themselves. Since **2013** the government has asked to be called ***Cabo Verde*** in every language.
 
 ## Deep cuts and records
 

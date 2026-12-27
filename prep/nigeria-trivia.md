@@ -3,7 +3,7 @@ title: "Nigeria: Country Trivia"
 category: World
 group: Africa
 order: 37
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Nigeria for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Nigeria for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 242,747,130 (2026), ranked 6th |
 | **Calling code** | +234 |
 | **Internet domain** | .ng |
+
+## How it got its name
+
+Coined in **1897** by journalist **Flora Shaw**, later **Lady Lugard**, in ***The Times***: "**Niger area**".
 
 ## Deep cuts and records
 

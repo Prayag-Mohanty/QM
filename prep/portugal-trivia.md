@@ -3,7 +3,7 @@ title: "Portugal: Country Trivia"
 category: World
 group: Europe
 order: 33
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Portugal for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Portugal for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 11,424,031 (2025), ranked 84th |
 | **Calling code** | +351 |
 | **Internet domain** | .pt |
+
+## How it got its name
+
+From ***Portus Cale***, a Roman port at the mouth of the **Douro**, where **Porto** and Vila Nova de Gaia now stand.
 
 ## Deep cuts and records
 

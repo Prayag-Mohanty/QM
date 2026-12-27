@@ -3,7 +3,7 @@ title: "Colombia: Country Trivia"
 category: World
 group: South America
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Colombia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Colombia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 52,695,952 (2024), ranked 27th |
 | **Calling code** | +57 |
 | **Internet domain** | .co |
+
+## How it got its name
+
+Named after **Christopher Columbus** (*Colón* in Spanish). The independence hero **Francisco de Miranda** proposed "Colombia" as a name for the whole of Spanish America; it was used for **Gran Colombia** (1819).
 
 ## Deep cuts and records
 

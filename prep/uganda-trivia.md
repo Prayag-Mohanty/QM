@@ -3,7 +3,7 @@ title: "Uganda: Country Trivia"
 category: World
 group: Africa
 order: 52
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Uganda for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Uganda for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 45,905,417 (2024), ranked 35th |
 | **Calling code** | +256 |
 | **Internet domain** | .ug |
+
+## How it got its name
+
+The **Swahili** form of **Buganda**, the kingdom of the **Baganda** people, which the British made the centre of their protectorate.
 
 ## Deep cuts and records
 

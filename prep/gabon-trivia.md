@@ -3,7 +3,7 @@ title: "Gabon: Country Trivia"
 category: World
 group: Africa
 order: 19
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Gabon for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Gabon for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 2,647,400 (2026), ranked 139th |
 | **Calling code** | +241 |
 | **Internet domain** | .ga |
+
+## How it got its name
+
+From the Portuguese ***gabão***, a hooded **cloak**, for the shape of the **Komo River estuary** where Libreville now stands.
 
 ## Deep cuts and records
 

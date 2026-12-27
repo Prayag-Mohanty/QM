@@ -3,7 +3,7 @@ title: "Morocco: Country Trivia"
 category: World
 group: Africa
 order: 33
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Morocco for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Morocco for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 37,254,695 (2026), ranked 40th |
 | **Calling code** | +212 |
 | **Internet domain** | .ma |
+
+## How it got its name
+
+From **Marrakesh**, via the Spanish ***Marruecos***. Arabic speakers call it ***al-Maghrib***, "**the west**", where the sun sets.
 
 ## Deep cuts and records
 

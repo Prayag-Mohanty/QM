@@ -3,7 +3,7 @@ title: "Kuwait: Country Trivia"
 category: World
 group: Asia
 order: 21
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kuwait for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Kuwait for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 5,118,445 (2025), ranked 128th |
 | **Calling code** | +965 |
 | **Internet domain** | .kw |
+
+## How it got its name
+
+A diminutive of the Arabic ***kūt***, "**fortress**": "**little fort**".
 
 ## Deep cuts and records
 

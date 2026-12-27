@@ -3,7 +3,7 @@ title: "Djibouti: Country Trivia"
 category: World
 group: Africa
 order: 13
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Djibouti for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Djibouti for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 1,066,809 (2024), ranked 162nd |
 | **Calling code** | +253 |
 | **Internet domain** | .dj |
+
+## How it got its name
+
+Named after its capital, **Djibouti**, whose meaning is uncertain: possibly an Afar word for a woven **plate**.† Under France it was **French Somaliland**, then the **French Territory of the Afars and the Issas**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

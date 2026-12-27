@@ -3,7 +3,7 @@ title: "Angola: Country Trivia"
 category: World
 group: Africa
 order: 2
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Angola for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Angola for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 36,604,681 (2024), ranked 41st |
 | **Calling code** | +244 |
 | **Internet domain** | .ao |
+
+## How it got its name
+
+From ***ngola***, the title of the kings of **Ndongo** (a Kimbundu kingdom). The Portuguese named the land after the ruler's title.
 
 ## Deep cuts and records
 

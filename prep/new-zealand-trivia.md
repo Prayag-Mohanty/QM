@@ -3,7 +3,7 @@ title: "New Zealand: Country Trivia"
 category: World
 group: Oceania
 order: 7
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "New Zealand for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "New Zealand for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 4,993,923 (2023), ranked 122nd |
 | **Calling code** | +64 |
 | **Internet domain** | .nz |
+
+## How it got its name
+
+**Abel Tasman** (1642) first named it *Staten Landt*. Dutch mapmakers renamed it ***Nova Zeelandia***, after the province of **Zeeland**, and **Captain Cook** made it **New Zealand**. The Māori name ***Aotearoa*** is usually translated "**land of the long white cloud**".
 
 ## Deep cuts and records
 

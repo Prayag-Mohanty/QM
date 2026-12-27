@@ -3,7 +3,7 @@ title: "Latvia: Country Trivia"
 category: World
 group: Europe
 order: 21
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Latvia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Latvia for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 1,842,226 (2022), ranked 146th |
 | **Calling code** | +371 |
 | **Internet domain** | .lv |
+
+## How it got its name
+
+From the **Latgalians** (*Latgali*), one of the Baltic tribes. Latvians call it ***Latvija***.
 
 ## Deep cuts and records
 

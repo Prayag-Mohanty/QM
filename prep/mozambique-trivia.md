@@ -3,7 +3,7 @@ title: "Mozambique: Country Trivia"
 category: World
 group: Africa
 order: 34
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mozambique for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Mozambique for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 34,881,007 (2024), ranked 45th |
 | **Calling code** | +258 |
 | **Internet domain** | .mz |
+
+## How it got its name
+
+Named after the **Island of Mozambique**, which is said to take its name from an Arab trader or sheikh, **Musa bin Bique**.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

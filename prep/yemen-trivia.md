@@ -3,7 +3,7 @@ title: "Yemen: Country Trivia"
 category: World
 group: Asia
 order: 49
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Yemen for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Yemen for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 32,684,503 (2023), ranked 48th |
 | **Calling code** | +967 |
 | **Internet domain** | .ye |
+
+## How it got its name
+
+From the Arabic ***yamīn***, "**right hand**": facing the sunrise, south is on your right. The Romans called it ***Arabia Felix***, "**Happy Arabia**", for its fertility and spices.
 
 ## Deep cuts and records
 

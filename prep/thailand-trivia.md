@@ -3,7 +3,7 @@ title: "Thailand: Country Trivia"
 category: World
 group: Asia
 order: 43
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Thailand for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Thailand for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 65,975,198 (2024), ranked 22nd |
 | **Calling code** | +66 |
 | **Internet domain** | .th |
+
+## How it got its name
+
+"**Land of the Thai**". *Thai* is popularly explained as "**free**". It was **Siam** until **1939**, when Prime Minister **Plaek Phibunsongkhram** changed the name; it was Siam again from 1945 to 1949.
 
 ## Deep cuts and records
 

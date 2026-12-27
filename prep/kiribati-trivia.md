@@ -3,7 +3,7 @@ title: "Kiribati: Country Trivia"
 category: World
 group: Oceania
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kiribati for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Kiribati for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 138,000 (2026), ranked 192nd |
 | **Calling code** | +686 |
 | **Internet domain** | .ki |
+
+## How it got its name
+
+The local pronunciation of "**Gilberts**" (the Gilbert Islands, named after British captain **Thomas Gilbert**, 1788). The letters *ti* are said as "s": it's "**Kiri-bass**".
 
 ## Deep cuts and records
 

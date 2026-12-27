@@ -3,7 +3,7 @@ title: "Iceland: Country Trivia"
 category: World
 group: Europe
 order: 17
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Iceland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Iceland for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 394,324 (2026), ranked 172nd |
 | **Calling code** | +354 |
 | **Internet domain** | .is |
+
+## How it got its name
+
+Old Norse ***Ísland***, "**ice land**". The sagas say **Hrafna-Flóki** ("Raven-Flóki") named it after seeing a fjord full of drift ice. **Greenland**, with far more ice, was named by **Erik the Red** to attract settlers.
 
 ## Deep cuts and records
 

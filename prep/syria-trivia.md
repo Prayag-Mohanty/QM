@@ -3,7 +3,7 @@ title: "Syria: Country Trivia"
 category: World
 group: Asia
 order: 40
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Syria for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Syria for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 26,657,437 (2026), ranked 56th |
 | **Calling code** | +963 |
 | **Internet domain** | .sy |
+
+## How it got its name
+
+From the Greek ***Syria***, probably short for **Assyria**, as **Herodotus** used them.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

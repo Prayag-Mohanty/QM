@@ -3,7 +3,7 @@ title: "Libya: Country Trivia"
 category: World
 group: Africa
 order: 27
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Libya for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Libya for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 7,361,263 (2024), ranked 103rd |
 | **Calling code** | +218 |
 | **Internet domain** | .ly |
+
+## How it got its name
+
+From the **Lebu**, a Berber people known to the ancient Egyptians. To the Greeks, ***Libyē*** meant all of Africa west of Egypt.
 
 ## Deep cuts and records
 

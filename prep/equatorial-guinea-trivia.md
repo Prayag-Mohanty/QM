@@ -3,7 +3,7 @@ title: "Equatorial Guinea: Country Trivia"
 category: World
 group: Africa
 order: 15
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Equatorial Guinea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Equatorial Guinea for quizzers: deep-cut facts, landmarks, history, cu
 | **Population** | 1,795,834 (2025), ranked 154th |
 | **Calling code** | +240 |
 | **Internet domain** | .gq |
+
+## How it got its name
+
+It lies near the **equator** on the **Gulf of Guinea**. It is the only African country with **Spanish** as an official language. Its capital is on the island of **Bioko**, once Fernando Pó.
 
 ## Deep cuts and records
 

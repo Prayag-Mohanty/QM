@@ -3,7 +3,7 @@ title: "Saudi Arabia: Country Trivia"
 category: World
 group: Asia
 order: 36
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Saudi Arabia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Saudi Arabia for quizzers: deep-cut facts, landmarks, history, culture
 | **Population** | 35,325,004 (2026), ranked 47th |
 | **Calling code** | +966 |
 | **Internet domain** | .sa |
+
+## How it got its name
+
+Named after the ruling **House of Saud**, descendants of **Muhammad bin Saud**. **Ibn Saud** founded the kingdom in **1932**. It's one of only **two countries named after a family**, with **Liechtenstein**.
 
 ## Deep cuts and records
 

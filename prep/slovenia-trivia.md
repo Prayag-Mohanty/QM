@@ -3,7 +3,7 @@ title: "Slovenia: Country Trivia"
 category: World
 group: Europe
 order: 39
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Slovenia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Slovenia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 2,138,751 (2026), ranked 144th |
 | **Calling code** | +386 |
 | **Internet domain** | .si |
+
+## How it got its name
+
+From the same Slavic root as Slovakia: ***Slovenija***, "land of the Slavs". The two names are easy to mix up, and so are the two flags.
 
 ## Deep cuts and records
 

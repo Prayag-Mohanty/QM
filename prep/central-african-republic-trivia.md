@@ -3,7 +3,7 @@ title: "Central African Republic: Country Trivia"
 category: World
 group: Africa
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Central African Republic for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Central African Republic for quizzers: deep-cut facts, landmarks, hist
 | **Population** | 5,513,282 (2026), ranked 118th |
 | **Calling code** | +236 |
 | **Internet domain** | .cf |
+
+## How it got its name
+
+Named for where it is. Under France it was **Ubangi-Shari**, after its two rivers. Between **1976** and **1979** **Jean-Bédel Bokassa** made it the **Central African Empire**, crowning himself emperor.
 
 ## Deep cuts and records
 

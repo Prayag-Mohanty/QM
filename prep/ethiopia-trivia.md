@@ -3,7 +3,7 @@ title: "Ethiopia: Country Trivia"
 category: World
 group: Africa
 order: 18
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ethiopia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ethiopia for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 138,902,185 (2025), ranked 14th |
 | **Calling code** | +251 |
 | **Internet domain** | .et |
+
+## How it got its name
+
+From the Greek ***Aithiopia***, "**land of burnt faces**" (*aitho*, burn + *ops*, face). Its older English name, **Abyssinia**, comes from ***Habesha***.
 
 ## Deep cuts and records
 

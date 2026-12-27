@@ -3,7 +3,7 @@ title: "Costa Rica: Country Trivia"
 category: World
 group: North America
 order: 6
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Costa Rica for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Costa Rica for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 5,160,700 (2026), ranked 127th |
 | **Calling code** | +506 |
 | **Internet domain** | .cr |
+
+## How it got its name
+
+Spanish for "**rich coast**". Columbus reached it in **1502** and is said to have met locals wearing gold ornaments.† In fact it had little gold.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

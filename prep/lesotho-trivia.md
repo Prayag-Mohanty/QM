@@ -3,7 +3,7 @@ title: "Lesotho: Country Trivia"
 category: World
 group: Africa
 order: 25
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Lesotho for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Lesotho for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 2,116,427 (2024), ranked 145th |
 | **Calling code** | +266 |
 | **Internet domain** | .ls |
+
+## How it got its name
+
+"**Land of the Sotho**" (Basotho). Under British rule it was **Basutoland**. It is completely surrounded by South Africa.
 
 ## Deep cuts and records
 

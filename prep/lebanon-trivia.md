@@ -3,7 +3,7 @@ title: "Lebanon: Country Trivia"
 category: World
 group: Asia
 order: 24
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Lebanon for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Lebanon for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 5,364,482 (2024), ranked 117th |
 | **Calling code** | +961 |
 | **Internet domain** | .lb |
+
+## How it got its name
+
+From the Semitic root ***lbn***, "**white**", for the snow on **Mount Lebanon**. The cedar on the flag is the tree of its mountains.
 
 ## Deep cuts and records
 

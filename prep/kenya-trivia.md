@@ -3,7 +3,7 @@ title: "Kenya: Country Trivia"
 category: World
 group: Africa
 order: 24
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kenya for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Kenya for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 54,227,015 (2026), ranked 26th |
 | **Calling code** | +254 |
 | **Internet domain** | .ke |
+
+## How it got its name
+
+Named after **Mount Kenya**. The Kikuyu name is *Kirinyaga*; the Kamba name, *Kiinyaa*, may refer to the **ostrich**, whose black-and-white plumage looks like the snow-streaked peak. Missionary **Johann Krapf** recorded it as "Kenia" (1849).†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

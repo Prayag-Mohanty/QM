@@ -3,7 +3,7 @@ title: "Kosovo: Country Trivia"
 category: World
 group: Europe
 order: 20
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Kosovo for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Kosovo for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 1,585,566 (2024) |
 | **Calling code** | +383 |
 | **Internet domain** | .xk |
+
+## How it got its name
+
+From the Serbian ***kos***, "**blackbird**": ***Kosovo Polje***, "**Field of Blackbirds**", site of the famous battle of **1389**.
 
 ## Deep cuts and records
 

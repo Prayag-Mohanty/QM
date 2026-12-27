@@ -3,7 +3,7 @@ title: "Bahrain: Country Trivia"
 category: World
 group: Asia
 order: 4
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bahrain for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Bahrain for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 1,501,635 (2020), ranked 149th |
 | **Calling code** | +973 |
 | **Internet domain** | .bh |
+
+## How it got its name
+
+Arabic for "**two seas**" (*bahrayn*): often explained as the **freshwater springs** that bubble up through the **salt sea** around the island.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "United States: Country Trivia"
 category: World
 group: North America
 order: 23
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "United States for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "United States for quizzers: deep-cut facts, landmarks, history, cultur
 | **Population** | 342,294,771 (2026), ranked 3rd |
 | **Calling code** | +1 |
 | **Internet domain** | .us |
+
+## How it got its name
+
+"**United States of America**" appears in the **Declaration of Independence** (1776). *America* comes from **Amerigo Vespucci**, from the world map of **Martin Waldseemüller** (**1507**), the first to use the name.
 
 ## Deep cuts and records
 

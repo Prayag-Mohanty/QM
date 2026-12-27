@@ -3,7 +3,7 @@ title: "Philippines: Country Trivia"
 category: World
 group: Asia
 order: 34
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Philippines for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Philippines for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 114,849,400 (2026), ranked 13th |
 | **Calling code** | +63 |
 | **Internet domain** | .ph |
+
+## How it got its name
+
+Named after **King Philip II** of Spain: explorer **Ruy López de Villalobos** called them ***Las Islas Felipinas*** in **1543**, when Philip was still crown prince.
 
 ## Deep cuts and records
 

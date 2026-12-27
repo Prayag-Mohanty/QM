@@ -3,7 +3,7 @@ title: "Eritrea: Country Trivia"
 category: World
 group: Africa
 order: 16
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Eritrea for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Eritrea for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3.5–6.4 million (2024) |
 | **Calling code** | +291 |
 | **Internet domain** | .er |
+
+## How it got its name
+
+The Italian colonial name (**1890**), from the Latin ***Mare Erythraeum***, Greek for "**Red Sea**" (*erythros* = red).
 
 ## Deep cuts and records
 

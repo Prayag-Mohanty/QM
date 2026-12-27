@@ -3,7 +3,7 @@ title: "Monaco: Country Trivia"
 category: World
 group: Europe
 order: 27
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Monaco for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Monaco for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 38,857 (2025), ranked 190th |
 | **Calling code** | +377 |
 | **Internet domain** | .mc |
+
+## How it got its name
+
+From the Greek ***Monoikos***, "**single house**" or "one who lives alone", a title of **Heracles**, whose temple stood there.
 
 ## Deep cuts and records
 

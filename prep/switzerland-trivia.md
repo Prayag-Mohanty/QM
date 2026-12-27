@@ -3,7 +3,7 @@ title: "Switzerland: Country Trivia"
 category: World
 group: Europe
 order: 42
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Switzerland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Switzerland for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 8,327,126 (2026), ranked 99th |
 | **Calling code** | +41 |
 | **Internet domain** | .ch |
+
+## How it got its name
+
+Named after **Schwyz**, one of the three founding cantons (**1291**). Its official Latin name, ***Confoederatio Helvetica***, after the **Helvetii** tribe, is why its code is **CH** and its web domain **.ch**.
 
 ## Deep cuts and records
 

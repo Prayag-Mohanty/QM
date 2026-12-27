@@ -3,7 +3,7 @@ title: "Namibia: Country Trivia"
 category: World
 group: Africa
 order: 35
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Namibia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Namibia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3,022,401 (2025), ranked 136th |
 | **Calling code** | +264 |
 | **Internet domain** | .na |
+
+## How it got its name
+
+Named after the **Namib Desert**, from a Nama word for a "**vast place**" where there is nothing. It was **South West Africa** until **1990**.
 
 ## Deep cuts and records
 

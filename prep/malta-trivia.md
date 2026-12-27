@@ -3,7 +3,7 @@ title: "Malta: Country Trivia"
 category: World
 group: Europe
 order: 25
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Malta for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Malta for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 588,254 (2025), ranked 167th |
 | **Calling code** | +356 |
 | **Internet domain** | .mt |
+
+## How it got its name
+
+Probably from the Greek ***meli***, "**honey**" (Greek *Melitē*), for the island's famous honey bees, or from a Phoenician word for "**haven**".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

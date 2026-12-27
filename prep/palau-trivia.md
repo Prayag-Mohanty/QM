@@ -3,7 +3,7 @@ title: "Palau: Country Trivia"
 category: World
 group: Oceania
 order: 8
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Palau for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Palau for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 17,614 (2026), ranked 192nd |
 | **Calling code** | +680 |
 | **Internet domain** | .pw |
+
+## How it got its name
+
+From the Palauan ***Belau***, perhaps "**village**", or from the Malay ***pulau***, "island".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

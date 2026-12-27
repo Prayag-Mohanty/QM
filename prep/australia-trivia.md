@@ -3,7 +3,7 @@ title: "Australia: Country Trivia"
 category: World
 group: Oceania
 order: 1
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Australia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Australia for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 27,990,860, ranked 54th |
 | **Calling code** | +61 |
 | **Internet domain** | .au |
+
+## How it got its name
+
+From Latin ***Terra Australis***, "**southern land**", the imagined continent of the old maps. Explorer **Matthew Flinders** popularised "Australia" in his 1814 book, and Governor **Lachlan Macquarie** adopted it (1817). The Dutch had called it **New Holland**.
 
 ## Deep cuts and records
 

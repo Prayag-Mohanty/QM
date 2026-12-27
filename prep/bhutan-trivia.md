@@ -3,7 +3,7 @@ title: "Bhutan: Country Trivia"
 category: World
 group: Asia
 order: 6
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bhutan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Bhutan for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 727,145 (2017), ranked 159th |
 | **Calling code** | +975 |
 | **Internet domain** | .bt |
+
+## How it got its name
+
+Possibly from Sanskrit ***Bhoṭa-anta***, "**end of Tibet**".† Bhutanese call it ***Druk Yul***, "**Land of the Thunder Dragon**".
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "South Sudan: Country Trivia"
 category: World
 group: Africa
 order: 45
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "South Sudan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "South Sudan for quizzers: deep-cut facts, landmarks, history, culture,
 | **Population** | 12,703,714 (2024), ranked 80th |
 | **Calling code** | +211 |
 | **Internet domain** | .ss |
+
+## How it got its name
+
+*Sudan* comes from the Arabic ***Bilād as-Sūdān***, "**land of the black people**". South Sudan became independent in **2011**, the **newest UN member** (the 193rd).
 
 ## Deep cuts and records
 

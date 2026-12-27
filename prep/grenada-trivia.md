@@ -3,7 +3,7 @@ title: "Grenada: Country Trivia"
 category: World
 group: North America
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Grenada for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Grenada for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 114,621 (2024), ranked 181st |
 | **Calling code** | +1 |
 | **Internet domain** | .gd |
+
+## How it got its name
+
+Named by Spanish sailors after **Granada** in Andalusia (*granada* = **pomegranate**). It's called the "**Isle of Spice**" for its **nutmeg**, which appears on its flag.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Zimbabwe: Country Trivia"
 category: World
 group: Africa
 order: 54
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Zimbabwe for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Zimbabwe for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 17,166,852, ranked 74th |
 | **Calling code** | +263 |
 | **Internet domain** | .zw |
+
+## How it got its name
+
+From the Shona ***dzimba dza mabwe***, "**houses of stone**", after the ruins of **Great Zimbabwe**. It was **Southern Rhodesia**, then **Rhodesia**, after Cecil Rhodes.
 
 ## Deep cuts and records
 

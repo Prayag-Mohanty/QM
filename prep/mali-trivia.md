@@ -3,7 +3,7 @@ title: "Mali: Country Trivia"
 category: World
 group: Africa
 order: 30
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mali for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Mali for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 25,200,000 (2025), ranked 61st |
 | **Calling code** | +223 |
 | **Internet domain** | .ml |
+
+## How it got its name
+
+Named after the medieval **Mali Empire** of **Mansa Musa**. In Bambara *mali* means "**hippopotamus**", once a royal symbol.† Under France it was **French Sudan**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Places and landmarks
 

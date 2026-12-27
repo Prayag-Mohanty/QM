@@ -3,7 +3,7 @@ title: "Micronesia: Country Trivia"
 category: World
 group: Oceania
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Micronesia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Micronesia for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 75,817 (2023), ranked 185th |
 | **Calling code** | +691 |
 | **Internet domain** | .fm |
+
+## How it got its name
+
+Greek for "**small islands**" (*mikros* + *nesos*). The term was coined by French explorer **Dumont d'Urville** (1831), who also named **Melanesia** ("black islands") and **Polynesia** ("many islands").
 
 ## Deep cuts and records
 

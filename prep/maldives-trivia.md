@@ -3,7 +3,7 @@ title: "Maldives: Country Trivia"
 category: World
 group: Asia
 order: 26
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Maldives for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Maldives for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 601,269 (2024), ranked 167th |
 | **Calling code** | +960 |
 | **Internet domain** | .mv |
+
+## How it got its name
+
+Perhaps from the Sanskrit ***mālā*** (**garland**) + ***dvīpa*** (**islands**): a "**garland of islands**".† Maldivians call their country ***Dhivehi Raajje***.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

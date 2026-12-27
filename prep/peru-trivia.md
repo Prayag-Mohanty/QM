@@ -3,7 +3,7 @@ title: "Peru: Country Trivia"
 category: World
 group: South America
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Peru for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Peru for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 34,352,720 (2023), ranked 44th |
 | **Calling code** | +51 |
 | **Internet domain** | .pe |
+
+## How it got its name
+
+Possibly from **Birú**, a local ruler near the Gulf of San Miguel (in today's Panama), whose name the Spanish heard in the 1520s.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Iraq: Country Trivia"
 category: World
 group: Asia
 order: 16
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Iraq for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Iraq for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 47,020,774 (2025), ranked 34th |
 | **Calling code** | +964 |
 | **Internet domain** | .iq |
+
+## How it got its name
+
+From the Arabic ***al-ʿIrāq***, perhaps from the ancient city of **Uruk**, or from an Arabic word for a "well-rooted" or fertile shore.† The Greeks called the region **Mesopotamia**, "**between the rivers**" (the Tigris and Euphrates).
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

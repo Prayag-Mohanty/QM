@@ -3,7 +3,7 @@ title: "Comoros: Country Trivia"
 category: World
 group: Africa
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Comoros for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Comoros for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 944,388 (2026), ranked 159th |
 | **Calling code** | +269 |
 | **Internet domain** | .km |
+
+## How it got its name
+
+From the Arabic ***Jazā'ir al-Qamar***, "**islands of the moon**".
 
 ## Deep cuts and records
 

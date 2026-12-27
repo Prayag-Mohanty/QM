@@ -3,7 +3,7 @@ title: "Republic of the Congo: Country Trivia"
 category: World
 group: Africa
 order: 38
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Republic of the Congo for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Republic of the Congo for quizzers: deep-cut facts, landmarks, history
 | **Population** | 6,228,784 (2023), ranked 116th |
 | **Calling code** | +242 |
 | **Internet domain** | .cg |
+
+## How it got its name
+
+From the **Kongo** people and the **Congo River**. It's often called **Congo-Brazzaville**, after its capital, which is named after French explorer **Pierre Savorgnan de Brazza**.
 
 ## Deep cuts and records
 

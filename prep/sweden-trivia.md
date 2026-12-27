@@ -3,7 +3,7 @@ title: "Sweden: Country Trivia"
 category: World
 group: Europe
 order: 41
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Sweden for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Sweden for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 10,613,531, ranked 90th |
 | **Calling code** | +46 |
 | **Internet domain** | .se |
+
+## How it got its name
+
+"**The realm of the Swedes**": ***Sverige***, from ***Svea rike***, the kingdom of the **Svear**.
 
 ## Deep cuts and records
 

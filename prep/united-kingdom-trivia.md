@@ -3,7 +3,7 @@ title: "United Kingdom: Country Trivia"
 category: World
 group: Europe
 order: 44
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "United Kingdom for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "United Kingdom for quizzers: deep-cut facts, landmarks, history, cultu
 | **Population** | 66,912,637 (2021), ranked 20th |
 | **Calling code** | +44 |
 | **Internet domain** | .uk |
+
+## How it got its name
+
+The **Kingdom of Great Britain** (1707) joined with **Ireland** (1801); since 1927 it has been "of Great Britain and **Northern Ireland**". *Britain* comes from the Greek ***Prettanikē***, after the ***Pretani*** people.† "**Great**" was added to tell it apart from **Brittany** ("Little Britain").
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

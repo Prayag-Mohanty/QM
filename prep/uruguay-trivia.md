@@ -3,7 +3,7 @@ title: "Uruguay: Country Trivia"
 category: World
 group: South America
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Uruguay for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Uruguay for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3,499,451 (2023), ranked 132nd |
 | **Calling code** | +598 |
 | **Internet domain** | .uy |
+
+## How it got its name
+
+From the **Uruguay River**, often translated from Guaraní as "**river of the painted birds**".† Its official name, ***República Oriental del Uruguay***, means the "**Eastern Republic**", on the east bank of the river.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

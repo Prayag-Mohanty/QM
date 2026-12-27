@@ -3,7 +3,7 @@ title: "Ecuador: Country Trivia"
 category: World
 group: South America
 order: 6
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Ecuador for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Ecuador for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 17,483,326 (2023), ranked 73rd |
 | **Calling code** | +593 |
 | **Internet domain** | .ec |
+
+## How it got its name
+
+Spanish for "**equator**". The French **Geodesic Mission** of the 1730s (La Condamine) measured the Earth's shape near Quito, and the region became known as the "lands of the equator" (1830).
 
 ## Deep cuts and records
 

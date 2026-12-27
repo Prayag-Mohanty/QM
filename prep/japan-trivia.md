@@ -3,7 +3,7 @@ title: "Japan: Country Trivia"
 category: World
 group: Asia
 order: 18
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Japan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Japan for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 122,950,000, ranked 11th |
 | **Calling code** | +81 |
 | **Internet domain** | .jp |
+
+## How it got its name
+
+From an old Chinese reading of **日本** (Japanese ***Nippon*** or ***Nihon***), "**origin of the sun**": the "**Land of the Rising Sun**", as it lies east of China. Europeans got the name from Malay ***Japang***; **Marco Polo** wrote ***Cipangu***.
 
 ## Deep cuts and records
 

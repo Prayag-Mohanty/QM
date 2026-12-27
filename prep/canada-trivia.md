@@ -3,7 +3,7 @@ title: "Canada: Country Trivia"
 category: World
 group: North America
 order: 5
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Canada for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | about 41.6 million, ranked 37th |
 | **Calling code** | +1 |
 | **Internet domain** | .ca |
+
+## How it got its name
+
+From the St Lawrence Iroquoian word ***kanata***, "**village**" or "settlement". Two local guides used it in **1535** to tell **Jacques Cartier** the way to Stadacona, the site of today's Quebec City. He applied it to the whole region.
 
 ## Deep cuts and records
 

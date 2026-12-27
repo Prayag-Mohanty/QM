@@ -3,7 +3,7 @@ title: "East Timor (Timor-Leste): Country Trivia"
 category: World
 group: Asia
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "East Timor (Timor-Leste) for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "East Timor (Timor-Leste) for quizzers: deep-cut facts, landmarks, hist
 | **Population** | 1,434,991 (2026), ranked 153rd |
 | **Calling code** | +670 |
 | **Internet domain** | .tl |
+
+## How it got its name
+
+*Timor* is Malay ***timur***, "**east**", so "East Timor" means "**East East**". Its official name, ***Timor-Leste***, adds the Portuguese for east, so it says "east" twice too.
 
 ## Deep cuts and records
 

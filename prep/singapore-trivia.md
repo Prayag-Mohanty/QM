@@ -3,7 +3,7 @@ title: "Singapore: Country Trivia"
 category: World
 group: Asia
 order: 37
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Singapore for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Singapore for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 6,110,200 (2025), ranked 111th |
 | **Calling code** | +65 |
 | **Internet domain** | .sg |
+
+## How it got its name
+
+Sanskrit ***Singapura***, "**Lion City**" (*simha* + *pura*). Legend says the prince **Sang Nila Utama** saw a lion there in the 14th century, though there were never lions in the region (it was probably a tiger). Its older name was ***Temasek***, "sea town".
 
 ## Deep cuts and records
 

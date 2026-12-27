@@ -3,7 +3,7 @@ title: "Liechtenstein: Country Trivia"
 category: World
 group: Europe
 order: 22
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Liechtenstein for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Liechtenstein for quizzers: deep-cut facts, landmarks, history, cultur
 | **Population** | 41,237 (2025), ranked 189th |
 | **Calling code** | +423 |
 | **Internet domain** | .li |
+
+## How it got its name
+
+Named after its ruling family, the **House of Liechtenstein**, whose name came from **Liechtenstein Castle** ("**light stone**") near **Vienna**. The family bought the lands of **Schellenberg** (1699) and **Vaduz** (1712) to get a seat in the Imperial Diet. It is one of only **two countries named after a family**, with **Saudi Arabia**.
 
 ## Deep cuts and records
 

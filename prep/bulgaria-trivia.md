@@ -3,7 +3,7 @@ title: "Bulgaria: Country Trivia"
 category: World
 group: Europe
 order: 7
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Bulgaria for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Bulgaria for quizzers: deep-cut facts, landmarks, history, culture, fo
 | **Population** | 6,423,207, ranked 109th |
 | **Calling code** | +359 |
 | **Internet domain** | .bg |
+
+## How it got its name
+
+From the **Bulgars**, a Turkic people led by **Khan Asparukh**, who settled among the Slavs and founded the state in **681**.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Vatican City: Country Trivia"
 category: World
 group: Europe
 order: 45
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Vatican City for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Vatican City for quizzers: deep-cut facts, landmarks, history, culture
 | **Population** | 882 (2024), ranked 195th |
 | **Calling code** | +379 |
 | **Internet domain** | .va |
+
+## How it got its name
+
+Named after the **Vatican Hill** (*Mons Vaticanus*) in Rome, perhaps from an ancient Etruscan settlement called *Vatica*.†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

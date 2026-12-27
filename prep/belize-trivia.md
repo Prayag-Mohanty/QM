@@ -3,7 +3,7 @@ title: "Belize: Country Trivia"
 category: World
 group: North America
 order: 4
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Belize for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Belize for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 418,982 (2026), ranked 170th |
 | **Calling code** | +501 |
 | **Internet domain** | .bz |
+
+## How it got its name
+
+From the **Belize River**. Theories for the river's name include a Maya word for "**muddy water**" and the Scottish buccaneer **Peter Wallace**, whose name Spaniards turned into "Belize".† It was **British Honduras** until **1973**.
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

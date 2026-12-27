@@ -3,7 +3,7 @@ title: "São Tomé and Príncipe: Country Trivia"
 category: World
 group: Africa
 order: 47
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "São Tomé and Príncipe for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "São Tomé and Príncipe for quizzers: deep-cut facts, landmarks, hist
 | **Population** | 220,372 (2023), ranked 175th |
 | **Calling code** | +239 |
 | **Internet domain** | .st |
+
+## How it got its name
+
+Portuguese sailors reached **São Tomé** on the feast of **St Thomas** (**21 December 1470**). **Príncipe** ("**prince**") was named after Portugal's **Prince Afonso**.
 
 ## Deep cuts and records
 

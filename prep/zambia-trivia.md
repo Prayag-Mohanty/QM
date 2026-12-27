@@ -3,7 +3,7 @@ title: "Zambia: Country Trivia"
 category: World
 group: Africa
 order: 53
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Zambia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Zambia for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 20,216,029 (2023), ranked 64th |
 | **Calling code** | +260 |
 | **Internet domain** | .zm |
+
+## How it got its name
+
+Named after the **Zambezi River** in **1964**. It was **Northern Rhodesia**, after **Cecil Rhodes**.
 
 ## Deep cuts and records
 

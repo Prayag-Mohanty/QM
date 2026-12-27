@@ -3,7 +3,7 @@ title: "Argentina: Country Trivia"
 category: World
 group: South America
 order: 1
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Argentina for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Argentina for quizzers: deep-cut facts, landmarks, history, culture, f
 | **Population** | 46,735,004 (2025), ranked 33rd |
 | **Calling code** | +54 |
 | **Internet domain** | .ar |
+
+## How it got its name
+
+From Latin ***argentum***, "**silver**". Spanish explorers chased legends of a "Silver Mountain" up the ***Río de la Plata*** ("River of Silver"). The name was popularised by Martín del Barco Centenera's poem ***La Argentina*** (1602).
 
 ## Deep cuts and records
 

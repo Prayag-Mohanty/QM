@@ -3,7 +3,7 @@ title: "North Macedonia: Country Trivia"
 category: World
 group: Europe
 order: 30
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "North Macedonia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "North Macedonia for quizzers: deep-cut facts, landmarks, history, cult
 | **Population** | 1,836,713 (2019), ranked 147th |
 | **Calling code** | +389 |
 | **Internet domain** | .mk |
+
+## How it got its name
+
+From the ancient kingdom of **Macedon** (Greek *makednos*, "**tall**"). "**North**" was added in **2019** under the **Prespa Agreement**, ending a 27-year dispute with **Greece**, which has its own region of Macedonia.
 
 ## Deep cuts and records
 

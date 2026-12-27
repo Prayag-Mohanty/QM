@@ -3,7 +3,7 @@ title: "Finland: Country Trivia"
 category: World
 group: Europe
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Finland for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Finland for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 5,652,881 (2025), ranked 114th |
 | **Calling code** | +358 |
 | **Internet domain** | .fi |
+
+## How it got its name
+
+"**Land of the Finns**". Finns call it ***Suomi***, perhaps from *suo*, "**swamp**" or "fen".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

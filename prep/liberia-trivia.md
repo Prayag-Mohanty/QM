@@ -3,7 +3,7 @@ title: "Liberia: Country Trivia"
 category: World
 group: Africa
 order: 26
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Liberia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Liberia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 5,437,249 (2024), ranked 120th |
 | **Calling code** | +231 |
 | **Internet domain** | .lr |
+
+## How it got its name
+
+From the Latin ***liber***, "**free**": founded in **1822** by the **American Colonization Society** as a home for freed African Americans. The capital, **Monrovia**, is named after US President **James Monroe**.
 
 ## Deep cuts and records
 

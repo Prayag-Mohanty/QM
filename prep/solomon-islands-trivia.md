@@ -3,7 +3,7 @@ title: "Solomon Islands: Country Trivia"
 category: World
 group: Oceania
 order: 11
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Solomon Islands for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Solomon Islands for quizzers: deep-cut facts, landmarks, history, cult
 | **Population** | 828,857 (2025), ranked 167th |
 | **Calling code** | +677 |
 | **Internet domain** | .sb |
+
+## How it got its name
+
+Named by Spanish explorer **Álvaro de Mendaña** in **1568**, who hoped the islands held the gold of **King Solomon**'s mines.
 
 ## Deep cuts and records
 

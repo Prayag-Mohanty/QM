@@ -3,7 +3,7 @@ title: "Austria: Country Trivia"
 category: World
 group: Europe
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Austria for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Austria for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 9,219,113 (2026), ranked 97th |
 | **Calling code** | +43 |
 | **Internet domain** | .at |
+
+## How it got its name
+
+A Latin form of the German ***Österreich***, "**eastern realm**", first recorded as ***Ostarrîchi*** in **996**. It was the eastern frontier march of Bavaria and the Holy Roman Empire.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Georgia: Country Trivia"
 category: World
 group: Asia
 order: 12
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Georgia for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Georgia for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 3,657,000 (2024), ranked 129th |
 | **Calling code** | +995 |
 | **Internet domain** | .ge |
+
+## How it got its name
+
+Not from St George, despite the popular story: it comes from the Persian ***gurj***, the name for the Georgians, via Arabic and Russian.† Georgians call it ***Sakartvelo***, "**land of the Kartvelians**".
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

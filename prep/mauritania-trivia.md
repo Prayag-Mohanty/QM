@@ -3,7 +3,7 @@ title: "Mauritania: Country Trivia"
 category: World
 group: Africa
 order: 31
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Mauritania for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Mauritania for quizzers: deep-cut facts, landmarks, history, culture, 
 | **Population** | 5,461,319 (2026), ranked 123rd |
 | **Calling code** | +222 |
 | **Internet domain** | .mr |
+
+## How it got its name
+
+After ancient ***Mauretania***, "land of the **Mauri**" (the Moors), a Berber kingdom that was in fact in today's **Morocco and Algeria**, not modern Mauritania.
 
 ## Deep cuts and records
 

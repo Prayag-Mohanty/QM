@@ -3,7 +3,7 @@ title: "Chad: Country Trivia"
 category: World
 group: Africa
 order: 10
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Chad for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Chad for quizzers: deep-cut facts, landmarks, history, culture, food, 
 | **Population** | 20,031,602 (2026), ranked 64th |
 | **Calling code** | +235 |
 | **Internet domain** | .td |
+
+## How it got its name
+
+Named after **Lake Chad**, from a Kanuri word for a "**large expanse of water**".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

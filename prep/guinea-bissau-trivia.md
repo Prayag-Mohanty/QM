@@ -3,7 +3,7 @@ title: "Guinea-Bissau: Country Trivia"
 category: World
 group: Africa
 order: 22
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Guinea-Bissau for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Guinea-Bissau for quizzers: deep-cut facts, landmarks, history, cultur
 | **Population** | 2,080,000 (2023), ranked 150th |
 | **Calling code** | +245 |
 | **Internet domain** | .gw |
+
+## How it got its name
+
+**Guinea** + its capital, **Bissau**, to tell it apart from Guinea (Conakry). It was **Portuguese Guinea**.
 
 ## Deep cuts and records
 

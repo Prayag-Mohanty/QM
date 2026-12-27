@@ -3,7 +3,7 @@ title: "Brazil: Country Trivia"
 category: World
 group: South America
 order: 3
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Brazil for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Brazil for quizzers: deep-cut facts, landmarks, history, culture, food
 | **Population** | 214,211,951 (2026), ranked 7th |
 | **Calling code** | +55 |
 | **Internet domain** | .br |
+
+## How it got its name
+
+From ***pau-brasil***, **brazilwood**, the tree the Portuguese came for, which gave a red dye. *Brasa* means "**ember**". Brazil is one of the few countries named after a **tree**.
 
 ## Deep cuts and records
 

@@ -3,7 +3,7 @@ title: "Qatar: Country Trivia"
 category: World
 group: Asia
 order: 35
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Qatar for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Qatar for quizzers: deep-cut facts, landmarks, history, culture, food,
 | **Population** | 3,214,609 (2025), ranked 134th |
 | **Calling code** | +974 |
 | **Internet domain** | .qa |
+
+## How it got its name
+
+Possibly from ***Catara***, a town on **Ptolemy**'s map of Arabia.† In Arabic it is pronounced close to "**Gattar**".
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

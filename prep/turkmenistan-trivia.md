@@ -3,7 +3,7 @@ title: "Turkmenistan: Country Trivia"
 category: World
 group: Asia
 order: 45
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Turkmenistan for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,12 @@ summary: "Turkmenistan for quizzers: deep-cut facts, landmarks, history, culture
 | **Population** | 7,057,841 (2022), ranked 105th |
 | **Calling code** | +993 |
 | **Internet domain** | .tm |
+
+## How it got its name
+
+"**Land of the Turkmen**". *Turkmen* is often explained as "**Turk-like**" or "pure Turk".†
+
+*† Popular or disputed derivation; sources differ.*
 
 ## Deep cuts and records
 

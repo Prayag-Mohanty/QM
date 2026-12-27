@@ -3,7 +3,7 @@ title: "Dominican Republic: Country Trivia"
 category: World
 group: North America
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Dominican Republic for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Dominican Republic for quizzers: deep-cut facts, landmarks, history, c
 | **Population** | 11,532,151 (2025), ranked 88th |
 | **Calling code** | +1 809, 829, 849 |
 | **Internet domain** | .do |
+
+## How it got its name
+
+From its capital, **Santo Domingo**, named after **St Dominic**, founder of the Dominican order. Columbus's name for the whole island was ***La Española*** (**Hispaniola**).
 
 ## Deep cuts and records
 

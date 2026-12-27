@@ -3,7 +3,7 @@ title: "Denmark: Country Trivia"
 category: World
 group: Europe
 order: 10
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Denmark for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Denmark for quizzers: deep-cut facts, landmarks, history, culture, foo
 | **Population** | 6,031,699 (2026), ranked 112th |
 | **Calling code** | +45 |
 | **Internet domain** | .dk |
+
+## How it got its name
+
+"**The march (borderland) of the Danes**". The name first appears on the 10th-century **Jelling stones**, Denmark's "birth certificate".
 
 ## Deep cuts and records
 

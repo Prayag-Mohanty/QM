@@ -3,7 +3,7 @@ title: "Czech Republic: Country Trivia"
 category: World
 group: Europe
 order: 9
-updated: 2026-12-21
+updated: 2026-12-27
 summary: "Czech Republic for quizzers: deep-cut facts, landmarks, history, culture, food, sport, nature and India links."
 ---
 
@@ -22,6 +22,10 @@ summary: "Czech Republic for quizzers: deep-cut facts, landmarks, history, cultu
 | **Population** | 10,915,839 (2025), ranked 85th |
 | **Calling code** | +420 |
 | **Internet domain** | .cz |
+
+## How it got its name
+
+From the **Czechs** (*Čechové*), named in legend after their forefather **Čech**. The official short name is ***Czechia*** (registered in **2016**).
 
 ## Deep cuts and records
 
