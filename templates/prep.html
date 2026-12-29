@@ -9,11 +9,13 @@
   "hasPart": prep_docs|map(attribute="title")|list or none
 }|tojson_ld }}</script>
 {% endblock %}
+{% block scripts %}<script src="{{ asset("prep-search.js") }}" defer></script>{% endblock %}
 {% block main %}
 <section class="wrap page prep-hub">
   <header class="prep-head">
     <h1>Quiz Prep</h1>
     <p class="lede">Reading material I put together before quizzes: the names, logos, founders, origin stories and recent news that questions get built on. Free to read and share.</p>
+    {% include "_prepsearch.html" %}
   </header>
 
   <nav class="prep-cats" aria-label="Prep categories">

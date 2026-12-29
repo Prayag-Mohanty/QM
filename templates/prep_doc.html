@@ -11,9 +11,11 @@
   "isPartOf": {"@type": "CollectionPage", "name": "Quiz Prep", "url": site.url ~ "prep/"}
 }|tojson_ld }}</script>
 {% endblock %}
+{% block scripts %}<script src="{{ asset("prep-search.js") }}" defer></script>{% endblock %}
 {% block main %}
 <article class="wrap page prep-doc">
   <p class="crumbs"><a href="{{ site.base }}prep/">Quiz Prep</a> / <a href="{{ site.base }}prep/#{{ cat.slug }}">{{ cat.name }}</a></p>
+  {% include "_prepsearch.html" %}
   <header class="prep-doc-head">
     <h1>{{ d.title }}</h1>
     {% if d.summary %}<p class="lede">{{ d.summary }}</p>{% endif %}

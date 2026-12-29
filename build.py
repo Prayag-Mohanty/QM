@@ -935,6 +935,23 @@ class PrepDoc:
     html: str
     toc: list[dict]       # [{"id", "name"}] for each ## heading
     minutes: int
+    sections: list = field(default_factory=list)  # [[heading id, heading, bold terms]] for prep search
+
+
+def prep_search_sections(html: str) -> list[list[str]]:
+    """Split a prep page at its ##/### headings; for each part keep the heading's
+    id and text plus the page's bold terms in it (names, places, phrases), which
+    is what the Quiz Prep search box matches against."""
+    text = lambda h: re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", "", h))).strip()
+    parts = re.split(r'<h[23] id="([^"]+)">(.*?)</h[23]>', html)
+    out = [["", "", parts[0]]] + [[parts[i], parts[i + 1], parts[i + 2]] for i in range(1, len(parts) - 2, 3)]
+    sections = []
+    for hid, head, body in out:
+        terms = dict.fromkeys(t for t in (text(m) for m in re.findall(r"<strong>(.*?)</strong>", body, re.S))
+                              if 1 < len(t) <= 120)
+        if hid or terms:
+            sections.append([hid, text(head), " · ".join(terms)])
+    return sections
 
 
 def collect_prep(site: dict, base: str) -> tuple[list[dict], list[PrepDoc]]:
@@ -959,12 +976,13 @@ def collect_prep(site: dict, base: str) -> tuple[list[dict], list[PrepDoc]]:
             html = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener nofollow"', html)
             toc = [{"id": t["id"], "name": unescape(t["name"])} for t in md.toc_tokens if t.get("level") == 2]
             words = len(re.sub(r"<[^>]+>", " ", html).split())
+            sections = prep_search_sections(html)
             docs.append(PrepDoc(
                 slug=slugify(str(meta.get("slug") or f.stem)), title=str(meta.get("title") or title_from_filename(f.stem)),
                 category=str(meta.get("category") or "General").strip(), group=str(meta.get("group") or "").strip(),
                 order=int(meta.get("order") or 99), updated=to_date(meta.get("updated")),
                 summary=str(meta.get("summary") or "").strip(), html=html, toc=toc,
-                minutes=max(1, round(words / 230))))
+                minutes=max(1, round(words / 230)), sections=sections))
     configured = [c for c in site.get("prep_categories") or [] if isinstance(c, dict) and c.get("name")]
     names = [str(c["name"]) for c in configured]
     names += sorted({d.category for d in docs} - set(names))          # a category used but not configured
@@ -1218,6 +1236,11 @@ def build(site: dict) -> list[Quiz]:
                   prev=sib[i - 1] if i else None,
                   next=sib[i + 1] if i + 1 < len(sib) else None,
                   canonical=page_url(f"prep/{d.slug}/"))
+    # Search index for the Quiz Prep search box (assets/prep-search.js).
+    index = [{"u": d.slug, "t": d.title, "c": d.category, "g": d.group, "s": d.summary, "x": d.sections}
+             for cat in prep_categories for d in cat["docs"]]
+    (OUT_DIR / "prep" / "search.json").write_text(
+        json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # Quiz Prep pages that were merged into another page (site.yml -> prep_moved).
     for old_slug, new_slug in (site.get("prep_moved") or {}).items():
         target = page_url(f"prep/{new_slug}/")
