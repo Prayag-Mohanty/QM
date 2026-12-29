@@ -87,6 +87,9 @@ prep_categories:
   - name: SciTech
     blurb: "Science, technology, space and the companies behind them."
   - name: HELM
+    blurb: "Mythologies of the world: gods, heroes, creatures and the stories quizzes keep coming back to."
+    groups:
+      - Mythology
   - name: Sports
     blurb: "Players, leagues, trophies, rules and records."
     groups:

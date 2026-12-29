@@ -6,6 +6,8 @@ updated: 2026-12-21
 summary: "Roman gods and their Greek counterparts, the founding myths of Rome, heroes, monsters and minor deities, and the planets, months, days, words, brands and places named after them."
 ---
 
+See also: [World Mythologies](../world-mythologies/) · [Greek Mythology](../greek-mythology/)
+
 Roman religion took much of its mythology from the **Greeks**, but kept its own gods, rituals and founding legends. Quizzes ask three things again and again: **the Roman name for a Greek god**, **what was named after a Roman god** (planets, months, words, brands), and **the founding stories of Rome**.
 
 ## The twelve great gods (Dii Consentes)
