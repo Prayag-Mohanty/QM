@@ -1243,7 +1243,8 @@ def build(site: dict) -> list[Quiz]:
         json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # Quiz Prep pages that were merged into another page (site.yml -> prep_moved).
     for old_slug, new_slug in (site.get("prep_moved") or {}).items():
-        target = page_url(f"prep/{new_slug}/")
+        new_slug, _, frag = str(new_slug).partition("#")     # "page/#section" keeps the section
+        target = page_url(f"prep/{new_slug.strip('/')}/") + (f"#{frag}" if frag else "")
         (OUT_DIR / "prep" / old_slug).mkdir(parents=True, exist_ok=True)
         (OUT_DIR / "prep" / old_slug / "index.html").write_text(
             f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{target}">'

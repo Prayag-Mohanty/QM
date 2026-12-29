@@ -94,8 +94,7 @@ prep_categories:
     blurb: "Players, leagues, trophies, rules and records."
     groups:
       - Olympics overview
-      - Summer Olympics
-      - Winter Olympics
+      - Olympics by decade
       - Sports and leagues
   - name: MELA
     blurb: "Music, entertainment, literature and the arts."
@@ -125,6 +124,66 @@ prep_categories:
 # The old address forwards to the new one.
 prep_moved:
   world-flags-deep-dive-trivia: world-flags-and-emblems
+  # The single-Games Olympics pages, merged into one page per decade.
+  summer-olympics-1896-athens: "olympics-1896-to-1912/#summer-1896"
+  summer-olympics-1900-paris: "olympics-1896-to-1912/#summer-1900"
+  summer-olympics-1904-st-louis: "olympics-1896-to-1912/#summer-1904"
+  summer-olympics-1908-london: "olympics-1896-to-1912/#summer-1908"
+  summer-olympics-1912-stockholm: "olympics-1896-to-1912/#summer-1912"
+  summer-olympics-1920-antwerp: "olympics-1920s/#summer-1920"
+  summer-olympics-1924-paris: "olympics-1920s/#summer-1924"
+  summer-olympics-1928-amsterdam: "olympics-1920s/#summer-1928"
+  summer-olympics-1932-los-angeles: "olympics-1930s/#summer-1932"
+  summer-olympics-1936-berlin: "olympics-1930s/#summer-1936"
+  summer-olympics-1948-london: "olympics-1940s/#summer-1948"
+  summer-olympics-1952-helsinki: "olympics-1950s/#summer-1952"
+  summer-olympics-1956-melbourne: "olympics-1950s/#summer-1956"
+  summer-olympics-1960-rome: "olympics-1960s/#summer-1960"
+  summer-olympics-1964-tokyo: "olympics-1960s/#summer-1964"
+  summer-olympics-1968-mexico-city: "olympics-1960s/#summer-1968"
+  summer-olympics-1972-munich: "olympics-1970s/#summer-1972"
+  summer-olympics-1976-montreal: "olympics-1970s/#summer-1976"
+  summer-olympics-1980-moscow: "olympics-1980s/#summer-1980"
+  summer-olympics-1984-los-angeles: "olympics-1980s/#summer-1984"
+  summer-olympics-1988-seoul: "olympics-1980s/#summer-1988"
+  summer-olympics-1992-barcelona: "olympics-1990s/#summer-1992"
+  summer-olympics-1996-atlanta: "olympics-1990s/#summer-1996"
+  summer-olympics-2000-sydney: "olympics-2000s/#summer-2000"
+  summer-olympics-2004-athens: "olympics-2000s/#summer-2004"
+  summer-olympics-2008-beijing: "olympics-2000s/#summer-2008"
+  summer-olympics-2012-london: "olympics-2010s/#summer-2012"
+  summer-olympics-2016-rio-de-janeiro: "olympics-2010s/#summer-2016"
+  summer-olympics-2020-tokyo: "olympics-2020s/#summer-2020"
+  summer-olympics-2024-paris: "olympics-2020s/#summer-2024"
+  summer-olympics-2028-los-angeles: "olympics-2020s/#summer-2028"
+  summer-olympics-2032-brisbane: "olympics-2030s/#summer-2032"
+  winter-olympics-1924-chamonix: "olympics-1920s/#winter-1924"
+  winter-olympics-1928-st-moritz: "olympics-1920s/#winter-1928"
+  winter-olympics-1932-lake-placid: "olympics-1930s/#winter-1932"
+  winter-olympics-1936-garmisch-partenkirchen: "olympics-1930s/#winter-1936"
+  winter-olympics-1948-st-moritz: "olympics-1940s/#winter-1948"
+  winter-olympics-1952-oslo: "olympics-1950s/#winter-1952"
+  winter-olympics-1956-cortina-dampezzo: "olympics-1950s/#winter-1956"
+  winter-olympics-1960-squaw-valley: "olympics-1960s/#winter-1960"
+  winter-olympics-1964-innsbruck: "olympics-1960s/#winter-1964"
+  winter-olympics-1968-grenoble: "olympics-1960s/#winter-1968"
+  winter-olympics-1972-sapporo: "olympics-1970s/#winter-1972"
+  winter-olympics-1976-innsbruck: "olympics-1970s/#winter-1976"
+  winter-olympics-1980-lake-placid: "olympics-1980s/#winter-1980"
+  winter-olympics-1984-sarajevo: "olympics-1980s/#winter-1984"
+  winter-olympics-1988-calgary: "olympics-1980s/#winter-1988"
+  winter-olympics-1992-albertville: "olympics-1990s/#winter-1992"
+  winter-olympics-1994-lillehammer: "olympics-1990s/#winter-1994"
+  winter-olympics-1998-nagano: "olympics-1990s/#winter-1998"
+  winter-olympics-2002-salt-lake-city: "olympics-2000s/#winter-2002"
+  winter-olympics-2006-turin: "olympics-2000s/#winter-2006"
+  winter-olympics-2010-vancouver: "olympics-2010s/#winter-2010"
+  winter-olympics-2014-sochi: "olympics-2010s/#winter-2014"
+  winter-olympics-2018-pyeongchang: "olympics-2010s/#winter-2018"
+  winter-olympics-2022-beijing: "olympics-2020s/#winter-2022"
+  winter-olympics-2026-milan-cortina: "olympics-2020s/#winter-2026"
+  winter-olympics-2030-french-alps: "olympics-2030s/#winter-2030"
+  winter-olympics-2034-utah: "olympics-2030s/#winter-2034"
 
 # "For bricks & bouquets, contact me" on quiz pages, and the About page's Email button.
 contact_email: topper1728@gmail.com
